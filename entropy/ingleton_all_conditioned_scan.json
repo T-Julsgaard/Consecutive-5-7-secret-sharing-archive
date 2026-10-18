@@ -1,0 +1,27 @@
+{
+  "description": "All arbitrarily overlapping four-subset Ingleton inequalities with arbitrary common conditioner",
+  "conditioner_orbits": 36,
+  "AB_orbits_total": 15255,
+  "CD_pairs_checked_total": 276376329,
+  "minimum_slack": "0",
+  "witness": null,
+  "primal": [
+    "3/2",
+    "3",
+    "3",
+    "9/2",
+    "3",
+    "9/2",
+    "6",
+    "9/2",
+    "9/2",
+    "6",
+    "6",
+    "15/2",
+    "23/4",
+    "7",
+    "7",
+    "8",
+    "8"
+  ]
+}

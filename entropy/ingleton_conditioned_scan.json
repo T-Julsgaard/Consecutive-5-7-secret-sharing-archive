@@ -1,0 +1,14 @@
+{
+  "kind": "ingleton",
+  "conditioned": true,
+  "groupings_checked": 242172,
+  "minimum_slack": "0",
+  "witness": [
+    16,
+    32,
+    64,
+    128,
+    0
+  ],
+  "violated_unique_rows": 0
+}

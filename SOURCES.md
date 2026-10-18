@@ -1,0 +1,40 @@
+# Literature audit
+
+Audit date: **2026-10-19**, Europe/Copenhagen. This is a bounded primary-source search, not a claim that no unpublished or unindexed improvement exists.
+
+## Starting paper and exact locations
+
+Javier Herranz and Germán Sáez, **“(k,n)-Consecutive access structures,”** *Designs, Codes and Cryptography* 93 (2025), 3543–3563. Published 2025-05-24; September 2025 issue. [Publisher full text](https://link.springer.com/article/10.1007/s10623-025-01651-7), [author institution PDF](https://upcommons.upc.edu/server/api/core/bitstreams/44991c03-70a3-43c4-aba7-f01e79d94c51/content).
+
+| Location | Finding |
+|---|---|
+| Definitions 2–7 | Finite secret/share alphabets; perfect reconstruction/privacy; maximum **alphabet-log ratio**; infimum over all finite perfect schemes. |
+| Definition 4 | Vector secrets are allowed in linear schemes. |
+| Definition 10; Lemma 3 | Dual access structures; ratio-preserving **linear** duality. |
+| Proposition 2; Theorem 7 | Nonideal cyclic structures, including (5,7), have ratio at least 3/2. The last line of Proposition 2’s proof has a reversed reciprocal typo; its statement and Theorem 7 give the correct bound. |
+| Lemma 12 | Describes the graph dual; for (5,7) it is the complement of C7. |
+| End of Section 4.3 | Reports c(5,7) ≤ 13/8 without displaying its particular covering. |
+| Sections 5.1 and 6 | Leaves the gap above 3/2 unresolved for these parameters. |
+
+The mathematical reproductions and indexing checks below are our own derivations, with attribution of the baseline to this paper.
+
+## Relevant primary literature under the graph formulation
+
+1. **W.-A. Jackson and K. M. Martin**, “Geometric secret sharing schemes and their duals,” *DCC* 4 (1994), 83–95. [Publisher abstract](https://link.springer.com/article/10.1007/BF01388562). The abstract explicitly restricts its dual construction to geometric schemes. It supplies no unrestricted nonlinear-duality theorem. Full text is subscription restricted; no theorem number from that inaccessible text is asserted here. The usable formulation is Herranz–Sáez Lemma 3 above.
+
+2. **O. Farràs, T. Kaced, S. Martín, and C. Padró**, “Improving the Linear Programming Technique in the Search for Lower Bounds in Secret Sharing,” *IEEE Transactions on Information Theory* 66(11) (2020), 7088–7100, [DOI](https://doi.org/10.1109/TIT.2020.3005706). Accessible primary manuscript: [UPC PDF](https://upcommons.upc.edu/bitstreams/ccb8d28d-d869-4333-8414-3b28c5fa2579/download); [URV PDF](https://repositori.urv.cat/repositori/getDocument/imarina%3A9138837?ds=DocumentPrincipal&mime=application%2Fpdf). **Section 5.2, Table 3** (conference version: Section 4.2, Table 3, [EUROCRYPT 2018 PDF](https://www.iacr.org/archive/eurocrypt2018/10822245/10822245.pdf)) gives linear lower bound 8/5 for the six-person graph Γ93. Its Shannon lower bound is 3/2; the manuscript does not resolve its unrestricted ratio. Its edge list identifies Γ93 as complement(P6), as checked in [notes/literature.md](notes/literature.md). Consequently 8/5 is a **prior linear lower bound** for our seven-person problem. Table 3 uses common information for A0={6}, A1={secret,5}; its validity depends on linear rank, not arbitrary entropy.
+
+3. **M. Gharahi and S. Khazaei**, “Optimal linear secret sharing schemes for graph access structures on six participants,” *Theoretical Computer Science* 771 (2019), 1–8. [DOI](https://doi.org/10.1016/j.tcs.2018.11.007), [primary ePrint record 2017/1232](https://eprint.iacr.org/2017/1232). Determines the remaining six-person graph **linear** optima using constructions; does not determine all unrestricted optima. Relevant as a construction-component library and a warning against interpreting the six-person classification as an arbitrary-scheme theorem.
+
+4. **A. Beimel, O. Farràs, and Y. Mintz**, “Secret-sharing schemes for very dense graphs,” *Journal of Cryptology* 29(2) (2016), 336–362. [Primary ePrint PDF](https://eprint.iacr.org/2012/404.pdf). Mainly gives asymptotic bounds on **total** share size for graphs with few missing edges; these are not an exact theorem for our maximum ratio on complement(C7). Its complete multipartite graph construction, Theorem 2.5 in the ePrint version, is relevant to fractional covering constructions.
+
+5. **M. Hadian Dehkordi and A. Safi**, “The complexity of the connected graph access structure on seven participants.” [Primary ePrint 2016/928](https://eprint.iacr.org/2016/928.pdf). The graph cases treated have six, seven, or eight edges; our graph has fourteen. Thus this is not a classification resolving complement(C7).
+
+6. **T. Guo**, “Secret Sharing on Random Geometric Graphs,” [author’s 2026-09-18 seminar abstract hosted by Fuzhou University](https://wx.fzu.edu.cn/info/1083/5191.htm). A recent relevant search hit, but its decomposition intentionally drops edges, trading reconstruction coverage for rate. This is a different problem from realizing every authorized pair exactly. No improvement for our fixed access structure follows from this abstract. The underlying ISIT 2026 article has DOI 10.1109/ISIT62367.2026.11653697; its full text was not audited.
+
+## Search coverage and conclusion
+
+The following searches were run with primary sources used for substantive claims: exact paper title and DOI; “secret sharing” with “complement of cycle,” “complements of cycles,” “anticycle,” “C7,” “seven vertices,” “seven participants,” “13/8,” and “8/13”; and graph information ratio searches including 2025 and 2026. We checked the [author’s publication page](https://web.mat.upc.edu/javier.herranz/papers.htm) and followed graph-classification leads into their primary papers. Search hits and crawl dates alone were not treated as proof of a theorem’s date or applicability.
+
+**No later primary result improving the unrestricted interval [3/2,13/8] was located in this bounded audit.** Both endpoints have now been independently reproduced in this package. The 8/5 linear lower bound derived from Γ93 is recorded separately; it does not improve the unrestricted lower endpoint. Primary sources for the four-variable entropy-cone barrier and recent higher-variable methods are documented precisely in notes/non_shannon_literature.md and notes/entropy.md.
+
