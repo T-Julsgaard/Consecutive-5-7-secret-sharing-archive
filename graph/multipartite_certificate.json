@@ -1,0 +1,117 @@
+{
+  "graph": "complement(C7)",
+  "rotational_representatives": 18,
+  "optimum": "13/8",
+  "dual_edge_orbit_weights": [
+    "3/4",
+    "7/8"
+  ],
+  "support": [
+    {
+      "parts": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "edge_counts": [
+        2,
+        4
+      ],
+      "vertices": 5,
+      "weight_per_rotated_copy": "1/8"
+    },
+    {
+      "parts": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "edge_counts": [
+        3,
+        2
+      ],
+      "vertices": 4,
+      "weight_per_rotated_copy": "1/4"
+    }
+  ],
+  "all_subgraph_profiles": [
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      2
+    ],
+    [
+      3,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      1
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      3
+    ],
+    [
+      4,
+      2,
+      1
+    ],
+    [
+      4,
+      2,
+      2
+    ],
+    [
+      4,
+      3,
+      2
+    ],
+    [
+      5,
+      2,
+      2
+    ],
+    [
+      5,
+      2,
+      4
+    ]
+  ]
+}
