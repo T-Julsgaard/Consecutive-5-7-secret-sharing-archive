@@ -27,6 +27,7 @@ def main():
     p.add_argument('--seconds', type=float, default=180)
     p.add_argument('--seed', type=int, default=20261019)
     p.add_argument('--cases', type=int, default=1000)
+    p.add_argument('--joint-pair', action='store_true', help='Jointly copy two separate original singleton variables')
     p.add_argument('--output', type=Path, default=Path(__file__).with_name('two_copy_results.json'))
     args = p.parse_args()
     base = json.loads((ROOT / 'entropy/shannon_certificate.json').read_text())
@@ -66,6 +67,23 @@ def main():
     matrix = csr_matrix((vv, (rr, cc)), shape=(len(bounds), 769))
     rng = random.Random(args.seed)
     results = dict(description=__doc__, seed=args.seed, row_count=len(bounds), cases=[])
+    pair_cases = set()
+    if args.joint_pair:
+        def move(mask, s, r):
+            return sum(1 << ((s + r * i) % 7) for i in range(7) if mask >> i & 1) | (mask & 128)
+        for i, j in combinations(range(8), 2):
+            rest = 255 ^ (1 << i) ^ (1 << j); k = rest
+            while k:
+                orbit = []
+                for s in range(7):
+                    for r in (-1, 1):
+                        c, d = sorted((move(1 << i, s, r), move(1 << j, s, r)))
+                        orbit.append((c, d, move(k, s, r)))
+                pair_cases.add(min(orbit))
+                k = (k - 1) & rest
+        pair_cases = sorted(pair_cases)
+        results['mode'] = 'joint copy of two separate singleton variables over a disjoint nonempty conditioner'
+        results['candidate_orbits'] = len(pair_cases)
     def random_groups(universe, include_aux=False):
         while True:
             c = k = 0
@@ -78,16 +96,27 @@ def main():
     started = time.monotonic()
     for number in range(args.cases):
         if time.monotonic() - started > args.seconds: break
-        c1, k1 = random_groups(8)
-        c2, k2 = random_groups(9, include_aux=True)
         equalities = []
-        for aux, prev, c, k in [(256, 255, c1, k1), (512, 511, c2, k2)]:
-            b = k
-            while True:
-                equalities.append(expr([(1, aux | b), (-1, c | b)]))
-                if b == 0: break
-                b = (b - 1) & k
-            equalities.append(expr([(1, aux | prev), (1, k), (-1, prev), (-1, c | k)]))
+        if args.joint_pair:
+            if number >= len(pair_cases): break
+            c1, c2, k1 = pair_cases[number]; k2 = k1
+            for copies, originals in [(256, c1), (512, c2), (768, c1 | c2)]:
+                b = k1
+                while True:
+                    equalities.append(expr([(1, copies | b), (-1, originals | b)]))
+                    if b == 0: break
+                    b = (b - 1) & k1
+            equalities.append(expr([(1, 1023), (1, k1), (-1, 255), (-1, c1 | c2 | k1)]))
+        else:
+            c1, k1 = random_groups(8)
+            c2, k2 = random_groups(9, include_aux=True)
+            for aux, prev, c, k in [(256, 255, c1, k1), (512, 511, c2, k2)]:
+                b = k
+                while True:
+                    equalities.append(expr([(1, aux | b), (-1, c | b)]))
+                    if b == 0: break
+                    b = (b - 1) & k
+                equalities.append(expr([(1, aux | prev), (1, k), (-1, prev), (-1, c | k)]))
         eq = np.zeros((len(equalities), 769)); beq = []
         for i, (row, offset) in enumerate(equalities):
             for j, v in row.items(): eq[i, j] = v

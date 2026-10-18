@@ -2,7 +2,7 @@
 
 ## 2026-10-19: problem audit and explicit baseline
 
-Hypothesis: the dual of the original access structure is complement (C 7).
+Hypothesis: the dual of the original access structure is complement(C7).
 Result: independently enumerating all subsets from cyclic runs, complements
 of adjacent pairs, and dual graph edges agrees for all 128 sets. The maximal
 unauthorized coalitions of the original structure are the complements of the
@@ -69,9 +69,20 @@ at 05:24 Europe/Copenhagen following the reported 05:23:31 reset on 2026-10-19.
 Subsequent runs must check usage and update the heartbeat to the next actual
 reset. Stay quiet if unchanged. Continue research at the new frontier.
 
-Final extension checkpoint: all 435 disjoint ordered AK pair orbits admit
+Final extension checkpoint: all 435 disjoint ordered AK pair orbits with
+left-group cardinality at least two admit
 independently checked exact extensions of the same 3/2 point. The stronger
 pair formulation includes every subset equality; overlapping or joint AK
 extensions remain outside this result. The seeded two-copy experiment
 (seed 20261019) completed 154 cases in 180.3 seconds, all numerically feasible.
 It has no exact extension certificates and is exploratory evidence only.
+
+## Final equality-rigidity checkpoint
+
+All 152 joint singleton-pair-copy cases were numerically feasible at 3/2
+(125.5 seconds); no exact witness extraction was performed. Ideal-decomposition
+equality is now classified by a separately reviewed exact certificate: exactly
+14 labeled tight pieces, two rotation types, no forbidden-pair coverage.
+The edge equations have a rational left inverse and force normalized aggregate
+weights 1/4 and 1/8. See notes/optimal_cover_review.md. These are restricted-model
+results and do not close the unrestricted interval.

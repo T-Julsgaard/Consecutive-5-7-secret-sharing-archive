@@ -1,0 +1,1378 @@
+{
+  "description": "Seeded, bounded two-copy Shannon-extension search on the original3/2 face.\n\nThis is numerical exploration. No failure or feasibility is a global statement.\nThe second copy may copy/condition on the first auxiliary variable. Any\ninfeasibility must be independently verified and converted to a full entropy\nLP certificate before a uniform lower bound is claimed.\n",
+  "seed": 20261019,
+  "row_count": 9742,
+  "cases": [
+    {
+      "C1": 1,
+      "K1": 4,
+      "C2": 2,
+      "K2": 4,
+      "status": 0,
+      "h43": 5.7500000000000036,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 8,
+      "C2": 2,
+      "K2": 8,
+      "status": 0,
+      "h43": 5.749999999999969,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 12,
+      "C2": 2,
+      "K2": 12,
+      "status": 0,
+      "h43": 5.750000000000039,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 16,
+      "C2": 2,
+      "K2": 16,
+      "status": 0,
+      "h43": 5.750000000000017,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 20,
+      "C2": 2,
+      "K2": 20,
+      "status": 0,
+      "h43": 5.7500000000000036,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 24,
+      "C2": 2,
+      "K2": 24,
+      "status": 0,
+      "h43": 5.7500000000000115,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 28,
+      "C2": 2,
+      "K2": 28,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 36,
+      "C2": 2,
+      "K2": 36,
+      "status": 0,
+      "h43": 5.750000000000024,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 40,
+      "C2": 2,
+      "K2": 40,
+      "status": 0,
+      "h43": 5.749999999999993,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 44,
+      "C2": 2,
+      "K2": 44,
+      "status": 0,
+      "h43": 5.749999999999983,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 52,
+      "C2": 2,
+      "K2": 52,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 56,
+      "C2": 2,
+      "K2": 56,
+      "status": 0,
+      "h43": 5.750000000000054,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 60,
+      "C2": 2,
+      "K2": 60,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 68,
+      "C2": 2,
+      "K2": 68,
+      "status": 0,
+      "h43": 5.750000000000073,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 76,
+      "C2": 2,
+      "K2": 76,
+      "status": 0,
+      "h43": 5.750000000000063,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 84,
+      "C2": 2,
+      "K2": 84,
+      "status": 0,
+      "h43": 5.7499999999999964,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 92,
+      "C2": 2,
+      "K2": 92,
+      "status": 0,
+      "h43": 5.750000000000009,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 108,
+      "C2": 2,
+      "K2": 108,
+      "status": 0,
+      "h43": 5.75000000000002,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 124,
+      "C2": 2,
+      "K2": 124,
+      "status": 0,
+      "h43": 5.7891676402027565,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 128,
+      "C2": 2,
+      "K2": 128,
+      "status": 0,
+      "h43": 5.750000000000026,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 132,
+      "C2": 2,
+      "K2": 132,
+      "status": 0,
+      "h43": 5.749999999999992,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 136,
+      "C2": 2,
+      "K2": 136,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 140,
+      "C2": 2,
+      "K2": 140,
+      "status": 0,
+      "h43": 5.749999999999961,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 144,
+      "C2": 2,
+      "K2": 144,
+      "status": 0,
+      "h43": 5.750000000000007,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 148,
+      "C2": 2,
+      "K2": 148,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 152,
+      "C2": 2,
+      "K2": 152,
+      "status": 0,
+      "h43": 5.999999999999901,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 156,
+      "C2": 2,
+      "K2": 156,
+      "status": 0,
+      "h43": 6.000000000000032,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 164,
+      "C2": 2,
+      "K2": 164,
+      "status": 0,
+      "h43": 5.75000000000011,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 168,
+      "C2": 2,
+      "K2": 168,
+      "status": 0,
+      "h43": 5.833333333333412,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 172,
+      "C2": 2,
+      "K2": 172,
+      "status": 0,
+      "h43": 5.750000000000016,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 180,
+      "C2": 2,
+      "K2": 180,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 184,
+      "C2": 2,
+      "K2": 184,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 188,
+      "C2": 2,
+      "K2": 188,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 196,
+      "C2": 2,
+      "K2": 196,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 204,
+      "C2": 2,
+      "K2": 204,
+      "status": 0,
+      "h43": 5.750000000000011,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 212,
+      "C2": 2,
+      "K2": 212,
+      "status": 0,
+      "h43": 5.749999999999999,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 220,
+      "C2": 2,
+      "K2": 220,
+      "status": 0,
+      "h43": 5.755777484318233,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 236,
+      "C2": 2,
+      "K2": 236,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 252,
+      "C2": 2,
+      "K2": 252,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 2,
+      "C2": 4,
+      "K2": 2,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 8,
+      "C2": 4,
+      "K2": 8,
+      "status": 0,
+      "h43": 5.749999999999969,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 10,
+      "C2": 4,
+      "K2": 10,
+      "status": 0,
+      "h43": 5.750000000000084,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 16,
+      "C2": 4,
+      "K2": 16,
+      "status": 0,
+      "h43": 5.750000000000017,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 18,
+      "C2": 4,
+      "K2": 18,
+      "status": 0,
+      "h43": 5.750000000000023,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 24,
+      "C2": 4,
+      "K2": 24,
+      "status": 0,
+      "h43": 5.7500000000000115,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 26,
+      "C2": 4,
+      "K2": 26,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 40,
+      "C2": 4,
+      "K2": 40,
+      "status": 0,
+      "h43": 5.749999999999993,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 42,
+      "C2": 4,
+      "K2": 42,
+      "status": 0,
+      "h43": 5.749999999999998,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 48,
+      "C2": 4,
+      "K2": 48,
+      "status": 0,
+      "h43": 5.7499999999999485,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 50,
+      "C2": 4,
+      "K2": 50,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 56,
+      "C2": 4,
+      "K2": 56,
+      "status": 0,
+      "h43": 5.750000000000008,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 58,
+      "C2": 4,
+      "K2": 58,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 72,
+      "C2": 4,
+      "K2": 72,
+      "status": 0,
+      "h43": 5.750000000000103,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 74,
+      "C2": 4,
+      "K2": 74,
+      "status": 0,
+      "h43": 5.749999999999986,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 88,
+      "C2": 4,
+      "K2": 88,
+      "status": 0,
+      "h43": 5.749999999999965,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 90,
+      "C2": 4,
+      "K2": 90,
+      "status": 0,
+      "h43": 5.84375,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 120,
+      "C2": 4,
+      "K2": 120,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 122,
+      "C2": 4,
+      "K2": 122,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 128,
+      "C2": 4,
+      "K2": 128,
+      "status": 0,
+      "h43": 5.750000000000026,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 130,
+      "C2": 4,
+      "K2": 130,
+      "status": 0,
+      "h43": 5.749999999999988,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 136,
+      "C2": 4,
+      "K2": 136,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 138,
+      "C2": 4,
+      "K2": 138,
+      "status": 0,
+      "h43": 5.750000000000079,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 144,
+      "C2": 4,
+      "K2": 144,
+      "status": 0,
+      "h43": 5.750000000000007,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 146,
+      "C2": 4,
+      "K2": 146,
+      "status": 0,
+      "h43": 5.7500000000000915,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 152,
+      "C2": 4,
+      "K2": 152,
+      "status": 0,
+      "h43": 5.999999999999901,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 154,
+      "C2": 4,
+      "K2": 154,
+      "status": 0,
+      "h43": 5.750000000000011,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 168,
+      "C2": 4,
+      "K2": 168,
+      "status": 0,
+      "h43": 5.833333333333412,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 170,
+      "C2": 4,
+      "K2": 170,
+      "status": 0,
+      "h43": 5.749999999999997,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 176,
+      "C2": 4,
+      "K2": 176,
+      "status": 0,
+      "h43": 5.749999999999899,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 178,
+      "C2": 4,
+      "K2": 178,
+      "status": 0,
+      "h43": 5.7499999999999885,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 184,
+      "C2": 4,
+      "K2": 184,
+      "status": 0,
+      "h43": 5.750000000000008,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 186,
+      "C2": 4,
+      "K2": 186,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 200,
+      "C2": 4,
+      "K2": 200,
+      "status": 0,
+      "h43": 5.750000000000004,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 202,
+      "C2": 4,
+      "K2": 202,
+      "status": 0,
+      "h43": 5.749999999999981,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 216,
+      "C2": 4,
+      "K2": 216,
+      "status": 0,
+      "h43": 5.7499999999999565,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 218,
+      "C2": 4,
+      "K2": 218,
+      "status": 0,
+      "h43": 5.964642635870717,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 248,
+      "C2": 4,
+      "K2": 248,
+      "status": 0,
+      "h43": 5.750499910577691,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 250,
+      "C2": 4,
+      "K2": 250,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 2,
+      "C2": 8,
+      "K2": 2,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 6,
+      "C2": 8,
+      "K2": 6,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 16,
+      "C2": 8,
+      "K2": 16,
+      "status": 0,
+      "h43": 5.750000000000017,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 18,
+      "C2": 8,
+      "K2": 18,
+      "status": 0,
+      "h43": 5.750000000000023,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 20,
+      "C2": 8,
+      "K2": 20,
+      "status": 0,
+      "h43": 5.7500000000000036,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 22,
+      "C2": 8,
+      "K2": 22,
+      "status": 0,
+      "h43": 5.750000000000065,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 32,
+      "C2": 8,
+      "K2": 32,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 34,
+      "C2": 8,
+      "K2": 34,
+      "status": 0,
+      "h43": 5.999999999999989,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 38,
+      "C2": 8,
+      "K2": 38,
+      "status": 0,
+      "h43": 5.750000000000002,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 48,
+      "C2": 8,
+      "K2": 48,
+      "status": 0,
+      "h43": 5.749999999999959,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 50,
+      "C2": 8,
+      "K2": 50,
+      "status": 0,
+      "h43": 5.750000000000022,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 52,
+      "C2": 8,
+      "K2": 52,
+      "status": 0,
+      "h43": 5.749999999999995,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 54,
+      "C2": 8,
+      "K2": 54,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 80,
+      "C2": 8,
+      "K2": 80,
+      "status": 0,
+      "h43": 5.750000000000004,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 82,
+      "C2": 8,
+      "K2": 82,
+      "status": 0,
+      "h43": 5.750000000000001,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 86,
+      "C2": 8,
+      "K2": 86,
+      "status": 0,
+      "h43": 5.949871197939169,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 112,
+      "C2": 8,
+      "K2": 112,
+      "status": 0,
+      "h43": 5.749999999999987,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 114,
+      "C2": 8,
+      "K2": 114,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 118,
+      "C2": 8,
+      "K2": 118,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 128,
+      "C2": 8,
+      "K2": 128,
+      "status": 0,
+      "h43": 5.750000000000026,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 130,
+      "C2": 8,
+      "K2": 130,
+      "status": 0,
+      "h43": 5.749999999999988,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 134,
+      "C2": 8,
+      "K2": 134,
+      "status": 0,
+      "h43": 5.750000000000028,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 144,
+      "C2": 8,
+      "K2": 144,
+      "status": 0,
+      "h43": 5.750000000000007,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 146,
+      "C2": 8,
+      "K2": 146,
+      "status": 0,
+      "h43": 5.7500000000000915,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 148,
+      "C2": 8,
+      "K2": 148,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 150,
+      "C2": 8,
+      "K2": 150,
+      "status": 0,
+      "h43": 5.749999999999979,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 160,
+      "C2": 8,
+      "K2": 160,
+      "status": 0,
+      "h43": 5.7499999999999645,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 162,
+      "C2": 8,
+      "K2": 162,
+      "status": 0,
+      "h43": 5.75000000000006,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 166,
+      "C2": 8,
+      "K2": 166,
+      "status": 0,
+      "h43": 5.750000000000059,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 176,
+      "C2": 8,
+      "K2": 176,
+      "status": 0,
+      "h43": 5.750000000000014,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 178,
+      "C2": 8,
+      "K2": 178,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 180,
+      "C2": 8,
+      "K2": 180,
+      "status": 0,
+      "h43": 5.7500000000000115,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 182,
+      "C2": 8,
+      "K2": 182,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 208,
+      "C2": 8,
+      "K2": 208,
+      "status": 0,
+      "h43": 5.750000000000009,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 210,
+      "C2": 8,
+      "K2": 210,
+      "status": 0,
+      "h43": 5.750000000000018,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 214,
+      "C2": 8,
+      "K2": 214,
+      "status": 0,
+      "h43": 6.0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 240,
+      "C2": 8,
+      "K2": 240,
+      "status": 0,
+      "h43": 5.7499999999999964,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 242,
+      "C2": 8,
+      "K2": 242,
+      "status": 0,
+      "h43": 5.755932691315375,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 246,
+      "C2": 8,
+      "K2": 246,
+      "status": 0,
+      "h43": 5.755301879350776,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 2,
+      "C2": 128,
+      "K2": 2,
+      "status": 0,
+      "h43": 5.750000000000005,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 4,
+      "C2": 128,
+      "K2": 4,
+      "status": 0,
+      "h43": 5.749999999999998,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 6,
+      "C2": 128,
+      "K2": 6,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 8,
+      "C2": 128,
+      "K2": 8,
+      "status": 0,
+      "h43": 5.7500000000000835,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 10,
+      "C2": 128,
+      "K2": 10,
+      "status": 0,
+      "h43": 5.749999999999986,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 12,
+      "C2": 128,
+      "K2": 12,
+      "status": 0,
+      "h43": 5.749999999999705,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 14,
+      "C2": 128,
+      "K2": 14,
+      "status": 0,
+      "h43": 5.750000000000019,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 18,
+      "C2": 128,
+      "K2": 18,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 20,
+      "C2": 128,
+      "K2": 20,
+      "status": 0,
+      "h43": 5.750000000000055,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 22,
+      "C2": 128,
+      "K2": 22,
+      "status": 0,
+      "h43": 5.750000000000002,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 24,
+      "C2": 128,
+      "K2": 24,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 26,
+      "C2": 128,
+      "K2": 26,
+      "status": 0,
+      "h43": 5.750000000000003,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 28,
+      "C2": 128,
+      "K2": 28,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 30,
+      "C2": 128,
+      "K2": 30,
+      "status": 0,
+      "h43": 5.750000000000006,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 34,
+      "C2": 128,
+      "K2": 34,
+      "status": 0,
+      "h43": 5.749999999999906,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 36,
+      "C2": 128,
+      "K2": 36,
+      "status": 0,
+      "h43": 5.749999999999977,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 38,
+      "C2": 128,
+      "K2": 38,
+      "status": 0,
+      "h43": 5.750000000000002,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 42,
+      "C2": 128,
+      "K2": 42,
+      "status": 0,
+      "h43": 5.749999999999838,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 44,
+      "C2": 128,
+      "K2": 44,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 46,
+      "C2": 128,
+      "K2": 46,
+      "status": 0,
+      "h43": 5.7499999999999725,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 50,
+      "C2": 128,
+      "K2": 50,
+      "status": 0,
+      "h43": 5.749999999999963,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 54,
+      "C2": 128,
+      "K2": 54,
+      "status": 0,
+      "h43": 5.750000000000043,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 58,
+      "C2": 128,
+      "K2": 58,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 60,
+      "C2": 128,
+      "K2": 60,
+      "status": 0,
+      "h43": 5.749999999999866,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 62,
+      "C2": 128,
+      "K2": 62,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 66,
+      "C2": 128,
+      "K2": 66,
+      "status": 0,
+      "h43": 5.749999999999955,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 70,
+      "C2": 128,
+      "K2": 70,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 74,
+      "C2": 128,
+      "K2": 74,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 78,
+      "C2": 128,
+      "K2": 78,
+      "status": 0,
+      "h43": 5.749999999999858,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 86,
+      "C2": 128,
+      "K2": 86,
+      "status": 0,
+      "h43": 6.000000000000021,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 90,
+      "C2": 128,
+      "K2": 90,
+      "status": 0,
+      "h43": 5.8000000000000105,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 94,
+      "C2": 128,
+      "K2": 94,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 102,
+      "C2": 128,
+      "K2": 102,
+      "status": 0,
+      "h43": 5.750000000000096,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 110,
+      "C2": 128,
+      "K2": 110,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "C1": 1,
+      "K1": 126,
+      "C2": 128,
+      "K2": 126,
+      "status": 0,
+      "h43": 5.75,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    }
+  ],
+  "mode": "joint copy of two separate singleton variables over a disjoint nonempty conditioner",
+  "candidate_orbits": 152,
+  "seconds": 125.45299999999406
+}

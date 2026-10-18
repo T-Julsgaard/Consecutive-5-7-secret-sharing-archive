@@ -1,4 +1,4 @@
-# Cyclic-consecutive secret sharing: c (5,7)
+# Cyclic-consecutive secret sharing: c(5,7)
 
 Participants are the residues 0,...,6 modulo 7. A set is authorized exactly when
 it contains five cyclically consecutive participants. Equivalently the minimal
@@ -46,7 +46,7 @@ for unauthorized sets. Partial leakage is rejected.
 
 ## Distinctions
 
-The unrestricted finite-alphabet optimum is c (5,7). Linear complexity, Shannon
+The unrestricted finite-alphabet optimum is c(5,7). Linear complexity, Shannon
 relaxations, and restricted decomposition optima are different quantities.
 In particular linear duality does not justify transferring unrestricted lower
 bounds between an access structure and its dual. Feasible polymatroids are
@@ -60,3 +60,5 @@ SciPy in `.deps`: `python -m pip install --target .deps numpy scipy`, then
 The saved witnesses verify without an LP solver. Additional experiment commands
 are in notes/entropy.md and notes/graph.md; the full objective is OBJECTIVE.md.
 
+
+Check the final equality certificate with `python graph/optimal_cover_rigidity.py`.

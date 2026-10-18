@@ -9,17 +9,17 @@ witnesses is claimed to be a probability distribution.
 
 **A construction-method barrier is also proved:** the standard additive
 objective for fractional (lambda,omega) decompositions into perfect ideal blocks
-has optimum 13/8 for complement (C 7), including asymmetric collections, nonlinear
+has optimum 13/8 for complement(C7), including asymmetric collections, nonlinear
 ideal blocks, and larger minimal authorized sets. It excludes partial leakage
 of a block secret, arbitrary correlated compositions, and custom compression.
 The classification lemma is classical; novelty of this application is unclaimed.
 
-The published interval **3/2 <= c (5,7) <= 13/8 is reproduced**. An explicit
+The published interval **3/2 <= c(5,7) <= 13/8 is reproduced**. An explicit
 13/8 vector-linear construction for the original seven-participant structure
 passes exact reconstruction/privacy checks for all 128 coalitions. No improved
 unrestricted bound or exact solution is claimed at this checkpoint. Research
 is continuing. Separately, the prior linear interval is [8/5,13/8]. The 8/5
-lower bound follows from the induced graph complement (P 6)=Gamma_93 and linear
+lower bound follows from the induced graph complement(P6)=Gamma_93 and linear
 duality, and is independently reproduced by a 57-term rational common-information
 certificate. This does not improve the unrestricted interval.
 
@@ -27,13 +27,13 @@ certificate. This does not improve the unrestricted interval.
 
 The definition uses finite alphabet cardinalities and an infimum over perfect
 schemes, as in Herranz--Saez, Definitions 2--7. With a uniform secret,
-H (S)=log|S| and H (X_i)<=log|S_i|; entropy lower bounds therefore apply to the
+H(S)=log|S| and H(X_i)<=log|S_i|; entropy lower bounds therefore apply to the
 requested cardinality ratio. The paper's Proposition 2 and Theorem 7 give
 the uniform lower bound 3/2. The upper endpoint 13/8 is stated after Theorem 9;
 the paper does not display its covering there. The reconstruction here supplies
 that certificate and explicit matrices.
 
-The dual is the graph access structure of complement (C 7): its minimal sets are
+The dual is the graph access structure of complement(C7): its minimal sets are
 the 14 nonconsecutive pairs. This is checked independently for all 128 sets.
 Only linear complexity is transferred through duality (paper Lemma 3).
 
@@ -51,14 +51,14 @@ The exact symmetric Shannon optimum is 3/2. A 17-variable,74-inequality LP has
 a rational primal and matching 12-term dual. The independent checker rebuilds
 the inequalities and checks all 256 secret/share entropy sets. Thirty-four
 additional exact coordinate certificates determine the symmetric optimal face:
-all orbit values are fixed except h ({0,1,3,5}) in [23/4,6], with H(S)=1.
+all orbit values are fixed except h({0,1,3,5}) in [23/4,6], with H(S)=1.
 At an attained maximum entropy ratio 3/2, all triples of participant shares
 must be mutually independent: their averaged entropy saturates each triple's
 subadditivity upper bound, forcing saturation before averaging too. Alphabet
 equality additionally forces every share to be uniform. These conditions
 exclude neither attainment nor an approaching family.
 
-The explicit point with h ({0,1,3,5})=23/4 passes 276,376,329 exact integer
+The explicit point with h({0,1,3,5})=23/4 passes 276,376,329 exact integer
 conditioned Ingleton tests, covering 17^8 normalized raw group substitutions.
 The scan and its coverage were independently reimplemented. Every resulting
 four-variable projection is in the Shannon-plus-Ingleton cone, which the
@@ -72,13 +72,14 @@ MEM-family consequence. Other five-variable inequalities remain open.
 
 For every nonempty disjoint original-variable group pair (C,K), one aggregate
 conditional copyZ has an exact 9-variable Shannon extension of the SAME point:
-h (Z,B)=h (C,B) for B subset K and I (Z;all originals|K)=0. The separate integer
+h(Z,B)=h(C,B) for B subset K and I(Z;all originals | K)=0. The separate integer
 checker verifies all 523 dihedral orbits, every elemental inequality, all copy
 identities and complete coverage. See copy_extensions/fixed_point_results.json.
 This rules out those single-copy LPs and separate-extension conjunctions,
 not joint multi-copy constructions with cross-auxiliary entropies.
 
-All 435 disjoint ordered AK pair orbits also admit exact extensions of that
+All 435 disjoint ordered AK pair orbits with at least two original variables
+in the left group also admit exact extensions of that
 same point, with every subset equality in the strong pair AK formulation.
 The separate standard-library checker verifies all nine-variable elemental
 inequalities and complete orbit coverage. This excludes the recorded disjoint
@@ -88,7 +89,7 @@ numerical obstruction. It has no exact feasibility certificate and supplies
 only bounded exploratory evidence.
 
 An exact cover-family barrier has been computed: fractional decompositions of
-complement (C 7) into complete multipartite graph pieces have optimum 13/8.
+complement(C7) into complete multipartite graph pieces have optimum 13/8.
 The dual edge-orbit prices are 3/4 for distance 2 and 7/8 for distance 3.
 Exhaustive enumeration checks every complete multipartite subgraph on these
 seven labeled vertices. This is an exact result about a restricted construction
@@ -151,3 +152,23 @@ profiles outside the ideal barrier. Expand construction searches deliberately
 in new fields, dimensions or structural families. Any improvement still needs
 an independently checked exact proof or all-coalition construction certificate.
 
+
+## Final equality-rigidity and joint-copy checkpoint
+
+Independent review confirms a sharper ideal-decomposition result. Only the
+baseline's two block types have zero dual slack; all singleton-OR pieces have
+positive slack. At an optimum, omega=0 and every authorized-edge coverage is
+tight. An exact rational left inverse proves the edge equations uniquely force
+weight 1/4 for each K_(1,1,2) rotation and 1/8 for each K_(2,3) rotation, after
+normalizing lambda=1. The participant loads then equal 13/8. This uniqueness
+concerns aggregate pair-profile weights in the additive perfect-ideal model,
+not the underlying share matrices or all secret-sharing schemes. The separate
+review is notes/optimal_cover_review.md and the exact artifact is
+graph/optimal_cover_rigidity_certificate.json.
+
+Jointly copying two separate original singleton variables was tested over all
+152 dihedral/swap orbits with disjoint nonempty conditioners, allowing the
+secret among the copied variables or conditioner. All were numerically feasible
+at 3/2 in 125.5 seconds. No exact extension witnesses were extracted; this is
+bounded exploratory evidence. The earlier 154-case sequential-copy experiment
+and this joint-copy experiment are distinct.

@@ -245,3 +245,24 @@ Run, using Python with NumPy available:
 
 The first four experiments use only Python's standard library. The scalar-piece
 stochastic search additionally uses NumPy.
+
+## Equality rigidity of the ideal decomposition objective
+
+The independent enumeration in graph/optimal_cover_rigidity.py checks all 4012
+multipartite components and all 127 singleton-OR profiles. Exactly fourteen
+labeled components, in the two baseline rotation types, have zero dual slack;
+none authorizes a distance-1 pair. Every singleton-OR profile has positive slack.
+
+If the additive objective attains 13/8, each positive-weight component must be
+tight, so omega=0. Normalize lambda=1. Equality in the summed dual forces all
+fourteen edge coverages to be 1 and all participant loads to be 13/8. The exact
+certificate supplies a rational L with L*A=I_14 for these edge/load equations,
+and L*b equals weight 1/4 on all K_(1,1,2) rotations and weight 1/8 on all K_(2,3)
+rotations. Thus those aggregate profile weights are unique. In fact the last
+seven columns of L vanish, so the edge equations alone are invertible.
+
+This classifies the reduced pair-profile mixture, not the underlying linear
+or nonlinear implementations. Zero-cost irrelevant pieces and splitting an
+identical piece do not affect the conclusion. Independent adversarial review,
+including a second enumeration and direct rational matrix multiplication,
+is preserved in notes/optimal_cover_review.md.
