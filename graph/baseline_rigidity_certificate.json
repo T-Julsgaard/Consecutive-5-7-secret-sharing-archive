@@ -1,0 +1,90 @@
+{
+  "field": 23,
+  "ambient_dimension": 29,
+  "secret_dimension": 8,
+  "authorized_pair_share_sum_ranks": {
+    "02": 25,
+    "03": 26,
+    "04": 26,
+    "05": 25,
+    "13": 25,
+    "14": 26,
+    "15": 26,
+    "16": 25,
+    "24": 25,
+    "25": 26,
+    "26": 26,
+    "35": 25,
+    "36": 26,
+    "46": 25
+  },
+  "local_necessary_projection_span_dimensions": [
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13
+  ],
+  "forbidden_pair_sum_data": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "share_sum_rank": 21,
+      "sum_with_secret_rank": 29
+    },
+    {
+      "pair": [
+        0,
+        6
+      ],
+      "share_sum_rank": 21,
+      "sum_with_secret_rank": 29
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "share_sum_rank": 21,
+      "sum_with_secret_rank": 29
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "share_sum_rank": 21,
+      "sum_with_secret_rank": 29
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "share_sum_rank": 21,
+      "sum_with_secret_rank": 29
+    },
+    {
+      "pair": [
+        4,
+        5
+      ],
+      "share_sum_rank": 21,
+      "sum_with_secret_rank": 29
+    },
+    {
+      "pair": [
+        5,
+        6
+      ],
+      "share_sum_rank": 21,
+      "sum_with_secret_rank": 29
+    }
+  ],
+  "intersection_of_forbidden_pair_share_sums_dimension": 0,
+  "scope": "Rules out fixed-source local linear postprocessing alone and secret-injective global quotient alone; no claim about their simultaneous combination."
+}

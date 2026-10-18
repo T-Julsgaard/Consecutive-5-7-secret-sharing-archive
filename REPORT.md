@@ -1,22 +1,39 @@
 # Research checkpoint: 2026-10-19
 
-The published interval **3/2 <= c(5,7) <= 13/8 is reproduced**. An explicit
+**The strongest verified finding is a barrier to lower-bound methods:** the
+explicit 3/2 polymatroid satisfies every universally valid homogeneous
+four-variable entropy inequality, with arbitrary overlapping groups and
+arbitrary common conditioning. The same point admits exact Shannon extensions
+for all 523 grouped single-copy cases modulo cycle symmetry. None of these
+witnesses is claimed to be a probability distribution.
+
+**A construction-method barrier is also proved:** the standard additive
+objective for fractional (lambda,omega) decompositions into perfect ideal blocks
+has optimum 13/8 for complement (C 7), including asymmetric collections, nonlinear
+ideal blocks, and larger minimal authorized sets. It excludes partial leakage
+of a block secret, arbitrary correlated compositions, and custom compression.
+The classification lemma is classical; novelty of this application is unclaimed.
+
+The published interval **3/2 <= c (5,7) <= 13/8 is reproduced**. An explicit
 13/8 vector-linear construction for the original seven-participant structure
 passes exact reconstruction/privacy checks for all 128 coalitions. No improved
 unrestricted bound or exact solution is claimed at this checkpoint. Research
-is continuing.
+is continuing. Separately, the prior linear interval is [8/5,13/8]. The 8/5
+lower bound follows from the induced graph complement (P 6)=Gamma_93 and linear
+duality, and is independently reproduced by a 57-term rational common-information
+certificate. This does not improve the unrestricted interval.
 
 ## 1. Established prior results reproduced
 
 The definition uses finite alphabet cardinalities and an infimum over perfect
 schemes, as in Herranz--Saez, Definitions 2--7. With a uniform secret,
-H(S)=log|S| and H(X_i)<=log|S_i|; entropy lower bounds therefore apply to the
+H (S)=log|S| and H (X_i)<=log|S_i|; entropy lower bounds therefore apply to the
 requested cardinality ratio. The paper's Proposition 2 and Theorem 7 give
 the uniform lower bound 3/2. The upper endpoint 13/8 is stated after Theorem 9;
 the paper does not display its covering there. The reconstruction here supplies
 that certificate and explicit matrices.
 
-The dual is the graph access structure of complement(C7): its minimal sets are
+The dual is the graph access structure of complement (C 7): its minimal sets are
 the 14 nonconsecutive pairs. This is checked independently for all 128 sets.
 Only linear complexity is transferred through duality (paper Lemma 3).
 
@@ -30,40 +47,107 @@ construction generator, and certificates/baseline_verification.json.
 
 ## 2. New verified work and structural results
 
+The exact symmetric Shannon optimum is 3/2. A 17-variable,74-inequality LP has
+a rational primal and matching 12-term dual. The independent checker rebuilds
+the inequalities and checks all 256 secret/share entropy sets. Thirty-four
+additional exact coordinate certificates determine the symmetric optimal face:
+all orbit values are fixed except h ({0,1,3,5}) in [23/4,6], with H(S)=1.
+At an attained maximum entropy ratio 3/2, all triples of participant shares
+must be mutually independent: their averaged entropy saturates each triple's
+subadditivity upper bound, forcing saturation before averaging too. Alphabet
+equality additionally forces every share to be uniform. These conditions
+exclude neither attainment nor an approaching family.
+
+The explicit point with h ({0,1,3,5})=23/4 passes 276,376,329 exact integer
+conditioned Ingleton tests, covering 17^8 normalized raw group substitutions.
+The scan and its coverage were independently reimplemented. Every resulting
+four-variable projection is in the Shannon-plus-Ingleton cone, which the
+primary four-variable cone theorem places inside the closed entropic cone.
+Continuity therefore proves that every valid homogeneous four-variable
+entropy inequality passes, including infinite families and overlapping groups.
+Ingleton is used to locate the relaxation point in that inner cone; it is not
+assumed valid for arbitrary distributions. See notes/non_shannon_literature.md
+for the full proof, citations, closure audit, and the specified 2026 five-variable
+MEM-family consequence. Other five-variable inequalities remain open.
+
+For every nonempty disjoint original-variable group pair (C,K), one aggregate
+conditional copyZ has an exact 9-variable Shannon extension of the SAME point:
+h (Z,B)=h (C,B) for B subset K and I (Z;all originals|K)=0. The separate integer
+checker verifies all 523 dihedral orbits, every elemental inequality, all copy
+identities and complete coverage. See copy_extensions/fixed_point_results.json.
+This rules out those single-copy LPs and separate-extension conjunctions,
+not joint multi-copy constructions with cross-auxiliary entropies.
+
+All 435 disjoint ordered AK pair orbits also admit exact extensions of that
+same point, with every subset equality in the strong pair AK formulation.
+The separate standard-library checker verifies all nine-variable elemental
+inequalities and complete orbit coverage. This excludes the recorded disjoint
+pair extensions, not overlapping, conditioned, or joint/iterated AK methods.
+The seeded two-copy search examined 154 cases in 180 seconds without a
+numerical obstruction. It has no exact feasibility certificate and supplies
+only bounded exploratory evidence.
+
 An exact cover-family barrier has been computed: fractional decompositions of
-complement(C7) into complete multipartite graph pieces have optimum 13/8.
+complement (C 7) into complete multipartite graph pieces have optimum 13/8.
 The dual edge-orbit prices are 3/4 for distance 2 and 7/8 for distance 3.
 Exhaustive enumeration checks every complete multipartite subgraph on these
 seven labeled vertices. This is an exact result about a restricted construction
 family, not a lower bound for arbitrary or all linear schemes. Its mathematical
-novelty has not been established.
+novelty has not been established. A separate enumeration checks all 4012 labeled
+multipartite pieces, including forbidden consecutive edges, and 127 singleton-OR
+pieces. Each obeys 6*(a 2-a 1)+7*(a 3-a 1)<=8*cost, where a_j counts pair authorization
+at distance j. An entropy lemma reduces every perfect ideal block's pair profile
+to such pieces without increasing cost. Summation proves the broader additive
+ideal (lambda,omega) decomposition optimum 13/8. See notes/graph.md and its separate
+adversarial review notes/ideal_barrier_review.md for the precise scope.
+
+Exact certificates also obstruct two narrow compression operations on the
+particular baseline: proper local linear postprocessing alone, or a
+secret-injective source quotient alone retaining each full share image. They
+do not exclude combining the operations or finding a new arrangement.
 
 ## 3. Candidate arguments with gaps
 
-No unverified candidate is promoted to a theorem. The unrestricted optimum
-remains unresolved. Follow-up tracks are testing non-Shannon inequalities,
-common-information extensions valid for linear schemes, and weighted blocks
-beyond complete multipartite graphs.
+The unrestricted optimum remains unresolved. No joint distribution realizes
+the displayed polymatroid here. The graph track's conjectural cyclic weighted
+pair-information rank inequality could prove linear complexity 13/8, but has
+no proof. Finite searches support it only within their recorded scopes. Larger
+common-information, AK and joint-copy experiments are recorded separately;
+none is promoted to a theorem without independent exact checking.
 
 ## 4. Computational evidence and scope
 
 Core standard-library tests pass, including exhaustive tiny-distribution checks,
 known valid schemes, intentional privacy/reconstruction failures, vector partial
 leakage, and duality. Both baseline matrices pass all 128 exact rank checks.
-The entropy track reports a rational feasible Shannon polymatroid at 3/2 and a
-matching lower-bound certificate; its independent audit is being completed.
+The Shannon, optimal-face, graph common-information 8/5 and 523 single-copy
+certificates all pass their independent exact checkers. Six specified published
+weighted blocks overF 101, with 720 embeddings each modulo rotation, cannot
+improve the dictionary objective. Seeded coordinate searches overF 2/F_3 include
+scalar and two-dimensional secrets; no improvement was found. Every saved
+best witness has an independent rank check. Exact field, dimension, rank cap,
+seed and restart scopes are recorded in notes/graph.md and graph/*search*.json.
+These are not exhaustive searches over schemes.
 
 ## 5. Failed approaches
 
-Complete multipartite fractional covers cannot improve 13/8, by the exact dual
-certificate above. This does not rule out other decompositions, vector schemes,
-nonlinear schemes, or improvements to lower bounds.
+Shannon plus all grouped/common-conditioned homogeneous four-variable entropy
+inequalities cannot improve 3/2. The specified single-copy family also cannot
+remove the displayed point. Ideal-block additive decompositions cannot improve
+13/8. These are method barriers, not a solution of the target problem.
+
+A first rational reconstruction of numerical copy output failed its exact
+check; tighter solves repaired the export. An initial guess that all authorized
+baseline pair ranks were 26 was false: distance 2 gives 25, distance 3 gives 26.
+The corrected rigidity proof uses only distance 3. Neither failed guess was
+used as a theorem.
 
 ## 6. Next steps
 
-Independently check the Shannon certificate and examine the equality face.
-Exploit the known six-participant induced graph complement(P6), identified in
-the literature as Gamma_93, while preserving the distinction between its linear
-and unrestricted bounds. Test common-information and copy extensions and
-search for weighted graph blocks beyond the proved cover-family barrier.
+Seek intrinsically higher-variable entropy obstructions and carefully chosen
+joint-copy/AK extensions; avoid further four-variable catalogues. For linear
+schemes, attack the conjectural cyclic rank inequality or partial block-secret
+profiles outside the ideal barrier. Expand construction searches deliberately
+in new fields, dimensions or structural families. Any improvement still needs
+an independently checked exact proof or all-coalition construction certificate.
 

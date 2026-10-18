@@ -1,0 +1,37 @@
+{
+  "ambient": 5,
+  "max_share": 3,
+  "seed": 20261019,
+  "restarts_completed": 10000,
+  "allowed_subspaces": 291,
+  "best_dual_violation_numerator": 0,
+  "denominator": 8,
+  "cost": 5,
+  "counts": [
+    0,
+    2,
+    4
+  ],
+  "rows": [
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [],
+    [
+      3
+    ],
+    [
+      3
+    ],
+    []
+  ],
+  "updates": 66394,
+  "elapsed_seconds": 7.257,
+  "scope": "Stochastic coordinate-ascent search only; no global nonexistence conclusion."
+}

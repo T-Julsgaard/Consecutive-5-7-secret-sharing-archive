@@ -2,27 +2,76 @@
 
 ## 2026-10-19: problem audit and explicit baseline
 
-Hypothesis: the dual of the original access structure is complement(C7).
+Hypothesis: the dual of the original access structure is complement (C 7).
 Result: independently enumerating all subsets from cyclic runs, complements
 of adjacent pairs, and dual graph edges agrees for all 128 sets. The maximal
 unauthorized coalitions of the original structure are the complements of the
 14 nonconsecutive pairs.
 
 Hypothesis: the asserted 13/8 upper bound comes from a fractional ideal graph
-cover. Result: rotations of K_(2,3) with weight1/8 and K_(1,1,2) with weight1/4
-cover every graph edge once and have vertex load13/8. An explicit 21-block
+cover. Result: rotations of K_(2,3) with weight 1/8 and K_(1,1,2) with weight 1/4
+cover every graph edge once and have vertex load 13/8. An explicit 21-block
 MDS realization over F_23 and its code dual both pass the separate verifier.
 
 Hypothesis: another complete multipartite cover improves the upper bound.
 Result: exhaustive exact enumeration and a matching edge-orbit dual prove
-optimum13/8 in that restricted family. Next step: allow nonideal asymmetric or
+optimum 13/8 in that restricted family. Next step: allow nonideal asymmetric or
 partially reconstructing graph pieces.
 
 Runtime note: the installed WindowsApps Python launcher was inaccessible in
-the sandbox. The bundled Python3.12 interpreter works. SciPy1.18.1 and
-SymPy1.14.0 were downloaded into ignored .deps for bounded optimization;
+the sandbox. The bundled Python 3.12 interpreter works. SciPy 1.18.1 and
+SymPy 1.14.0 were downloaded into ignored .deps for bounded optimization;
 baseline verification has no dependence on them. No paid compute is used.
 
 Usage policy: user clarified that sleep begins at 10% remaining (90% consumed)
 in the five-hour window. Check usage periodically and checkpoint before the
 cutoff; schedule resumption at the reported reset time. Do not publish.
+
+## Exact method barriers
+
+The Shannon optimum 3/2 and one-dimensional symmetric optimal face now have
+independently checked rational primal/dual certificates. At an attained 3/2
+endpoint all triples of shares must be independent, by saturation of averaged
+subadditivity. This does not exclude an approaching family.
+
+Hypothesis: a larger four-variable non-Shannon library cuts the point.
+Result: the 276,376,329-entry conditioned/overlapping Ingleton scan, independently
+reproduced, plus the primary four-variable cone theorem, proves ALL homogeneous
+four-variable entropy inequalities pass. The detailed proof and the careful
+closure audit for a specific 2026 five-variable MEM family are in the notes.
+
+Hypothesis: one aggregate conditional-copy extension improves the lower bound.
+Result: all 523 nonempty disjoint (C,K) orbits admit exact extensions of the SAME
+point h43=23/4. Independent integer checks verify all 9-variable Shannon and
+copy constraints plus complete coverage. Joint auxiliary entropies remain a
+different route. The first rational export had a failed exact check; tighter
+tolerances and re-solving repaired it. Floating feasibility was never the
+final certificate. Both flexible-face and fixed-point witnesses are preserved.
+
+The prior linear 8/5 bound from Gamma_93 is reproduced by a common-information
+LP with a separately reconstructed 57-term exact dual. It is not a lower bound
+for arbitrary schemes on the original structure.
+
+The 13/8 cover dual extends to the standard additive (lambda,omega) objective
+for all perfect ideal blocks. Independent enumeration checks 4012 multipartite
+and 127 singleton-ORpieces, and the classical pair-profile lemma handles larger
+minimal sets and nonlinear ideal blocks. Partial block-secret leakage and
+arbitrary correlated compositions remain outside this method barrier.
+
+Six specified published nonideal pieces overF 101 and bounded coordinate-ascent
+searches overF 2/F_3 found no improvement; see track notes for exact scopes.
+The conjectural cyclic weighted linear-rank inequality remains unproved.
+An attempted baseline compression used a false all-pair-rank 26 guess:
+distance 2 rank is 25. The corrected narrow rigidity proof uses distance 3 rank 26.
+
+Restart heartbeat created: resume-cyclic-secret-sharing-research-after-usage-reset,
+at 05:24 Europe/Copenhagen following the reported 05:23:31 reset on 2026-10-19.
+Subsequent runs must check usage and update the heartbeat to the next actual
+reset. Stay quiet if unchanged. Continue research at the new frontier.
+
+Final extension checkpoint: all 435 disjoint ordered AK pair orbits admit
+independently checked exact extensions of the same 3/2 point. The stronger
+pair formulation includes every subset equality; overlapping or joint AK
+extensions remain outside this result. The seeded two-copy experiment
+(seed 20261019) completed 154 cases in 180.3 seconds, all numerically feasible.
+It has no exact extension certificates and is exploratory evidence only.

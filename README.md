@@ -1,4 +1,4 @@
-# Cyclic-consecutive secret sharing: c(5,7)
+# Cyclic-consecutive secret sharing: c (5,7)
 
 Participants are the residues 0,...,6 modulo 7. A set is authorized exactly when
 it contains five cyclically consecutive participants. Equivalently the minimal
@@ -23,6 +23,14 @@ python graph/generate_baseline.py
 python make_dual.py
 python verify_scheme.py graph/baseline_graph_13_8.json constructions/cyclic_5_7_13_8.json --output certificates/baseline_verification.json
 python entropy/shannon.py
+python entropy/check_certificate.py
+python entropy/check_extensions.py
+python entropy/check_extensions.py --ci entropy/graph_ci_certificate.json
+python entropy/check_ak.py entropy/ak_disjoint_uniform.json
+python graph/verify_ideal_barrier.py
+python graph/verify_piece_search.py
+python graph/baseline_rigidity.py
+python copy_extensions/check.py copy_extensions/fixed_point_results.json
 ```
 
 The construction generator and verifier use independent implementations of
@@ -38,9 +46,17 @@ for unauthorized sets. Partial leakage is rejected.
 
 ## Distinctions
 
-The unrestricted finite-alphabet optimum is c(5,7). Linear complexity, Shannon
+The unrestricted finite-alphabet optimum is c (5,7). Linear complexity, Shannon
 relaxations, and restricted decomposition optima are different quantities.
 In particular linear duality does not justify transferring unrestricted lower
 bounds between an access structure and its dual. Feasible polymatroids are
 not asserted to be entropic or realizable schemes.
+
+All certificate checks above require only the standard library. Re-running the
+large four-variable integer scan requires NumPy:
+`python entropy/conditioned_overlap_scan.py`. Copy-search generation also needs
+SciPy in `.deps`: `python -m pip install --target .deps numpy scipy`, then
+`python copy_extensions/search.py --seconds 180 --certify --fix-t 23/4 --output copy_extensions/fixed_point_results.json`.
+The saved witnesses verify without an LP solver. Additional experiment commands
+are in notes/entropy.md and notes/graph.md; the full objective is OBJECTIVE.md.
 

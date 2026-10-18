@@ -1,0 +1,17 @@
+{
+  "inequality": "6*(a2-a1)+7*(a3-a1) <= 8*cost",
+  "exhaustive_labeled_piece_counts": {
+    "multipartite": 4012,
+    "singleton_OR": 127
+  },
+  "max_left_side_by_cost": {
+    "1": 0,
+    "2": 13,
+    "3": 20,
+    "4": 32,
+    "5": 40,
+    "6": 40,
+    "7": 46
+  },
+  "all_verified": true
+}
