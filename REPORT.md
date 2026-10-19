@@ -547,3 +547,47 @@ cut emerges. A common-information shortcut is rejected by an exact local
 counterexample. Full proofs, controls, source and screen scope:
 `notes/unrestricted_sprint_piece6.md`. The stable manuscript is unchanged;
 this focused piece stops at its local checkpoint with no push.
+
+## 15. Closed stability and shared-secret completion, piece 7
+
+20 October 2026. **The bounds remain 50/33 to 8/5.** No nonlinear
+construction, endpoint exclusion, or improved infimum bound is established.
+
+A quantitative consequence of the existing certificate fills part of the
+previous robustness gap. For delta=average_i H(X_i)-(50/33)H(S), any auxiliary
+Z and eta=max_private_U H(Z|X_U) satisfy
+
+    I(X_P;Z)+(18/7)sum_i I(X_i;Z)+21 I(S;Z)
+        <=57 delta+(620/11)eta.
+
+If Z is a function of all shares, H(Z)<=57 delta+(620/11)eta follows.
+This is dimension independent and valid on almost-entropic extensions
+with exact original perfectness. No uniform-secret premise is needed.
+The proof extracts joint-entropy estimates with slopes -18 and 39 from
+the rank-17 face, then lifts the source certificate before privacy
+substitution and conditions on Z. Exact coefficient identities and a
+separate adversarial review pass. This strengthens the previous limited
+component-information estimate, but does not produce a nontrivial
+approximately common variable. All 3,840 literal aggregates in the final
+adaptive profile pass the new inequalities exactly.
+
+A different coupling draws one fresh secret T independent of the whole
+original scheme, then completes missing pairs for several private bases
+using that SAME T. Each refreshed tuple has the original scheme law.
+The fixed one-base Shannon model admits an independently checked exact
+endpoint point; it also passes all new conditional tests on its 2,048
+literal aggregates. The two-base model is unresolved: two bounded runs
+time out, while an interior-point candidate's coordinatewise rational
+reconstruction violates an exact CMI. This rejects the saved point only.
+
+Exact endpoint resampling operators for neighboring cycle edges commute.
+A finite nonabelian control disproves inferring global independent edge
+factors from only the reduced local product conditions and connectedness.
+A separate padding argument shows normalized entropy/alphabet stability
+need not imply total-variation closeness to a uniform actual support law.
+Neither control is a near-50/33 construction or endpoint witness.
+
+Full proof, exact scopes, numerical failure witness, reproduction commands
+and next extraction/compatibility target:
+`notes/unrestricted_sprint_piece7.md`. The manuscript and stable branch
+remain unchanged. This focused piece stops at a local checkpoint; no push.

@@ -595,3 +595,60 @@ No bound improvement, endpoint exclusion, construction, manuscript change
 or push. Checkpoint: notes/unrestricted_sprint_piece6.md. Stop after this
 focused piece; further work needs global compatibility or a robust
 alphabet-independent argument rather than repeated local counts/screens.
+
+## Focused stability and completion piece 7: 20 October 2026
+
+Reviewed all six focused checkpoints and current exact barriers. Chose a
+direct conditional-entropy approach to the finite component proof's robust
+gap, with an independent global-compatibility track. Found a closed
+quantitative implication already latent in the existing certificate:
+Hfull is between (89/11)HS-18delta and (89/11)HS+39delta. Exact row
+elimination, with the G0<=4delta budget, verifies both slopes. Conditioning
+on any exact common private function then bounds its full entropy by
+57delta, strengthening the prior singleton-information-only observation.
+
+Lifted the same source/Shannon identity before substituting private
+independence. Signed privacy corrections have negative lower-bound total
+620/11. After conditioning on arbitrary Z, each private leakage is at
+most eta-I(S;Z), eta=max_private_U H(Z|U). This gives the closed inequality
+I(X;Z)+18 average_i I(X_i;Z)+21 I(S;Z)<=57delta+(620/11)eta. Independent
+proof review checks signs, Z-fixed participant averaging, omitted zero
+rows, and almost-entropic contraction. No exact-recovery approximants or
+uniform-secret premise are assumed. For extracting a gap from H(Z), the
+function-of-all-shares premise is explicit. No extraction theorem yet.
+
+All three conditional inequalities pass every one of the 3,840 literal
+aggregates of the final adaptive 4+2 exact profile. Root additionally
+tests all 2,048 literal aggregates of the new one-base refresh witness;
+all pass. These are fixed-profile tests, not almost-entropic realizations.
+
+New coupling: draw T independent of (S,X), then conditionally sample each
+selected missing pair from its original kernel given (T,private base).
+Use the SAME T at all bases. Privacy proves each refreshed marginal has
+the original full law; at endpoint every completion is deterministic.
+Fixed auxiliary counts have bounded normalized entropies, hence a valid
+compactness bridge. The one-base 11-variable model has a simple exact
+point accepted by a separate full-profile verifier, including 28,160 CMIs,
+all marginal/independence/functionality equations and a mutation control.
+
+Two bases {0,2},{0,3}: 5,178 free coordinates, 112,592 distinct Shannon rows.
+One-thread dual-simplex 35-second and zero-objective 20-second runs time
+out without primals. A 30-second IPM run returns a numerical point; its
+rational reconstruction fails I(0;1|mask8144), normalized slack
+-16237/9426084009964533824. Root supplies a separate exact rejection
+checker. Two-base feasibility is unresolved, and no more runs launched.
+Only these calculations use approved local access to the existing SciPy
+files, unavailable inside the sandbox. No paid/remote compute.
+
+Endpoint global heat-bath operators on neighboring adjacent pairs commute,
+with ranks b^250 and product rank b^233 in ambient b^267. An exact 192-row
+S3 x C2^5 control has local product fibers, all private-type erasure recovery
+and connectivity, but distant operators do not commute. It refutes only
+the reduced-premise global independent-edge inference, not the endpoint.
+Independent-noise padding also refutes a necessary total-variation-to-
+uniform inference at negligible normalized entropy/alphabet cost. Actual
+F17 padded families approach 8/5; near 50/33 remains conditional only.
+
+No stronger bound, endpoint exclusion or construction. Main checkpoint:
+notes/unrestricted_sprint_piece7.md. Preserve stable manuscript, commit
+locally, stop after this bounded piece; heartbeat remains paused, no push.

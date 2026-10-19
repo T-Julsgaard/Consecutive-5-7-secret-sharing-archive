@@ -246,3 +246,26 @@ python research_sprint6/trades/check_private_fibers.py
 python research_sprint6/audit/check_entropy_mechanisms.py
 python research_sprint6/audit/six_variable_sum.py research_sprint5/adaptive_s3_4_2_cuts_exact.json --seconds 30
 ```
+
+## Closed stability and shared-secret completion, piece 7
+
+The existing certificate yields a dimension-independent bound on information
+nearly available to every maximal private coalition. It is valid for
+almost-entropic extensions as well as finite schemes. The missing step is
+to prove that near-optimal schemes force a substantial such variable.
+No main bound changes: 50/33 <= c(5,7) <= 8/5.
+
+A new shared-fresh-secret coupling has an exact one-base Shannon witness;
+its two-base feasibility remains unresolved. The numerical reconstruction
+failure is preserved with an exact rejecting row. Full mathematical scope:
+`notes/unrestricted_sprint_piece7.md`. Standard-library checks:
+
+```
+python research_sprint7/bridge/face_stability.py
+python research_sprint7/bridge/approximate_common_information.py
+python research_sprint7/bridge/screen_conditioned_bridge.py research_sprint5/adaptive_s3_4_2_cuts_exact.json
+python research_sprint7/bridge/check_noise_padding.py
+python research_sprint7/global/check_heat_bath.py
+python research_sprint7/refresh/check_refresh_profile.py research_sprint7/refresh/one_base.json
+python research_sprint7/refresh/check_rounding_rejection.py
+```

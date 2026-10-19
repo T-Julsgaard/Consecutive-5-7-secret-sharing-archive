@@ -353,3 +353,35 @@ no novelty claim follows. Exact parameter optimization, declared group
 pool, local common-part counterexample, finite-law controls and explicit
 nonattainment-versus-infimum limits are in notes/sprint6_entropy_audit.md,
 notes/sprint6_endpoint_review.md and notes/unrestricted_sprint_piece6.md.
+
+## Seventh focused piece: conditional stability and joint completions
+
+20 October 2026. The quantitative common-information inequality in this
+piece is derived from the already audited source construction in Csirmaz,
+*Revisiting the Stability of the Ingleton Inequality: A Tropicalization-Free
+Approach*, arXiv 2607.16773v1, and our existing exact certificate. It does
+not introduce a new copy or tightening theorem. The primary text was
+reopened during this piece: [source](https://arxiv.org/html/2607.16773v1).
+The additional ingredients are rational row identities, conditioning,
+privacy leakage bookkeeping and convexity/closure under entropy contraction.
+Independent derivation review: notes/sprint7_bridge_review.md.
+
+Focused searches on secret-sharing conditional/common information,
+commuting conditional expectations and fresh-secret copies did not
+establish historical priority for the present deductions. No novelty
+claim follows from that search. The shared-fresh-secret construction is
+proved directly by its finite conditional kernel in
+notes/sprint7_global_mechanism.md, not attributed to a searched theorem.
+
+A related term was checked to avoid conflation: Hajiabadi, Khazaei and
+Vahdani, *Randomness Recoverable Secret Sharing Schemes*, ITC 2023,
+DOI 10.4230/LIPIcs.ITC.2023.12, Section 1.2, requires every qualified set to
+recover the dealer randomness. This differs from the present endpoint
+statement that a private coalition together with the secret determines
+the full share tuple. Its RR-class bounds are not used as unrestricted
+bounds here. [Primary paper](https://d-nb.info/1367153867/34).
+
+The exact stability inequalities, local operator counterexample and
+padding control have no historical-priority assertion. No new published
+bound for cyclic (5,7) was identified in this focused search, and no claim
+of an exhaustive literature review or independent human peer review is made.
