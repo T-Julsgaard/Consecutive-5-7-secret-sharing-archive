@@ -1,0 +1,73 @@
+{
+  "verified": true,
+  "elemental_rows": 1800,
+  "weight_coefficients": {
+    "H:0": 8,
+    "I:-1": 112,
+    "I:0": 1596,
+    "I:1": 84
+  },
+  "rank_grid": "1/4",
+  "promoted_secret_weight": "3/2",
+  "minimum_symmetric_singleton": "9/4",
+  "assumed_singleton_cap": "2",
+  "asymmetric_shannon_terms": 53,
+  "asymmetric_exact_expansion": {
+    "secret": "-6",
+    "16": "1",
+    "1": "2",
+    "4": "1"
+  },
+  "contradiction": "8 >= 9",
+  "shannon_dual_nonzero_terms": [
+    {
+      "label": "I(0;3|128)",
+      "weight": "1"
+    },
+    {
+      "label": "H(0|rest)",
+      "weight": "1"
+    },
+    {
+      "label": "I(0;3|246)",
+      "weight": "1/2"
+    },
+    {
+      "label": "I(0;2|250)",
+      "weight": "1/2"
+    },
+    {
+      "label": "I(0;1|116)",
+      "weight": "1/2"
+    },
+    {
+      "label": "I(0;1|100)",
+      "weight": "1/2"
+    },
+    {
+      "label": "I(0;2|248)",
+      "weight": "1/2"
+    },
+    {
+      "label": "I(0;2|98)",
+      "weight": "1/2"
+    },
+    {
+      "label": "I(0;3|208)",
+      "weight": "1/2"
+    },
+    {
+      "label": "I(0;1|176)",
+      "weight": "1/2"
+    },
+    {
+      "label": "I(0;2|192)",
+      "weight": "1/2"
+    },
+    {
+      "label": "I(0;1|160)",
+      "weight": "1/2"
+    }
+  ],
+  "conclusion": "No four uniform affine supports in (F3^2)^7 realize the access structure."
+}

@@ -1,5 +1,11 @@
 # Second piece: secret-dependent affine support switching
 
+**Sprint 4 update:** the four-secret uniform-affine target below is now
+proved impossible by an exact entropy-grid/Shannon argument. See
+`unrestricted_sprint_piece4.md` and `sprint4_affine_entropy.md`. The original
+proposal and its verification criteria are retained here as research
+history; larger secret blocks and general nonlinear supports remain open.
+
 Date: 2026-10-20. Status: a concrete construction target and exact verifier;
 **no satisfying construction and no bound improvement**. The interval remains
 `50/33 <= c(5,7) <= 8/5`.
