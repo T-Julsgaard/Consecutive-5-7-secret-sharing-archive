@@ -1,0 +1,193 @@
+{
+  "weighted_piece_witnesses": [
+    {
+      "file": "vector_d3_r8_m5_seed20261019.json",
+      "singleton_private": true,
+      "share_ranks": [
+        3,
+        3,
+        3,
+        4,
+        3,
+        4,
+        3
+      ],
+      "pair_totals": [
+        0,
+        12,
+        16
+      ],
+      "cost": 23,
+      "integer_dual_violation": 0,
+      "verified": true
+    },
+    {
+      "file": "vector_d3_r8_m5_seed20261019_fixed4555555.json",
+      "singleton_private": true,
+      "share_ranks": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "pair_totals": [
+        0,
+        19,
+        20
+      ],
+      "cost": 34,
+      "integer_dual_violation": -18,
+      "verified": true
+    }
+  ],
+  "perfect_schemes": [
+    {
+      "name": "SAT binary test",
+      "valid": true,
+      "field": 2,
+      "secret_dim": 1,
+      "random_dim": 1,
+      "share_lengths": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "share_ranks": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "ratio": "1",
+      "coalitions_checked": 128,
+      "failures": [],
+      "file": "graph_round2\\sat_test_candidate.json"
+    },
+    {
+      "name": "Independent component/Vandermonde lift for complement(C7)",
+      "valid": true,
+      "field": 17,
+      "secret_dim": 5,
+      "random_dim": 13,
+      "share_lengths": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "share_ranks": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "ratio": "8/5",
+      "coalitions_checked": 128,
+      "failures": [],
+      "file": "graph_round2\\component_lift_F17.json"
+    },
+    {
+      "name": "Independent component/Vandermonde lift for complement(C7)",
+      "valid": true,
+      "field": 101,
+      "secret_dim": 5,
+      "random_dim": 13,
+      "share_lengths": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "share_ranks": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "ratio": "8/5",
+      "coalitions_checked": 128,
+      "failures": [],
+      "file": "graph_round2\\component_lift_F101.json"
+    },
+    {
+      "name": "Quotient-atom lift for complement(C7)",
+      "valid": true,
+      "field": 101,
+      "secret_dim": 5,
+      "random_dim": 13,
+      "share_lengths": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "share_ranks": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "ratio": "8/5",
+      "coalitions_checked": 128,
+      "failures": [],
+      "file": "entropy_round2\\graph_8_5_F101.json"
+    },
+    {
+      "name": "Cyclic(5,7), explicit8/5 over F17 via component lift and code duality",
+      "valid": true,
+      "field": 17,
+      "secret_dim": 5,
+      "random_dim": 38,
+      "share_lengths": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "share_ranks": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "ratio": "8/5",
+      "coalitions_checked": 128,
+      "failures": [],
+      "file": "constructions\\cyclic_5_7_8_5.json"
+    }
+  ]
+}

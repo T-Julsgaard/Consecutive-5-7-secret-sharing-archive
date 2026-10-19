@@ -1,0 +1,25 @@
+{
+  "field": 2,
+  "secret_dim": 3,
+  "random_dim": 8,
+  "share_caps": [
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "timeout_seconds": 120,
+  "seed": 1,
+  "full_anchor_random_span": true,
+  "neighbor_intersection": 0,
+  "answer": "unknown",
+  "build_seconds": 0.119,
+  "total_seconds": 120.166,
+  "constraints": 82,
+  "solver": "5.3.1",
+  "reason_unknown": "timeout",
+  "scope": "Existential exact finite-field matrix search. Full-anchor gauge additionally assumes forbidden pair(0,1) spans the random row space."
+}

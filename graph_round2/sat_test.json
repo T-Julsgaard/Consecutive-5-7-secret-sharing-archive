@@ -1,0 +1,25 @@
+{
+  "field": 2,
+  "secret_dim": 1,
+  "random_dim": 1,
+  "share_caps": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+  ],
+  "timeout_seconds": 10,
+  "seed": 1,
+  "full_anchor_random_span": true,
+  "answer": "sat",
+  "build_seconds": 0.015,
+  "total_seconds": 0.018,
+  "constraints": 28,
+  "solver": "5.3.1",
+  "reason_unknown": null,
+  "scope": "Existential exact finite-field matrix search. Full-anchor gauge additionally assumes forbidden pair(0,1) spans the random row space.",
+  "candidate": "sat_test_candidate.json"
+}

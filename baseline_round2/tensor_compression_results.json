@@ -1,0 +1,192 @@
+{
+  "description": "Bounded exact tensor search for coupled compression of vectorized baselines.\n\nTwo participants lose one row each; one source constraint is imposed. Bilinear\nquotient/local evaluations are linearized by allowing several baseline copies.\nOnly the stated sufficient family and finitely many samples are searched.\n",
+  "field": 23,
+  "seed": 20261019,
+  "samples_per_pattern": 30,
+  "patterns": [
+    {
+      "compressed_participants": [
+        0,
+        2
+      ],
+      "source_dimension": 5,
+      "local_dimension": 4,
+      "samples": 0,
+      "tensor_dimension": 20,
+      "blocked_required_evaluation": true,
+      "blocked_labels": [
+        "reconstruction0,4",
+        "reconstruction2,5"
+      ]
+    },
+    {
+      "compressed_participants": [
+        0,
+        2
+      ],
+      "source_dimension": 4,
+      "local_dimension": 6,
+      "samples": 0,
+      "tensor_dimension": 24,
+      "blocked_required_evaluation": true,
+      "blocked_labels": [
+        "reconstruction0,4",
+        "reconstruction2,5"
+      ]
+    },
+    {
+      "compressed_participants": [
+        0,
+        2
+      ],
+      "source_dimension": 4,
+      "local_dimension": 6,
+      "samples": 0,
+      "tensor_dimension": 24,
+      "blocked_required_evaluation": true,
+      "blocked_labels": [
+        "reconstruction0,4",
+        "reconstruction2,5"
+      ]
+    },
+    {
+      "compressed_participants": [
+        0,
+        2
+      ],
+      "source_dimension": 3,
+      "local_dimension": 8,
+      "samples": 0,
+      "tensor_dimension": 24,
+      "blocked_required_evaluation": true,
+      "blocked_labels": [
+        "reconstruction0,4",
+        "reconstruction2,5"
+      ]
+    },
+    {
+      "compressed_participants": [
+        0,
+        2
+      ],
+      "source_dimension": 1,
+      "local_dimension": 8,
+      "samples": 0,
+      "tensor_dimension": 8,
+      "blocked_required_evaluation": true,
+      "blocked_labels": [
+        "privacy0,6",
+        "privacy0,1",
+        "reconstruction0,4",
+        "reconstruction0,3",
+        "privacy2,1",
+        "reconstruction2,5"
+      ]
+    },
+    {
+      "compressed_participants": [
+        0,
+        2
+      ],
+      "source_dimension": 1,
+      "local_dimension": 8,
+      "samples": 0,
+      "tensor_dimension": 8,
+      "blocked_required_evaluation": true,
+      "blocked_labels": [
+        "privacy0,1",
+        "reconstruction0,4",
+        "privacy2,1",
+        "privacy2,3",
+        "reconstruction2,6",
+        "reconstruction2,5"
+      ]
+    },
+    {
+      "compressed_participants": [
+        0,
+        3
+      ],
+      "source_dimension": 5,
+      "local_dimension": 0,
+      "samples": 0
+    },
+    {
+      "compressed_participants": [
+        0,
+        3
+      ],
+      "source_dimension": 4,
+      "local_dimension": 0,
+      "samples": 0
+    },
+    {
+      "compressed_participants": [
+        0,
+        3
+      ],
+      "source_dimension": 2,
+      "local_dimension": 2,
+      "samples": 0,
+      "tensor_dimension": 4,
+      "blocked_required_evaluation": true,
+      "blocked_labels": [
+        "privacy0,6",
+        "privacy0,1"
+      ]
+    },
+    {
+      "compressed_participants": [
+        0,
+        3
+      ],
+      "source_dimension": 2,
+      "local_dimension": 2,
+      "samples": 0,
+      "tensor_dimension": 4,
+      "blocked_required_evaluation": true,
+      "blocked_labels": [
+        "privacy3,2",
+        "privacy3,4"
+      ]
+    },
+    {
+      "compressed_participants": [
+        0,
+        3
+      ],
+      "source_dimension": 1,
+      "local_dimension": 2,
+      "samples": 0,
+      "tensor_dimension": 1,
+      "blocked_required_evaluation": true,
+      "blocked_labels": [
+        "privacy0,6",
+        "privacy0,1",
+        "privacy3,2",
+        "privacy3,4"
+      ]
+    },
+    {
+      "compressed_participants": [
+        0,
+        3
+      ],
+      "source_dimension": 1,
+      "local_dimension": 2,
+      "samples": 0,
+      "tensor_dimension": 1,
+      "blocked_required_evaluation": true,
+      "blocked_labels": [
+        "privacy0,6",
+        "privacy0,1",
+        "privacy3,2",
+        "privacy3,4"
+      ]
+    }
+  ],
+  "candidates_checked": 0,
+  "success": false,
+  "failures": {},
+  "seconds": 1.5939999999973224
+}
