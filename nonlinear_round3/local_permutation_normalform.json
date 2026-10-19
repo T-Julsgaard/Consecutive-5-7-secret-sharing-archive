@@ -1,0 +1,713 @@
+{
+  "scope": "All 24 permutations of four symbols; one conditional fiber only.",
+  "not_a_seven_share_scheme": true,
+  "field": 2,
+  "invertible_matrix_count": 6,
+  "affine_permutation_count": 24,
+  "all_four_symbol_permutations_covered": true,
+  "adjacent_swap_commuting_squares_checked": 24,
+  "representations": [
+    {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "translation": [
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "translation": [
+        0,
+        0
+      ],
+      "permutation": [
+        0,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        1,
+        0
+      ],
+      "permutation": [
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        1,
+        0
+      ],
+      "permutation": [
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        1,
+        0
+      ],
+      "permutation": [
+        1,
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "translation": [
+        1,
+        0
+      ],
+      "permutation": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        1,
+        0
+      ],
+      "permutation": [
+        1,
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "translation": [
+        1,
+        0
+      ],
+      "permutation": [
+        1,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "translation": [
+        0,
+        1
+      ],
+      "permutation": [
+        2,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        0,
+        1
+      ],
+      "permutation": [
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "translation": [
+        0,
+        1
+      ],
+      "permutation": [
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        0,
+        1
+      ],
+      "permutation": [
+        2,
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        0,
+        1
+      ],
+      "permutation": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        0,
+        1
+      ],
+      "permutation": [
+        2,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "translation": [
+        1,
+        1
+      ],
+      "permutation": [
+        3,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        1,
+        1
+      ],
+      "permutation": [
+        3,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "translation": [
+        1,
+        1
+      ],
+      "permutation": [
+        3,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "translation": [
+        1,
+        1
+      ],
+      "permutation": [
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        1,
+        1
+      ],
+      "permutation": [
+        3,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "translation": [
+        1,
+        1
+      ],
+      "permutation": [
+        3,
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "example_keyed_permutations": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      2,
+      0,
+      1,
+      3
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ]
+  ],
+  "example_rows_S_Y_Z_W": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      3,
+      1
+    ],
+    [
+      1,
+      2,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      3
+    ],
+    [
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      1,
+      3,
+      3,
+      3
+    ],
+    [
+      2,
+      4,
+      2,
+      4
+    ],
+    [
+      2,
+      4,
+      1,
+      5
+    ],
+    [
+      2,
+      5,
+      0,
+      4
+    ],
+    [
+      2,
+      5,
+      3,
+      5
+    ],
+    [
+      3,
+      6,
+      3,
+      6
+    ],
+    [
+      3,
+      6,
+      1,
+      7
+    ],
+    [
+      3,
+      7,
+      0,
+      6
+    ],
+    [
+      3,
+      7,
+      2,
+      7
+    ]
+  ],
+  "projection_counts": {
+    "0": {
+      "support": 4,
+      "multiplicities": [
+        4
+      ]
+    },
+    "1": {
+      "support": 8,
+      "multiplicities": [
+        2
+      ]
+    },
+    "2": {
+      "support": 4,
+      "multiplicities": [
+        4
+      ]
+    },
+    "3": {
+      "support": 8,
+      "multiplicities": [
+        2
+      ]
+    },
+    "0,2": {
+      "support": 16,
+      "multiplicities": [
+        1
+      ]
+    },
+    "1,3": {
+      "support": 16,
+      "multiplicities": [
+        1
+      ]
+    },
+    "1,2": {
+      "support": 16,
+      "multiplicities": [
+        1
+      ]
+    },
+    "2,3": {
+      "support": 16,
+      "multiplicities": [
+        1
+      ]
+    }
+  }
+}

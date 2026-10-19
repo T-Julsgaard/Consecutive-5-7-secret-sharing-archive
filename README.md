@@ -6,6 +6,7 @@ authorized coalitions are the complements of adjacent pairs. The objective
 c(5,7) is the infimum of max_i log|share_i|/log|secret| over finite perfect schemes.
 
 The verified current result is 3/2<=c(5,7)<=8/5, and linear complexity is exactly 8/5.
+No finite perfect scheme attains 3/2; the unrestricted infimum remains open.
 The main scheme over F_17 has secret dimension 5, randomness 38, and eight field
 elements per participant. REPORT.md leads with the result and its limitations;
 SOURCES.md and the track notes contain proofs, prior art and unsuccessful work.
@@ -45,6 +46,7 @@ The original F_101 lift is independently regenerated with
 python entropy/check_certificate.py
 python entropy/check_extensions.py
 python endpoint_round3/check_face.py
+python endpoint_round3/check_dm.py higher_entropy_round3/dm_single_farkas.json
 python entropy/check_ak.py entropy/ak_disjoint_uniform.json
 python entropy_round2/check_graph_face.py
 python graph/verify_ideal_barrier.py
@@ -60,3 +62,8 @@ searches and large scans, not the main construction or its exact verification.
 Search scopes and commands are documented in notes/entropy.md,
 notes/entropy_round2.md, notes/graph.md and notes/higher_entropy.md. The complete
 original objective is preserved in OBJECTIVE.md. All commits remain local.
+
+The nonattainment check uses the prior Double Markov lemma, not a generic
+common-information assumption. Its six exact source terms imply an impossible
+sum over seven rotations. This rules out finite attainment and does not
+exclude a family approaching 3/2. See notes/endpoint_nonattainment.md.

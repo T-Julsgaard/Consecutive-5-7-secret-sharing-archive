@@ -136,3 +136,39 @@ source inequalities, verifies primal/dual certificates, enumerates every
 vertex and checks the full projected system. A separate agent reviewed
 the proof and checker. This is a relaxation/attainment structure theorem,
 not a stronger uniform lower bound or a finite scheme.
+
+## Nonlinear finite nonattainment at 3/2
+
+The full endpoint face yields two exact Double Markov premises for
+E={1,2,4}, X=X0, Y=X5, Z=X6. The prior conditional common-part lemma supplies
+U containing E and determined by (E,X) and (E,Y). Five Shannon CMIs and
+the resulting Markov equality force h(90)-h(86)>=1/2. Seven rotations sum
+to a contradiction. An exact six-term Farkas certificate was extracted,
+then independently checked with a separately implemented closure system.
+A stronger symbolic audit treats all seven exceptional entropies as separate
+symbols and cancels the auxiliaries one at a time, so no entropy symmetry or
+simultaneous auxiliary assumption is needed. See notes/endpoint_nonattainment.md.
+
+Result: no finite perfect scheme attains ratio 3/2. This is not a uniform
+lower bound above 3/2; an approaching sequence remains possible. The limiting
+validity of this common-part argument is unresolved. Exact endpoint code,
+group and quasigroup construction searches are now retired as impossible.
+Earlier support/color reductions and narrower quasi-uniform obstructions
+remain preserved, including a local counterexample to forced marginal
+uniformity. A direct exhaustive scan of conditional Ingleton consequences
+with endpoint-identically-zero Double Markov premises did not refine the
+symmetric endpoint interval; its precise scope is recorded in
+endpoint_round3/conditional_ingleton.json.
+
+The overlapping AK track completed all 1,937 new directed flat-pair orbits.
+Together with existing disjoint cases and independently checked modular and
+singleton constructions, this certifies the full one-step AK property over
+all 48,400 ordered flat pairs. The same point has a full fifteen-variable
+cyclic seven-AK extension, 112 exact iterated designs, and the explicitly
+limited fourteen-auxiliary local model. No uniform lower-bound improvement
+was found. This supplies a concrete nonentropic one-step-AK-compliant point;
+its almost-entropic status remains open.
+
+Usage checkpoint: the five-hour reset is 2026-10-19 19:20:55 Europe/Copenhagen.
+The resumption heartbeat is scheduled for 19:22 and records the new
+nonattainment theorem, the unchanged infimum bounds, and retired searches.

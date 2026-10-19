@@ -49,3 +49,27 @@ not a claim of an already published result or an exhaustive novelty search.
 See notes/eight_fifths.md and the independently recorded literature/proof audit
 in notes/eight_fifths_review.md. The unrestricted lower bound remains 3/2;
 unrestricted complexity-preserving duality is never assumed.
+
+## Endpoint nonattainment and combinatorial context
+
+The 2026-10-19 continuation derives finite nonattainment of 3/2 directly for
+the original access structure. The independent exact certificate and readable
+proof are in notes/endpoint_nonattainment.md. A bounded primary-source search
+located no prior statement of this specialized result; this is not an
+exhaustive novelty claim or a proof of a strict gap for the infimum.
+
+Tarik Kaced and Andrei Romashchenko, *Conditional Information Inequalities for
+Entropic and Almost Entropic Points*, [arXiv:1207.5742](https://arxiv.org/pdf/1207.5742),
+Section III-C, Lemma 1, supplies the prior Double Markov common-part lemma.
+The exact zero premises are independently verified on the endpoint face.
+Their four-variable almost-entropic implications do not automatically prove
+limiting validity of the new higher-variable application.
+
+Ryoh Fuji-Hara and Ying Miao, *Ideal Secret Sharing Schemes: Combinatorial
+Characterizations, Certain Access Structures, and Related Geometric Problems*,
+[arXiv:2304.08741](https://arxiv.org/pdf/2304.08741), Sections 1--2,
+describes the established colored-array model and uniqueness/balance conditions.
+The work was published in 2009 and uploaded to arXiv in 2023. Its ideal-scheme
+characterizations do not directly establish the specialized nonideal support
+counts derived here. The code/color reformulation is credited as standard
+background, with the forced endpoint counts derived separately.

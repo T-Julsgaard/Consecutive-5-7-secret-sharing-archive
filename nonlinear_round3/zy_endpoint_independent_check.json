@@ -1,0 +1,175 @@
+{
+  "independent_check_passed": true,
+  "algebra_small_assignments": 4913,
+  "random_full_group_algebra_tests": 20000,
+  "normalized_ABE_triples_before_symmetry": 198593,
+  "global_ABE_orbits": 15255,
+  "points": [
+    {
+      "t": "23/4",
+      "minimum_slack": "0",
+      "exact_CD_tests": 276376329,
+      "all_Shannon_and_perfectness": true,
+      "all_grouped_common_conditioned_ZY": true
+    },
+    {
+      "t": "47/8",
+      "minimum_slack": "0",
+      "exact_CD_tests": 276376329,
+      "all_Shannon_and_perfectness": true,
+      "all_grouped_common_conditioned_ZY": true
+    }
+  ],
+  "exact_symmetric_ZY_interval": [
+    "23/4",
+    "47/8"
+  ],
+  "upper_witness": {
+    "groups": [
+      43,
+      45,
+      57,
+      64,
+      0
+    ],
+    "slack": "47/2-4*t"
+  },
+  "unsymmetrized_rotated_rows": [
+    {
+      "groups": [
+        43,
+        45,
+        57,
+        64,
+        0
+      ],
+      "constant": "-1/2",
+      "z_coefficients": [
+        "2",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "groups": [
+        86,
+        90,
+        114,
+        1,
+        0
+      ],
+      "constant": "-1/2",
+      "z_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "groups": [
+        45,
+        53,
+        101,
+        2,
+        0
+      ],
+      "constant": "-1/2",
+      "z_coefficients": [
+        "0",
+        "2",
+        "2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "groups": [
+        90,
+        106,
+        75,
+        4,
+        0
+      ],
+      "constant": "-1/2",
+      "z_coefficients": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "groups": [
+        53,
+        85,
+        23,
+        8,
+        0
+      ],
+      "constant": "-1/2",
+      "z_coefficients": [
+        "0",
+        "0",
+        "2",
+        "2",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "groups": [
+        106,
+        43,
+        46,
+        16,
+        0
+      ],
+      "constant": "-1/2",
+      "z_coefficients": [
+        "2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "groups": [
+        85,
+        86,
+        92,
+        32,
+        0
+      ],
+      "constant": "-1/2",
+      "z_coefficients": [
+        "0",
+        "0",
+        "0",
+        "2",
+        "2",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "quasiuniform_prime_base_grid_assignments_checked": 128,
+  "quasiuniform_prime_base_feasible_assignments": 0,
+  "elapsed_seconds": 17.734
+}

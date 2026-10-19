@@ -8,6 +8,12 @@ The upper bound improves the published 13/8 by 1/40. Moreover, **the optimal
 linear information ratio is exactly 8/5**, attained by the exhibited scheme.
 The unrestricted optimum remains open; no unrestricted 8/5 lower bound is claimed.
 
+**Further verified result: no finite perfect scheme attains ratio 3/2.**
+An exact six-term certificate, a separate symbolic checker, and a readable
+Double Markov argument prove nonattainment even for nonlinear schemes.
+Every finite scheme therefore has ratio strictly greater than 3/2, but the
+infimum could still equal 3/2. No uniform positive gap is claimed.
+
 The main construction is deterministic over F_17. For the original cyclic
 access structure its secret is in F_17^5, it uses 38 independent uniform random
 coordinates, and every share is in F_17^8. Both the graph scheme and its
@@ -124,6 +130,22 @@ six-tuple and the full tuple to have entropy 8H(S). These statements require
 no symmetry of the scheme. See notes/endpoint_face_round3.md and the exact
 standard-library checker endpoint_round3/check_face.py.
 
+The Double Markov lemma then supplies a genuine conditional common part.
+Five ordinary nonnegative conditional mutual informations force
+h(90)-h(86)>=1/2. Rotating the argument seven times cancels these differences
+and gives 0>=7/2, a contradiction. The independent checker reconstructs this
+identity with all seven exceptional entropies treated as separate symbols;
+it assumes neither a symmetric distribution nor a joint auxiliary model.
+See notes/endpoint_nonattainment.md and endpoint_round3/check_dm.py.
+
+Additional endpoint deductions are preserved in notes/higher_entropy_round3.md,
+notes/nonlinear_round3.md and notes/endpoint_code_design.md: forced uniform
+support and projection counts, an exact code/color formulation, local
+permutation descriptions, and a prime-base quasi-uniform obstruction. These
+are now subsidiary necessary conditions for an endpoint already ruled out.
+An explicit four-variable nonuniform distribution prevents an incorrect
+inference from local conditions to uniformity of all marginals.
+
 At the linear 8/5 graph endpoint, a separately certified unique symmetric
 entropy vector forces strong actual-scheme consequences: all shares have
 rank 8d/5, global rank 18d/5, adjacent-pair rank 13d/5, and nonadjacent-pair rank 16d/5.
@@ -144,6 +166,18 @@ apply to linear ranks and do not bridge the remaining gap. Passing many copy
 extensions does not make the 3/2 point entropic, almost entropic, or a scheme.
 No nonlinear scheme below 8/5 or stronger unrestricted lower bound is known
 from this investigation.
+
+The new nonattainment proof does not resolve whether the 3/2 entropy point is
+almost entropic. The common-part extension uses exact conditional independence;
+its limiting validity has not been established. Hence nonattainment cannot
+be promoted to a strict lower bound for the infimum.
+
+The fixed 3/2 point now has a full one-step Ahlswede--Koerner extension
+certificate: all 48,400 ordered flat pairs pass exact checks, including
+1,937 newly covered overlapping pair orbits. It also survives the recorded
+full fifteen-variable seven-auxiliary extension and 112 iterated designs.
+Thus one-step AK compliance does not suffice to establish entropicness here.
+See unrestricted_round3/NOTES.md for exact scopes and reproduction commands.
 
 The former conjectural cyclic weighted rank inequality is **false**. For the
 new scheme, pair-information totals are (a1,a2,a3)=(0,35,35), total share cost 56,
@@ -182,6 +216,8 @@ further linear upper bound below 8/5.
 
 Focus on the genuinely unrestricted problem: either strengthen the lower bound
 using higher-variable entropy methods, or find a nonlinear scheme below 8/5.
+Exact endpoint constructions at 3/2 are now impossible. A productive lower-bound
+direction is a quantitative or limiting replacement for the Double Markov step.
 The linear part is solved. Any further claimed improvement needs a uniform
 exact certificate or an explicit construction with complete privacy and
 reconstruction checks. Do not repeat searches below 8/5 within linear schemes.

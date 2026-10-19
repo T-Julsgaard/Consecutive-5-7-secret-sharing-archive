@@ -1,0 +1,40 @@
+{
+  "description": "All arbitrarily overlapping ZY groups and all common conditioners; dihedral/AB symmetry only",
+  "exact_symmetric_endpoint_interval": [
+    "23/4",
+    "47/8"
+  ],
+  "rounds": [
+    {
+      "t": "6",
+      "minimum_slack": "-1/2",
+      "witness": [
+        43,
+        45,
+        57,
+        64,
+        0
+      ],
+      "conditioner_orbits": 36,
+      "AB_orbits": 15255,
+      "CD_tests": 276376329,
+      "elapsed_seconds": 3.391,
+      "affine_slack": {
+        "constant": "47/2",
+        "coefficient_of_t": "-4",
+        "implied_upper": "47/8"
+      }
+    },
+    {
+      "t": "47/8",
+      "minimum_slack": "0",
+      "witness": null,
+      "conditioner_orbits": 36,
+      "AB_orbits": 15255,
+      "CD_tests": 276376329,
+      "elapsed_seconds": 2.281
+    }
+  ],
+  "lower_point_justification": "Prior independently checked all-homogeneous-four-variable barrier at t=23/4",
+  "raw_normalized_assignments": 6975757441
+}

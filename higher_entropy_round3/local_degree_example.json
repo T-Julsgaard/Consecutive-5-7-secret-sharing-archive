@@ -1,0 +1,25 @@
+{
+  "scope": "Four-symbol local marginal only; no full scheme claimed",
+  "alphabet": 8,
+  "normalizing_integer": 4096,
+  "weight_histogram": {
+    "2": 1024,
+    "0": 1024,
+    "1": 2048
+  },
+  "support_size": 3072,
+  "entropy_bits": "23/2",
+  "entropy_normalized_by_two_bit_secret": "23/4",
+  "triple_projections_uniform": true,
+  "all_2048_coordinate_conditionals_are_equal_mixtures_of_uniform_four_sets": true,
+  "intersection_size_histogram": {
+    "2": 512,
+    "4": 768,
+    "0": 768
+  },
+  "endpoint_fiber_degree_histogram": {
+    "8": 1024,
+    "0": 1024,
+    "4": 2048
+  }
+}
