@@ -330,3 +330,26 @@ source theorem, unrestricted bound, or construction is claimed from this
 piece. Full scope and independently implemented exact checks:
 notes/unrestricted_sprint_piece5.md, notes/sprint5_adaptive_audit.md and
 notes/sprint5_nonlinear_mechanism.md.
+
+## Sixth focused piece: compatibility and finite endpoint support
+
+20 October 2026. The new finite endpoint support deduction uses the
+already audited universal 50/33 theorem and unique original equality face,
+plus elementary finite-probability support components and conditioning.
+Its historical priority has not been established. It is not an
+almost-entropic support theorem or an improved infimum bound.
+
+The new screened family is prior work: Csirmaz, *Revisiting the Stability
+of the Ingleton Inequality: A Tropicalization-Free Approach*, audited
+arXiv 2607.16773v1, Section V, Theorem 11, equation (3). It bounds the sum
+of two Ingleton expressions with unconditional error terms for every
+integer k>=1. The primary arXiv formula was checked directly; the
+publisher text returned 429 during the root check. The paper's subsequent
+conjectural equation (4) is not used. [Audited primary text](https://arxiv.org/html/2607.16773v1).
+
+Focused literature searches on uniform secret-sharing supports and
+components did not establish priority for the present rigidity deduction;
+no novelty claim follows. Exact parameter optimization, declared group
+pool, local common-part counterexample, finite-law controls and explicit
+nonattainment-versus-infimum limits are in notes/sprint6_entropy_audit.md,
+notes/sprint6_endpoint_review.md and notes/unrestricted_sprint_piece6.md.

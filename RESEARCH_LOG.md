@@ -548,3 +548,50 @@ construction:sevencompatibledecodingtrades withnonnegativeglobalgluing.
 NoGamma candidate/competitive table orboundimprovement. Theseare tools,
 not a mainresult/historicalpriorityclaim. Bothdirections stopatcheckpoint
 notes/unrestricted_sprint_piece5.md; paperstable,nopush,heartbeatpaused.
+
+## Focused compatibility piece 6: 20 October 2026
+
+Reviewed the weighted-trade gluing bottleneck and prior barriers. A direct
+look at the unique 50/33 face revealed reversible private fibers:
+H(all shares|S,U)=0 for all fourteen maximal private U. For a uniform
+secret each fiber has exactly one equally weighted row of each secret.
+Support components are uniform, common functions of all maximal private
+tuples, and conditioning preserves perfect sharing and the uniform secret.
+
+The existing universal bound implies a sum-share bound by independent
+dihedral concatenation. At equality, applying it to components forces
+conditional average singleton equality. Symmetrizing each component then
+forces the same joint entropy 89/11 as the original profile. Therefore
+the component label has zero entropy: the full endpoint law is uniform.
+Two separate proof audits find this sound, with uniform secret explicit.
+The component's sum ratio, rather than its unsymmetrized maximum, is the
+quantity to which equality applies. Nonuniform-secret one-time pads show
+why the uniform-secret hypothesis must not be dropped.
+
+Finite entropy attainment requires m=t^11, private support t^78 and full
+support t^89. Alphabet attainment additionally forces singleton uniformity
+and powers b^33, b^50, b^234, b^267. No contradiction follows. Exact
+support matchings and the exceptional-four-set conditional relations are
+documented. A finite-field local matching control realizes the elementary
+local conditions, so that alone is not a productive exclusion route.
+
+An exact parity-marginal control on all 128 binary rows proves seven
+locally perfect and overlap-consistent marginals can fail global gluing.
+No competitive nonlinear seven-coalition design is found. The endpoint
+uniformity theorem is a finite exact statement, not a robust stability
+theorem; a normalized-entropy/guessing control demonstrates the missing
+dimension-independent implication. No approaching sequence is excluded.
+
+The new universal screen uses Csirmaz arXiv 2607.16773v1 Theorem 11, checked
+against the accessible primary text. The publisher returned 429 in the
+root check. All integer k are optimized exactly on the adaptive final
+witness and an explicit structured six-group pool. All 3,776,382 grouped
+cases pass, yielding no separating cut. A separate exact common-part
+counterexample and 10,100 arithmetic optimization controls pass. No
+conjectural inequality or unconditional Ingleton premise is used.
+
+Root reruns all finite checks and the bounded seven-second exact screen.
+No bound improvement, endpoint exclusion, construction, manuscript change
+or push. Checkpoint: notes/unrestricted_sprint_piece6.md. Stop after this
+focused piece; further work needs global compatibility or a robust
+alphabet-independent argument rather than repeated local counts/screens.

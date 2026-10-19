@@ -507,3 +507,43 @@ exact infeasibility proof, but here the tested strengthened system is
 feasible. Details, checkers, timeout and next mathematical requirements:
 `notes/unrestricted_sprint_piece5.md`. Stable manuscript preserved; stop
 after this bounded piece, with no push or automatic continuation.
+
+## 14. Global compatibility and finite-endpoint rigidity
+
+20 October 2026. The unrestricted bounds remain 50/33 to 8/5. This piece
+proves a structural condition for a hypothetical finite endpoint scheme
+with a uniform secret, not endpoint impossibility or an infimum improvement.
+
+The forced entropy face makes every maximal private five-tuple plus the
+secret determine the full share row. Each positive private fiber thus
+contains exactly one equally weighted row per secret. The resulting
+support graph has uniform connected components. Conditioning on a
+component preserves perfect sharing and the same uniform secret. The
+universal average-share bound and the unique endpoint joint entropy then
+force the component label to be constant. Hence every finite entropy-
+endpoint scheme has a UNIFORM full support and uniform maximal-private
+projections, with no affine or group assumption.
+
+The proof was separately reviewed for unsymmetrized laws, component
+conditioning, and alphabet-versus-entropy scope. For alphabet attainment,
+actual alphabet and support cardinalities must be powers b^33 (secret),
+b^50 (each share), b^234 (private five-set), and b^267 (full share row).
+These powers are consistent; they do not contradict existence. An
+overlapping colored-matching characterization gives a concrete global
+support target. Its elementary local three-coordinate counting condition
+is realizable, so further local counting of that type is insufficient.
+
+An exact binary parity control also proves that seven locally perfect,
+overlap-consistent decoder marginals need not admit a global law. No
+competitive globally compatible nonlinear design was found. The new
+finite rigidity proof uses exact determinism; small normalized conditional
+entropy does not supply a dimension-independent deterministic repair.
+Thus neither finite nonattainment nor approaching-sequence exclusion follows.
+
+A previously untested proven six-variable sum-of-Ingletons family was
+checked on the adaptive profile for all integer parameters and a declared
+structured group pool: 3,776,382 grouped cases pass exactly. No separating
+cut emerges. A common-information shortcut is rejected by an exact local
+counterexample. Full proofs, controls, source and screen scope:
+`notes/unrestricted_sprint_piece6.md`. The stable manuscript is unchanged;
+this focused piece stops at its local checkpoint with no push.

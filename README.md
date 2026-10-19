@@ -224,3 +224,25 @@ python research_sprint5/audit/check_all_mixed_zy.py research_sprint5/adaptive_s3
 python research_sprint5/audit/check_mixed_screen.py research_sprint5/adaptive_s3_4_2_exact_mixed_zy.json
 python research_sprint5/nonlinear/check_weighted_trade.py
 ```
+
+## Global compatibility and finite endpoint structure, piece 6
+
+For a uniform secret, hypothetical finite entropy attainment at 50/33
+forces a uniform full share support and uniform maximal-private five-set
+projections. The proof uses reversible private fibers, component
+conditioning and endpoint extremality; no affine assumption is used.
+The resulting cardinality and matching constraints are not contradictory.
+The result neither excludes the endpoint nor improves the infimum.
+
+A local parity control demonstrates why overlapping decoder marginals
+do not automatically glue globally. A new exact six-variable information-
+inequality screen also leaves the adaptive witness feasible in its
+declared scope. No nonlinear construction below 8/5 is found. Full scope:
+`notes/unrestricted_sprint_piece6.md`. Independent standard-library checks:
+
+```
+python research_sprint6/endpoint/check_face_consequences.py
+python research_sprint6/trades/check_private_fibers.py
+python research_sprint6/audit/check_entropy_mechanisms.py
+python research_sprint6/audit/six_variable_sum.py research_sprint5/adaptive_s3_4_2_cuts_exact.json --seconds 30
+```
