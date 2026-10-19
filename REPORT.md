@@ -629,3 +629,45 @@ diagnoses the finite entropy relaxation's scope, not all entropy methods.
 Full proofs, certificates, non-Shannon rejections and the remaining
 macroscopic extraction/compatibility target:
 `notes/unrestricted_sprint_piece8.md`. Stable manuscript unchanged; no push.
+
+## 17. Qualitative bottleneck limitation, piece 9
+
+20 October 2026. **The unrestricted bounds remain 50/33 to 8/5.**
+The recommended mixing argument reaches a demonstrated limitation when
+only qualitative cyclic properties are used. No endpoint exclusion,
+infimum improvement or nonlinear construction is proved.
+
+The actual F17 scheme already has full authorized-five independence,
+reversible private fibers, six-share completeness, uniform support and
+globally compatible decoders. Its private kernels span the entire
+43-dimensional source. A direct-sum decomposition assigned to ten
+private kernels proves, for any jointly distributed auxiliary Z,
+
+    I(Z;X) <= sum_(ten selected U) I(Z;X|X_U).
+
+Thus H(Z)<=10 max_U H(Z|X_U) for every deterministic label. The same
+constant holds for every tensor power, including labels coupling all
+blocks. The corresponding ten-base private heat bath contracts auxiliary
+information by a factor at most 9/10 even revealing the chosen base.
+This is a fixed stationary-law information statement, not a claim of
+support-size-independent worst-case total-variation mixing time.
+
+A separate exact Fourier/kernel certificate gives spectral gap exactly
+1/7 for the uniform fourteen-base chain and its tensor powers. A converse
+geometric control appends degree-four polynomial noise: the same
+qualitative properties hold at ratio 9/5, but private updates have 17^5
+components. Therefore those properties alone determine neither expansion
+nor bottlenecks. Two independent finite-field implementations and a
+separate spectral review check the premises and scope.
+
+This does not establish consistency of the full numerical 50/33 face or
+refute an extraction theorem depending quantitatively on endpoint excess.
+The control's excess remains 14/165 of secret entropy. The exact comparison
+isolates the omitted numerical issue: the endpoint has J/D=8 and r/D=9/2
+for the established source tuples, while both verified 8/5 constructions
+and the reproduced 13/8 scheme have ratios 1. These are comparison values,
+not universal inequalities. A viable next argument must constrain these
+quantities using all cyclic participants with a closed, rigorous proof.
+
+Full theorem, exact controls, reviews and research decision:
+`notes/unrestricted_sprint_piece9.md`. Stable manuscript preserved; no push.

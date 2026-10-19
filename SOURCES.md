@@ -412,3 +412,33 @@ and secret-sharing combinatorial designs did not identify a stronger
 published cyclic (5,7) result or establish priority for the present structural
 deductions. This is not an exhaustive priority review. No new paper theorem
 or submission claim is made from this piece.
+
+## Ninth focused piece: tensorization and private-update geometry
+
+20 October 2026. Independent-source entropy tensorization and entropy
+factorization for heat-bath dynamics are established methods, not new
+information inequalities of this project. A focused primary-source check
+consulted Chen, Liu and Vigoda, *Optimal Mixing of Glauber Dynamics: Entropy
+Factorization via High-Dimensional Expansion*, Section 2.1 (approximate
+tensorization), DOI 10.1137/21M1443340:
+[official paper](https://epubs.siam.org/doi/full/10.1137/21M1443340).
+The general literature also distinguishes spectral-gap control from
+relative-entropy decay and worst-case mixing. Our direct proof uses only
+independent source blocks and chain rules; no spin-model marginal or
+spectral-independence assumption from that paper is imported into a
+secret-sharing distribution.
+
+Fourier diagonalization of additive walks on finite abelian groups and
+Vandermonde reconstruction of polynomial noise are standard. The concrete
+F17 kernel certificate, uniform tensor-block information bound and exact
+private spectral gap are derived and separately checked here. Historical
+priority for these specialized deductions has not been established; no
+new general Markov-chain or tensorization theorem is claimed.
+
+The same verified matrices and the previously established forced face
+yield the numerical J/D and r/D comparison. These are exact diagnostics,
+not evidence that a desired universal inequality holds. Full mathematical
+scope and independent reviews: notes/unrestricted_sprint_piece9.md,
+notes/sprint9_mixing_geometry.md and notes/sprint9_spectral_review.md.
+No stronger published cyclic (5,7) frontier is asserted from this literature
+check, and no manuscript result is promoted on this basis.

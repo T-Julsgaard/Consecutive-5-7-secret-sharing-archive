@@ -291,3 +291,23 @@ python research_sprint8/audit/check_zy_rejections.py
 python research_sprint8/global/check_transport.py
 python research_sprint8/audit/check_secret_alignment.py
 ```
+
+## Qualitative bottleneck limitation, piece 9
+
+Genuine cyclic schemes satisfying authorized-five independence, private
+reversibility and six-share completeness can still have strong information
+mixing. The actual F17 scheme satisfies an exact ten-base information
+tensorization inequality, uniformly in tensor block length; its private
+update chain has exact spectral gap 1/7. Thus those qualitative properties
+alone cannot force the approximately common label sought by the bridge.
+The numerical 50/33 face remains unresolved. No bounds or manuscript change.
+
+Scope, proof and decision: `notes/unrestricted_sprint_piece9.md`.
+
+```
+python research_sprint9/expansion/check_tensorization.py
+python research_sprint9/geometry/check_entropy_expansion.py
+python research_sprint9/spectral/check_private_spectrum.py
+python research_sprint9/spectral/check_mds_padding.py
+python research_sprint9/spectral/check_numerical_face.py
+```

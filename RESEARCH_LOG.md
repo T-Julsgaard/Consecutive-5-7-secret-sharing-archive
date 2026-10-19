@@ -709,3 +709,55 @@ No improved bound or construction. Full checkpoint:
 notes/unrestricted_sprint_piece8.md. Stable manuscript unchanged. All new
 work uses standard-library bounded local CPU. Stop after local commits;
 no push/publication, heartbeat paused between user-directed pieces.
+
+## Focused mixing-mechanism piece 9: 20 October 2026
+
+Tested the recommended hypothesis that full qualitative cyclic decoding
+compatibility, authorized-five independence and reversible private fibers
+force a bottleneck. First audited the actual F17 construction: it already
+has all these properties. Source 43, secret 5, singleton 8, authorized-five 40,
+private-five 38, six/full 43. All 128 coalition equations pass. Therefore
+an argument using those properties alone must also apply to this genuine
+8/5 scheme, which has different numerical entropy ratios from the endpoint.
+
+Two independent modular implementations construct the 14 private kernels,
+each dimension 5, and certify joint span 43. A gain-greedy direct-sum grouping
+uses 10 bases with dimensions 5,5,5,5,5,5,5,4,3,1. Independent-source chain
+rules yield I(Z;X)<=sum_selected I(Z;X|X_U) for ANY auxiliary Z, hence
+H(Z)<=10 max_private H(Z|X_U) for deterministic labels. Regrouping all
+tensor copies by kernel block keeps the same 10 independent variables,
+so the constant is uniform for all block lengths and all coupled labels.
+The ten-base private heat bath has auxiliary-information contraction 9/10,
+including the revealed chosen index. The mixture over all fourteen bases
+has contraction bound 13/14.
+Separate adversarial audit checks conditioning signs and SAME-base-across-
+blocks proof, rather than assuming arbitrary SDPI tensorization.
+
+Root separately computes the exact uniform 14 private spectrum: all 13-
+kernel collections span 43; some 12 span 42 with a nonzero annihilator.
+Fourier eigenvalue is preserved-kernel count/14, so lambda2=6/7 and gap 1/7,
+also for every shared-update tensor power. Another implementation verifies
+all exported kernel bases and extremal character. No numerical eigensolver
+or enormous support enumeration. L2 gap and information contraction are
+distinct assertions; neither gives dimension-independent worst-case TV
+mixing time or a new secret-sharing lower bound.
+
+Polynomial-noise control: append uniform degree-four F17 evaluations at seven
+distinct points. Ratio 9/5, source 48, private-five 43, authorized-five 45,
+all six/full 48. All qualitative properties persist, but each private coalition
+knows all five noise coefficients, giving 17^5 components. Thus the qualitative
+premises permit both contraction and exact nonmixing; the numerical face
+must be used in any new bottleneck theorem.
+
+Root exact numerical diagnostic for E22,A86,B23,C54,M55: endpoint
+D=2/33,J=16/33,r=9/33, while F17/F101 8/5 schemes have D=J=r=2/5 and
+the 13/8 baseline has D=J=r=3/8 after dihedral averaging. These are comparisons,
+not universal r/D or J/D bounds. The current controls are not approaching
+50/33: their base normalized excess is 14/165. No delta-dependent extraction theorem
+is refuted. The qualitative bottleneck route stops; next needs a rigorously closed
+quantitative correlation/defect relation or a genuinely new construction idea.
+
+No main bound change or manuscript edit. All new checks use the Python standard library and
+bounded local CPU, no new LP or paid/remote compute. Main checkpoint:
+notes/unrestricted_sprint_piece9.md. Local commits, stop focused piece,
+heartbeat paused between reports, no push.
