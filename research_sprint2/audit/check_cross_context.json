@@ -1,0 +1,92 @@
+{
+  "field": 17,
+  "entropy_units": "F17 dimensions",
+  "contexts_checked": 1344,
+  "failures": 84,
+  "first_counterexample": {
+    "family": 0,
+    "other_family": 4,
+    "support": 55,
+    "target": 64,
+    "other_support": 118,
+    "other_target": 8,
+    "context": 55,
+    "noise": 5,
+    "lhs": 41,
+    "rhs": 38
+  },
+  "source_dimensions": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "dihedral_concatenation": {
+    "components": 14,
+    "secret_dimensions": 70,
+    "lhs": 574,
+    "rhs": 532,
+    "component_gaps": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "reverse_sign_noise": {
+    "joint_AS": {
+      "(0, 0)": "9/16",
+      "(0, 1)": "3/16",
+      "(1, 0)": "3/16",
+      "(1, 1)": "1/16"
+    },
+    "joint_RS": {
+      "(0, 0)": "3/5",
+      "(0, 1)": "3/20",
+      "(1, 0)": "3/20",
+      "(1, 1)": "1/10"
+    },
+    "F17_empty_context_lhs": 6,
+    "F17_empty_context_rhs": 6,
+    "F17_dihedral_empty_gaps": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "active_dihedral_noise_components": [
+      [
+        -1,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "proof": "A independent S, R not independent S; discrepancy=-I(R;S)<0; dihedral concatenation discrepancy=-2I(R;S)<0"
+  }
+}

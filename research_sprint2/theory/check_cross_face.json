@@ -1,0 +1,35 @@
+{
+  "verified": true,
+  "scope": "Consequences of a hypothetical normalized, original-dihedrally symmetric AE profile at h1=50/33; not a contradiction",
+  "source_defect": "2/33",
+  "stage_J": [
+    "16/33",
+    "3/11",
+    "4/33",
+    "1/33",
+    "0"
+  ],
+  "stage_HU": [
+    "50/11",
+    "53/11",
+    "166/33",
+    "57/11",
+    "58/11"
+  ],
+  "stage_leakage_sum": [
+    "0",
+    "2/33",
+    "4/33",
+    "2/11",
+    "8/33"
+  ],
+  "stage_r": [
+    "3/11",
+    "7/33",
+    "5/33",
+    "1/11"
+  ],
+  "cross_family_zero": "I(U_s,k ; U_(s+4),ell | C_s)=0 for 0<=k<=3 and every finite ell",
+  "conditional_independence": "First four reduced copies are mutually conditionally independent given B_s and given C_s",
+  "robust_cross_bound": "I(U_s,k ; U_(s+4),ell | C_s)<=33 epsilon, k<=3"
+}
