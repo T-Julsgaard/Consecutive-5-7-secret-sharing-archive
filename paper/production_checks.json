@@ -1,5 +1,5 @@
 {
-  "pages": 12,
+  "pages": 16,
   "page_size": "US Letter",
   "body_font": "Times New Roman 10 pt",
   "math_symbol_fallback": "Cambria Math, four glyphs absent from Times New Roman",
@@ -9,11 +9,21 @@
     "/AAAAAA+TimesNewRomanPS-ItalicMT": true,
     "/AAAAAA+CambriaMath-1": true
   },
-  "external_reference_links": 4,
+  "external_reference_links": 6,
   "missing_glyph_or_replacement_characters": false,
   "characters_outside_body_column": 0,
-  "visual_review": "All twelve pages previously reviewed. After the title-only edit, the title page was rerendered and reviewed; all twelve pages retain identical extracted text.",
+  "visual_review": "All sixteen rendered pages reviewed; three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.",
   "proof_checks": [
+    {
+      "command": "python robust_round4/entropy/check_finite_k.py robust_round4/entropy/sharpened_k_4.json",
+      "exit_code": 0,
+      "output": "PASS exact finite-k4 lower bound 50/33 = 1.515151515152;24 source terms; all9-variable elemental inequalities.\n"
+    },
+    {
+      "command": "python robust_round4/nonlinear/check_lower_bound_review.py",
+      "exit_code": 0,
+      "output": "PASS: 24 weighted nonnegative source rows = h(singleton)-50/33 exactly.\nEvery other original and auxiliary coefficient is zero; no floating arithmetic or project imports.\n"
+    },
     {
       "command": "python endpoint_round3/check_face.py",
       "exit_code": 0,
@@ -35,9 +45,5 @@
       "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.004s\n\nOK\n"
     }
   ],
-  "research_base_commit": "fc25cebd891538909a988a343dbf5bb417685696",
-  "title_rules_pt": [
-    0.5,
-    0.5
-  ]
+  "research_base_commit": "cc82942"
 }

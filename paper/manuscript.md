@@ -1,29 +1,29 @@
 # Optimal linear sharing for five consecutive participants
 
-An explicit 8/5 construction and nonattainment of the 3/2 endpoint
+An explicit 8/5 construction and a uniform lower bound of 50/33
 
 Thomas Julsgaard | IT University of Copenhagen | 19 October 2026
 
 ## Abstract
 
 Seven participants are arranged on a circle. A group may recover the secret precisely when it contains five consecutive participants; every other group must learn nothing. We give an explicit perfect linear scheme over the field of seventeen elements with a five-coordinate secret and eight coordinates per share. The construction improves the upper bound 13/8 reported by Herranz and Sáez to 8/5. Combined with a prior lower bound obtained from a six-participant graph access structure, it determines the optimal linear information ratio exactly.
-A separate argument applies to arbitrary finite perfect schemes. An exact characterization of the Shannon entropy face at ratio 3/2 forces two conditional independence identities. The Double Markov lemma turns these identities into a genuine common part. Five nonnegative conditional mutual informations then force an entropy increase of at least 1/2 between two rotated four-participant coalitions. Summing seven rotations gives a contradiction. Thus no finite scheme attains 3/2, including nonlinear schemes.
-The distinction between attainment and an infimum is essential. The unrestricted complexity remains between 3/2 and 8/5: our argument does not exclude schemes approaching 3/2. We provide the construction formula, all fourteen reconstruction determinants, a readable nonattainment proof, and exact computational certificates with separately implemented checkers. The resulting distinction between linear optimality and finite endpoint attainment leaves a precise nonlinear optimization problem open.
+We also prove a uniform lower bound for arbitrary perfect schemes, including nonlinear ones: 50/33 ≤ c(5,7) ≤ 8/5. The lower bound improves 3/2 by 1/66 and rules out even a sequence of schemes approaching the former endpoint. It strengthens a finite-nonattainment argument based on the exact endpoint entropy face and the Double Markov property.
+The new lower-bound proof uses a conditional refinement of a recent almost-entropic extension construction. A sharper chain-rule estimate controls approximate common information while retaining the secret and every share. An exact rational combination of this extension bound and 23 Shannon inequalities proves the result. We provide explicit finite-field matrices, reconstruction determinants, readable arguments and separately implemented certificate checkers. The unrestricted optimum remains open; optimality at 8/5 is established for linear schemes.
 
 ## 1 Introduction and principal results
 
 Secret sharing distributes information so that prescribed groups can recover a secret while all other groups learn nothing about it. The cost is the size of the shares. Here the recovery rule depends on position: five consecutive participants around a seven-person circle must recover, but five scattered participants may remain unauthorized. This is a small access structure with a nontrivial optimization problem.
 
-Herranz and Sáez [1] report the bounds 3/2 ≤ c(5,7) ≤ 13/8. We improve the upper bound and separately exclude finite attainment of the lower endpoint. The two results use different ideas and have different consequences.
+Herranz and Sáez [1] report 3/2 ≤ c(5,7) ≤ 13/8. We improve both bounds: an explicit construction reaches 8/5, while a quantitative entropy argument proves the uniform lower bound 50/33, including nonlinear schemes.
 
 
 ![access](figures/access.svg)
 
-<b>Figure 1. Access rules and the remaining gap.</b> A, one authorized group in the original problem; the two omitted participants are adjacent. B, the dual access structure is the complement of the seven-cycle: every drawn pair is authorized. Linear duality transfers our graph construction to the original rule. C, the unrestricted infimum lies between 3/2 and 8/5. Finite attainment of 3/2 is excluded, but that endpoint remains a possible infimum. The former upper bound 13/8 is shown for comparison.
+<b>Figure 1. Access rules and the remaining gap.</b> A, one authorized group in the original problem; the two omitted participants are adjacent. B, the dual access structure is the complement of the seven-cycle: every drawn pair is authorized. Linear duality transfers our graph construction to the original rule. C, the unrestricted infimum lies between 50/33 and 8/5. The new lower bound excludes a whole interval above 3/2, including limiting sequences. The former upper bound 13/8 is shown for comparison.
 
 <b>Theorem 1.</b> There is a perfect linear scheme for the original access structure over <i>F</i><sub>17</sub> with secret dimension 5, independent randomness dimension 38, and share dimension 8 at each participant. Its ratio is 8/5. The optimal linear ratio is exactly 8/5.
 
-<b>Theorem 2.</b> Every finite perfect scheme for this access structure has maximum entropy ratio strictly greater than 3/2. In particular, no finite scheme attains alphabet-log ratio 3/2. This does not establish a strict gap for the infimum c(5,7).
+<b>Theorem 2.</b> Every finite perfect scheme has maximum entropy ratio at least 50/33. Consequently 50/33 ≤ c(5,7) ≤ 8/5 and c(5,7)&gt;3/2. The lower bound is uniform over all finite alphabets and includes nonlinear schemes.
 
 
 ## 2 Definitions, prior results and proof strategy
@@ -46,14 +46,14 @@ The maximum entropy ratio is max<sub>i</sub> H(X<sub>i</sub>)/H(S), which cannot
 
 By definition, B is in Γ* precisely when P\B is not in Γ. The complement P\B contains some A<sub>i</sub> exactly when B is contained in {i,i+1}. Consequently the minimal authorized coalitions of Γ* are the fourteen nonadjacent pairs of the seven-cycle. Every three vertices contain such a pair. Thus Γ* is the graph access structure of the complement of C<sub>7</sub>. The maximal unauthorized sets of Γ are the complements of those fourteen pairs.
 
-Linear duality preserves the maximum share ratio [1, Lemma 3]. We use it to transfer an explicit construction and a linear lower bound. We do not assume that arbitrary nonlinear schemes have the same complexity as their dual access structures. The nonattainment proof is carried out directly for Γ.
+Linear duality preserves the maximum share ratio [1, Lemma 3]. We use it to transfer an explicit construction and a linear lower bound. We do not assume that arbitrary nonlinear schemes have the same complexity as their dual access structures. Both unrestricted lower-bound arguments are carried out directly for Γ.
 
 
 ### 2.3 What is prior, and what is proved here
 
 The unrestricted lower bound 3/2 and the reported upper bound 13/8 are due to the prior literature [1, Proposition 2, Theorem 7 and the end of Section 4.3]. Deleting one vertex from the dual graph gives the complement of the six-vertex path. It is isomorphic to the graph Γ<sub>93</sub> in Farràs et al. [2, author manuscript Section 5.2, Table 3], whose linear complexity is 8/5. Restriction and linear duality therefore already give a linear lower bound 8/5 for our problem.
 
-Our contributions are the matching explicit upper construction and the specialized finite-nonattainment argument. The construction proof uses finite-dimensional coefficient spaces and fourteen nonzero determinants. The second proof combines an exactly certified endpoint entropy face with the prior Double Markov lemma [3]. A bounded literature audit located no matching prior construction or nonattainment statement; exhaustive priority is not claimed.
+Our contributions are the matching upper construction and an unrestricted lower bound 50/33. We first explain the endpoint obstruction using the prior Double Markov lemma [3], then quantify it through a conditional refinement of Csirmaz’s construction [4]. A recent closure-valid Double Markov theorem [5] independently explains why finite nonattainment can be upgraded. Historical priority is assessed by a dated, bounded audit; exhaustive priority is not claimed.
 
 A ratio of 8/5 means that a five-symbol secret can be protected with eight symbols per participant, under exactly the required recovery rule. The reduction from 13/8 is 1/40 in the ratio, or approximately 1.54% of the former share size. The conceptual gain is that the construction closes the linear problem, rather than merely reducing one numerical upper bound.
 
@@ -147,7 +147,7 @@ The complement of P<sub>6</sub> is Γ<sub>93</sub> from [2]. An explicit path-to
 
 ## 5 The entropy face at ratio 3/2
 
-The second result starts by assuming, for a contradiction, that H(S)=1 and H(X<sub>i</sub>)≤3/2 for every participant. No symmetry of the scheme is assumed. Perfectness determines every entropy involving the secret from participant-only entropies:
+The structural starting point assumes, for a contradiction, that H(S)=1 and H(X<sub>i</sub>)≤3/2 for every participant. No symmetry of the scheme is assumed. Perfectness determines every entropy involving the secret from participant-only entropies:
 
 H(S,X<sub>A</sub>) = H(X<sub>A</sub>) + 1 if A is unauthorized;<br/>H(S,X<sub>A</sub>) = H(X<sub>A</sub>) if A is authorized.                         (9)
 
@@ -219,12 +219,64 @@ The first two give a≥r+3/2 and e≤7. Adding the middle two gives c≤b+5/4+(h
 
 Summing (15) over all seven rotations cancels the entropy sums because both four-sets run through the same orbit. This proves Theorem 2. For the alphabet objective, choose the secret uniformly. If every share alphabet had ratio at most 3/2, each share entropy would also be at most 3H(S)/2, giving the contradiction just proved.
 
-Theorem 2 excludes an actual finite scheme at the endpoint. It does not establish c(5,7)>3/2. The exact common-part step has not been justified for limits of nearly optimal schemes; an approaching family remains possible.
+This exact endpoint argument alone excludes finite attainment of 3/2. Section 8 supplies the additional quantitative, closure-valid extension needed to exclude approaching sequences and obtain the stronger uniform bound in Theorem 2.
 
 
-## 8 Reproducibility and the role of computation
+## 8 A uniform lower bound beyond finite nonattainment
 
-The upper construction is specified by (3)-(7) and Table 1. The finite-nonattainment contradiction is the algebra in (11)-(15), supported by the exact endpoint-face certificates. Computation discovers and audits finite identities; floating-point optimization is not accepted as the final proof.
+Finite nonattainment alone does not control an infimum. To strengthen it, we work in the almost-entropic cone: the closure of entropy profiles of finite random variables. This cone is closed, convex and stable under scaling and deterministic grouping. Every normalized finite scheme belongs to it. Shannon inequalities and perfectness equations remain valid there.
+
+<b>Lemma 4 (conditional quantitative extension).</b> Let an almost-entropic profile contain labels a,x,y, an arbitrary spectator tuple, and a tuple E determined by both x and y. Put D=I(a;x|y)+I(a;y|x) and J=I(x;y|E). For every integer k≥1 and λ≥0 there is an almost-entropic extension of the entire original profile by W such that
+
+H(W|x,y)=0,    H(E|W)=0,<br/>r+λe ≤ [1+λ(k-1)/2]D+J/k,                                         (17)
+
+where r=I(a;x,y|W) and e=H(W|x)+H(W|y). The extension is an entropy profile and need not describe an exact finite auxiliary random variable. No generic common-information assumption is imposed on the shares.
+
+
+### 8.1 Keeping the known common part throughout the construction
+
+We refine Csirmaz’s spectator-preserving construction [4, Construction 1, Lemma 6 and Construction 2]. Its prior ingredients are the almost-entropic copy lemma and Ahlswede-Körner reduction. The former copies a variable over a chosen marginal while preserving all spectators; the latter replaces a label z by w with H(J|w)=H(J|z) for every original subset J and H(w|all original)=0.
+
+In Construction 1 set M={x,y} and initialize z<sub>0</sub> as a duplicate of E, rather than a constant. Since E is determined by M, the induction still gives H(z<sub>i</sub>|J,M)=iH(a|M) for every spectator subset J, and H(T,a,z<sub>i</sub>)=H(T,z<sub>i</sub>+<sub>1</sub>) for Tcontained inM. Each recursive pair z<sub>i</sub>+<sub>1</sub>=(copy of a,z<sub>i</sub>) retains E. The source’s Claim 3 becomes H(z<sub>i</sub>|T)≤H(E|T)+iH(a|T); its initial term is zero for T=x or y.
+
+Apply the reduction over the entire original tuple, retaining every spectator. It subtracts iH(a|M) from each entropy containing the new auxiliary. Thus the resulting w<sub>i</sub> satisfies H(w<sub>i</sub>|x,y)=0, H(E|w<sub>i</sub>)=0, and w<sub>0</sub> is equivalent to E. It also gives
+
+H(w<sub>i</sub>|x)≤iI(a;y|x),    H(w<sub>i</sub>|y)≤iI(a;x|y),<br/>I(x;y|w<sub>i</sub>+<sub>1</sub>)=I(x;y|a,w<sub>i</sub>).                                         (18)
+
+This proves the conditional construction explicitly; it does not assume that arbitrary extensions of a contracted entropy profile can be lifted back. The preservation of all spectators is essential because the subsequent certificate also involves the secret and the remaining shares.
+
+
+## 8.2 A sharper averaging estimate
+
+Write e<sub>i</sub>=H(w<sub>i</sub>|x)+H(w<sub>i</sub>|y), r<sub>i</sub>=I(a;x,y|w<sub>i</sub>) and q<sub>i</sub>=I(x;y|w<sub>i</sub>)-I(x;y|w<sub>i</sub>+<sub>1</sub>). Because H(w<sub>i</sub>|x,y)=0, the chain rule gives
+
+I(a;x|y,w<sub>i</sub>)=I(a;x|y)-I(a;w<sub>i</sub>|y),<br/>I(a;y|x,w<sub>i</sub>)=I(a;y|x)-I(a;w<sub>i</sub>|x).                                  (19)
+
+Their sum D<sub>i</sub> is at most D. A second identity, together with (18), gives r<sub>i</sub>=D<sub>i</sub>+q<sub>i</sub>. Thus r<sub>i</sub>≤D+q<sub>i</sub>, a sharper estimate than the bound used in the source’s Lemma 7. Also e<sub>i</sub>≤iD. Summing for i=0,...,k-1 yields
+
+Σ<sub>i</sub>(r<sub>i</sub>+λe<sub>i</sub>) ≤ [k+λk(k-1)/2]D+J.                                 (20)
+
+The q<sub>i</sub> telescope from I(x;y|w<sub>0</sub>)=J, and the final conditional mutual information is nonnegative. Individual q<sub>i</sub> need not be positive. Some summand is at most the average. Keeping that auxiliary and discarding the others proves Lemma 4. The conditional initialization and sharper estimate are derived here from the prior construction; they are not quoted as literal source theorems.
+
+
+### 8.3 Applying the lemma to the original seven-participant problem
+
+Normalize H(S)=1 and average the original profile over rotations and reflections of the seven-cycle. Convexity and scaling preserve almost-entropicity; perfectness is preserved because the access rule is invariant. Each singleton now has entropy h<sub>1</sub> equal to the original average, so a lower bound on h<sub>1</sub> bounds the original maximum. The auxiliary-containing entropies are not assumed symmetric.
+
+E=X<sub>{1,2,4}</sub>,    x=X<sub>{0,1,2,4}</sub>,<br/>y=X<sub>{1,2,4,5}</sub>,    a=X<sub>{1,2,4,6}</sub>.
+
+Add these overlapping tuples as distinct deterministic aggregate labels, retaining S and all seven shares as spectators. Overlap of their underlying coordinates does not violate the source’s partition of labels. Take k=4 and λ=1 in Lemma 4. Then
+
+L = (5/2)D+(1/4)J-r-e ≥ 0.                                         (21)
+
+The exact identity in Appendix B expresses h<sub>1</sub>-50/33 as a nonnegative rational combination of L and 23 elementary Shannon terms, using only perfectness, symmetry of the original entropies and the two functional dependencies of W. Therefore h<sub>1</sub>≥50/33. A uniform secret then has H(X<sub>i</sub>)≤log|alphabet(X<sub>i</sub>)| and H(S)=log|alphabet(S)|, giving the same alphabet lower bound. Taking the infimum proves Theorem 2.
+
+The improvement is 50/33-3/2=1/66. Unlike endpoint exclusion, this number is independent of alphabet size and applies to sequences as well as individual schemes. No assertion of attainability at 50/33 is made.
+
+
+## 9 Reproducibility and the role of computation
+
+The upper construction is specified by (3)-(7) and Table 1. The endpoint contradiction is the algebra in (11)-(15). The stronger uniform bound follows from Lemma 4 and the 24-term identity in Appendix B. Computation discovers finite identities; exact rational arithmetic audits their coefficients. Floating-point optimization is not accepted as proof.
 
 
 | Result | Persistent evidence and independent check |
@@ -238,16 +290,16 @@ The upper construction is specified by (3)-(7) and Table 1. The finite-nonattain
 All paths are relative to the accompanying research package. The main construction and proof checks use Python 3.12 and its standard library. Rebuilding this typeset PDF additionally requires ReportLab and the Times New Roman font files. NumPy and SciPy are needed only for the documented exploratory LP regeneration and selected scans.
 
 
-### 8.1 Independent construction checks
+### 9.1 Independent construction checks
 
 The matrix verifier computes rank(M<sub>A</sub>)-rank(M<sub>A,R</sub>) for each of the 128 coalitions, testing exact zero leakage or full recovery. Its elimination code is separate from the construction code. Additional full-pivot elimination and direct authorization tests were implemented separately. The checker tests include a small valid scheme, deliberate privacy and reconstruction failures, and a case with partial leakage. Independent constructions over <i>F</i><sub>101</sub> provide a second field realization.
 
 
-### 8.2 What the endpoint checker certifies
+### 9.2 What the exact checkers certify
 
 The face checker reads exact rational primal points and nonnegative dual multipliers, independently reconstructs every labelled Shannon inequality, and verifies each coefficient and bound. The nonattainment checker then reconstructs the six-term identity in two ways. Its stronger audit keeps all seven exceptional entropies as independent symbols, eliminates one auxiliary at a time, and sums the rotated identities to -7. It imports neither the discovery LP builder nor its functional-closure implementation.
 
-Other investigations are retained separately, with their limits: ideal-block decompositions stop at 13/8; a fixed 3/2 polymatroid passes all recorded four-variable inequalities and full one-step Ahlswede-Koerner extensions. Such relaxation feasibility does not make the point entropic. Those negative results explain the change of method but are not needed for Theorems 1 or 2.
+Other investigations are retained separately, with their limits: ideal-block decompositions stop at 13/8; a fixed 3/2 polymatroid passes all recorded four-variable inequalities and full one-step Ahlswede-Koerner extensions. Such relaxation feasibility does not make the point entropic. Those negative results explain the change of method. They do not establish almost-entropic feasibility: the new full-tuple extension argument excludes the endpoint.
 
 
 ## Appendix A. Exact certificates and reproduction
@@ -279,13 +331,42 @@ The final command is shown on two typographical lines; pass the JSON path as the
 The accompanying GitHub repository is private and supplied for author review. It contains the matrices, certificates, checkers, editable text and vector figure sources. The prior paper supplied as a formatting example is not redistributed.
 
 
-## 9 Discussion and conclusion
+## Appendix B. The uniform-gap certificate
 
-The two principal results address different obstacles. The fourteen-atom arrangement gives a compact linear upper construction that matches a prior linear lower bound. The common-part argument shows why a particular entropy endpoint cannot be realized by a finite distribution, even though elementary entropy inequalities alone permit it. Neither result identifies the unrestricted infimum.
+Let Y<sub>0</sub>,...,Y<sub>6</sub> be X<sub>0</sub>,...,X<sub>6</sub>, Y<sub>7</sub>=S and Y<sub>8</sub>=W. In this table I(i;j|m) denotes I(Y<sub>i</sub>;Y<sub>j</sub>|Y<sub>K</sub>), where K is encoded by bit mask m, with bit t indexing Y<sub>t</sub>. This compact notation specifies every conditioning set without ambiguity. The table lists nonnegative terms N and their exact weights.
 
-The immediate open problem is whether a nonlinear scheme can have ratio below 8/5. On the lower-bound side, a quantitative or limiting replacement for the exact Double Markov step could be useful. Such a replacement must be proved rather than assumed: a conditional argument that excludes equality need not exclude a sequence approaching equality.
 
-The results establish an explicit scheme of ratio 8/5, exact optimality within linear schemes, and finite nonattainment of 3/2 for arbitrary perfect schemes. The statements remain separate throughout: 3/2≤c(5,7)≤8/5, while every individual finite scheme has ratio greater than 3/2. A broader historical audit and independent external mathematical review remain appropriate before submission.
+| Term N | Weight | Term N | Weight |
+| --- | --- | --- | --- |
+| H(Y<sub>3</sub>|Y<sub>others</sub>) | 4/33 | I(0;3|70) | 13/33 |
+| I(0;1|176) | 5/66 | I(0;5|414) | 4/33 |
+| I(0;1|160) | 1/33 | I(0;8|250) | 4/33 |
+| I(0;1|128) | 1 | I(1;8|245) | 4/33 |
+| I(0;1|100) | 5/22 | I(1;8|237) | 25/33 |
+| I(0;2|248) | 13/33 | I(3;5|278) | 4/33 |
+| I(0;2|162) | 5/33 | I(3;8|86) | 2/33 |
+| I(0;2|130) | 43/66 | I(3;8|82) | 2/33 |
+| I(0;2|74) | 1/6 | I(3;8|1) | 4/33 |
+| I(0;3|224) | 14/33 | I(5;8|222) | 4/33 |
+| I(0;3|194) | 5/22 | I(6;7|286) | 4/33 |
+| I(0;3|132) | 13/66 | L from (21) | 4/33 |
+
+Σ<sub>table</sub> weight(N) N = h<sub>1</sub>-50/33.                                      (22)
+
+For substitution, every original entropy with S is determined by (9), with H(S)=1. Original participant entropies are identified only under rotations and reflections. Whenever W occurs, add E={1,2,4} without changing entropy; whenever {0,1,2,4,5} occurs, add W without changing entropy. Authorized share sets determine S. These are exactly H(E|W)=0 and H(W|x,y)=0, with no extra independence assumptions.
+
+Expanding the 24 weighted terms cancels every auxiliary and every original coordinate except one singleton entropy h<sub>1</sub>. The constant is -50/33. All source terms are nonnegative, so (22) proves the bound. Both the generator and a separate standard-library checker use exact rational arithmetic. A third raw-symbol expansion independently checks the same identity without importing the discovery code.
+
+Verification command, with the argument on the same command line:<br/>python robust_round4/entropy/check_finite_k.py<br/>    robust_round4/entropy/sharpened_k_4.json
+
+
+## 10 Discussion and conclusion
+
+The fourteen-atom construction closes the linear problem at 8/5. The new quantitative argument also improves the unrestricted lower bound to 50/33, including every nonlinear perfect scheme. It rules out approaching the former 3/2 endpoint, overcoming the principal limitation of finite nonattainment. The unrestricted optimum is still undetermined.
+
+The remaining question is whether the interval [50/33,8/5] can be closed. A nonlinear construction below 8/5 would disprove universal optimality of the linear scheme. A stronger closure-valid entropy argument might instead raise the lower bound. Relaxation witnesses, failed finite searches and linear rank inequalities alone cannot decide this question.
+
+The bound 50/33 is a certified consequence of a specific extension relaxation, not a construction at that ratio. Its exact attainment in the relaxation provides no evidence that a corresponding perfect scheme exists. Further historical scrutiny and independent human mathematical review remain appropriate before submission.
 
 
 ### Data and code availability
@@ -304,4 +385,8 @@ This work involved substantial assistance from OpenAI Codex in mathematical expl
 
 [2] Farràs O, Kaced T, Martín S, Padró C. Improving the Linear Programming Technique in the Search for Lower Bounds in Secret Sharing. <i>IEEE Transactions on Information Theory.</i> 2020;66(11):7088-7100. <link href="https://doi.org/10.1109/TIT.2020.3005706" color="#275E79">doi:10.1109/TIT.2020.3005706</link>. The Γ93 result was checked in the author manuscript, Section 5.2, Table 3.
 
-[3] Kaced T, Romashchenko A. Conditional Information Inequalities for Entropic and Almost Entropic Points. <i>IEEE Transactions on Information Theory.</i> 2013;59(11):7149-7167. <link href="https://doi.org/10.1109/TIT.2013.2274614" color="#275E79">doi:10.1109/TIT.2013.2274614</link>. Section III-C, Lemma 1; accessible version <link href="https://arxiv.org/abs/1207.5742" color="#275E79">arXiv:1207.5742</link>. The almost-entropic status of the present higher-variable application is not inferred from this source.
+[3] Kaced T, Romashchenko A. Conditional Information Inequalities for Entropic and Almost Entropic Points. <i>IEEE Transactions on Information Theory.</i> 2013;59(11):7149-7167. <link href="https://doi.org/10.1109/TIT.2013.2274614" color="#275E79">doi:10.1109/TIT.2013.2274614</link>. Section III-C, Lemma 1; accessible version <link href="https://arxiv.org/abs/1207.5742" color="#275E79">arXiv:1207.5742</link>. The closure-valid extension used in Section 8 is supplied through [4,5], rather than inferred from this older source.
+
+[4] Csirmaz L. Revisiting the Stability of the Ingleton Inequality: A Tropicalization-Free Approach. <link href="https://arxiv.org/abs/2607.16773v1" color="#275E79">arXiv:2607.16773v1</link>, 18 July 2026. Construction 1, Lemma 6 and Construction 2 supply the prior machinery used in Section 8. References here follow the audited arXiv version.
+
+[5] Matveev R, Romashchenko A. Structural Properties of Entropic Vectors and Stability of the Ingleton Inequality. <link href="https://arxiv.org/abs/2512.02767v2" color="#275E79">arXiv:2512.02767v2</link>, revised 23 March 2026. Section 1.4, Lemma E and Corollaries F-G; the last extends the Double Markov lemma to almost-entropic profiles.

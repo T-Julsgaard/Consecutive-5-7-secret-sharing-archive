@@ -64,12 +64,12 @@ def figure_access():
     left,right=48,352
     def pos(x):return left+(x-1.5)/.125*(right-left)
     line(d,left,44,right,44,GRAY,1)
-    line(d,pos(1.5),44,pos(1.6),44,BLUE,3)
-    for x,label,c in [(1.5,'3/2',GRAY),(1.6,'8/5',TEAL),(1.625,'13/8',RED)]:
-        d.add(Circle(pos(x),44,3.5,fillColor=c,strokeColor=c));text(d,pos(x),27,label,9,'TNR-Bold',c,'middle')
+    line(d,pos(50/33),44,pos(1.6),44,BLUE,3)
+    for x,label,c in [(1.5,'3/2',GRAY),(50/33,'50/33',BLUE),(1.6,'8/5',TEAL),(1.625,'13/8',RED)]:
+        d.add(Circle(pos(x),44,3.5,fillColor=c,strokeColor=c));text(d,pos(x),27 if x!=1.5 else 57,label,9,'TNR-Bold',c,'middle')
     text(d,pos(1.6),56,'attained; linear optimum',8.5,fill=TEAL,anchor='middle')
     text(d,pos(1.625),10,'previous upper bound',8,fill=RED,anchor='end')
-    text(d,left,10,'infimum lower bound; finite attainment excluded',8,fill=GRAY)
+    text(d,left,10,'new uniform lower bound: 50/33 = 1.51515...',8,fill=BLUE)
     return d
 
 def figure_atoms():
@@ -114,7 +114,7 @@ def table(headers,rows,widths):
 def build():
     source=json.loads((HERE/'manuscript.json').read_text(encoding='utf-8'))
     target=OUT/'cyclic_secret_sharing_paper.pdf'
-    doc=BaseDocTemplate(str(target),pagesize=(612,792),leftMargin=108,rightMargin=108,topMargin=72,bottomMargin=58,title=source['title'].replace(' | ',' '),author='Thomas Julsgaard',subject='Optimal linear cyclic secret sharing and finite nonattainment; manuscript for author review')
+    doc=BaseDocTemplate(str(target),pagesize=(612,792),leftMargin=108,rightMargin=108,topMargin=72,bottomMargin=58,title=source['title'].replace(' | ',' '),author='Thomas Julsgaard',subject='Optimal linear cyclic secret sharing and a uniform unrestricted lower bound; manuscript for author review')
     def footer(c,doc):
         c.setFont('TNR',10);c.drawCentredString(306,39,str(doc.page))
     doc.addPageTemplates(PageTemplate(id='main',frames=[Frame(108,58,396,662,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)],onPage=footer))

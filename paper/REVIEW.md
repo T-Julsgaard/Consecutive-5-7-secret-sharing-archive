@@ -44,3 +44,12 @@ The finished manuscript, editable text, vector figures and supporting research
 package are authorized for upload to the author's private GitHub repository.
 No font files, local dependency installations, temporary renders or credentials
 are included. Historical research notes preserve their original dated status.
+
+## Uniform-gap revision, 19 October 2026
+
+Revised to 16 pages with the verified 50/33 universal lower bound, source
+construction attribution, conditional refinement, all 24 certificate terms,
+updated gap figure and five primary references. Three separate mathematical
+audits checked the source bridge and exact identity. All sixteen latest
+Poppler-rendered pages were visually inspected; bounds/fonts/proof checks pass.
+The author affiliation is retained pending an explicit author edit.

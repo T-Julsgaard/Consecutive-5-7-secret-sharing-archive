@@ -19,7 +19,7 @@ Rebuild from the repository root:
 This requires ReportLab, Windows Times New Roman font files, and Cambria Math
 for four mathematical symbols absent from Times New Roman. The PDF and
 the individual PDF figures embed their fonts. Mathematical proof checks remain standard-library
-only and do not depend on the typesetting system. The three principal literature
+only and do not depend on the typesetting system. The five principal literature
 references were checked against primary-source records during preparation.
 
 The final section near the end of the manuscript declares substantial AI
@@ -37,3 +37,7 @@ checks, checks embedded fonts and PDF bounds, and records hashes in MANIFEST.jso
 Final page renders are reviewed visually in addition to those automated checks.
 The original formatting-reference PDF and local runtime dependencies are not
 included. No source code license has been selected by the author.
+
+The 19 October 2026 revision has 16 pages and proves the uniform unrestricted
+lower bound 50/33. Section 8 derives the conditional extension, Appendix B
+lists all 24 exact certificate weights, and Figure 1 shows the improved gap.
