@@ -1,0 +1,27 @@
+{
+  "source": "C:\\Users\\thoma\\Documents\\Git\\Solved\\cyclic-secret-sharing\\research_sprint5\\audit\\f17_adaptive_positive_control.json",
+  "profile_entries": 2304,
+  "families": [
+    {
+      "support": 55,
+      "target": 64,
+      "copies": 2
+    },
+    {
+      "support": 59,
+      "target": 4,
+      "copies": 2
+    }
+  ],
+  "bound": "8/5",
+  "adaptive": true,
+  "elemental_Shannon_rows": 30986,
+  "support_function_equations": 96,
+  "copy_equations": 256,
+  "information_rows": 0,
+  "mixed_ZY_rows": 0,
+  "endpoint_face_rows": 0,
+  "minimum_information_slack": null,
+  "rational_primal_exact": true,
+  "dual_checked": false
+}

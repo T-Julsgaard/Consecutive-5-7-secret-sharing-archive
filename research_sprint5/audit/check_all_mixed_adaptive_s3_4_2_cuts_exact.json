@@ -1,0 +1,9 @@
+{
+  "source": "research_sprint5/adaptive_s3_4_2_cuts_exact.json",
+  "all_distinct_atomic_mixed_ZY_exact": true,
+  "ordered_type_rows_with_duplicates": 475648,
+  "minimum_slack": "0",
+  "common_denominator": "58989212521094492736",
+  "seconds": 2.235000000015134,
+  "scope": "Both families represented among four distinct atoms; every disjoint original/count conditioner"
+}

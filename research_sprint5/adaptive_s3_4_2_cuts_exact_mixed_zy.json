@@ -1,0 +1,8 @@
+{
+  "source": "research_sprint5/adaptive_s3_4_2_cuts_exact.json",
+  "scope": "Distinct atomic four-variable ZY substitutions using BOTH adaptive families; all disjoint original/count conditioners",
+  "complete": true,
+  "tested_orbit_substitutions": 316416,
+  "violated_substitutions": [],
+  "seconds": 0.14100000000325963
+}

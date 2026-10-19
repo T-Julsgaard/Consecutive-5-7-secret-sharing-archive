@@ -1,0 +1,10 @@
+{
+  "source": "research_sprint5/adaptive_s3_4_4.json",
+  "status": "bounded elimination timeout",
+  "time_limit": 60,
+  "last_reported_processed_row": 24188,
+  "last_reported_rank": 5678,
+  "variables": 5681,
+  "exact_certificate": false,
+  "record": "Checkpoint transcribed from the observed stdout and timeout traceback. Last reported progress is not necessarily the exact termination state. No feasible or infeasible exact result is established."
+}

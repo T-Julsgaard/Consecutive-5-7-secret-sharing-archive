@@ -1,0 +1,27 @@
+{
+  "source": "research_sprint5/adaptive_s3_4_2_cuts_exact.json",
+  "profile_entries": 3840,
+  "families": [
+    {
+      "support": 55,
+      "target": 64,
+      "copies": 4
+    },
+    {
+      "support": 59,
+      "target": 4,
+      "copies": 2
+    }
+  ],
+  "bound": "50/33",
+  "adaptive": true,
+  "elemental_Shannon_rows": 55050,
+  "support_function_equations": 144,
+  "copy_equations": 448,
+  "information_rows": 81,
+  "mixed_ZY_rows": 3,
+  "endpoint_face_rows": 101,
+  "minimum_information_slack": "0",
+  "rational_primal_exact": true,
+  "dual_checked": false
+}
