@@ -119,7 +119,7 @@ def build():
         c.setFont('TNR',10);c.drawCentredString(306,39,str(doc.page))
     doc.addPageTemplates(PageTemplate(id='main',frames=[Frame(108,58,396,662,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)],onPage=footer))
     story=[]
-    story.extend([Spacer(1,2),HRFlowable(width='100%',thickness=3.5,color=colors.black),Spacer(1,14),P(source['title'].replace(' | ','<br/>'),'title'),HRFlowable(width='100%',thickness=.5,color=colors.black),Spacer(1,16),P(source['subtitle'],'subtitle'),P('Thomas Julsgaard<br/>IT University of Copenhagen<br/>19 October 2026','center'),P('Abstract','abshead')])
+    story.extend([Spacer(1,2),HRFlowable(width='100%',thickness=.5,color=colors.black),Spacer(1,14),P(source['title'].replace(' | ','<br/>'),'title'),HRFlowable(width='100%',thickness=.5,color=colors.black),Spacer(1,16),P(source['subtitle'],'subtitle'),P('Thomas Julsgaard<br/>IT University of Copenhagen<br/>19 October 2026','center'),P('Abstract','abshead')])
     abstract=[P(t) for t in source['abstract']]
     abstract.extend([P('<b>Keywords</b> '+source['keywords'],'small'),P('<b>Research scope</b> Exact finite constructions and certificate-assisted entropy arguments. The unrestricted optimum remains open.','small')])
     story.append(Table([[abstract]],colWidths=[324],style=[('LEFTPADDING',(0,0),(-1,-1),0),('RIGHTPADDING',(0,0),(-1,-1),0),('TOPPADDING',(0,0),(-1,-1),0),('BOTTOMPADDING',(0,0),(-1,-1),0)],hAlign='CENTER'))
