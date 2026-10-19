@@ -1,0 +1,425 @@
+{
+  "scope": "Local exact checks for arbitrary direct powers S4^m; point secret only",
+  "S4_subgroups": 30,
+  "transitive_S4_subgroups": 9,
+  "normal_S4_subgroup_orders": [
+    1,
+    4,
+    12,
+    24
+  ],
+  "S4_derived_subgroup_order": 12,
+  "S3_images_with_fixed_point_and_trivial_centralizer": 4,
+  "transitive_elementary_abelian_subgroups": 1,
+  "low_index_Goursat_cases": 40,
+  "excluded_A4_to_C3_full_rest_case": 1,
+  "exceptional_cases": 9,
+  "exceptional_share_indices": [
+    6
+  ],
+  "small_critical_set_coalition_checks": 29,
+  "permitted_critical_triples": [
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      2,
+      5
+    ],
+    [
+      0,
+      3,
+      5
+    ],
+    [
+      1,
+      3,
+      5
+    ],
+    [
+      1,
+      3,
+      6
+    ],
+    [
+      1,
+      4,
+      6
+    ],
+    [
+      2,
+      4,
+      6
+    ]
+  ],
+  "strict_integer_comparison": {
+    "left_3_power_11": 177147,
+    "right_2_power_18": 262144
+  },
+  "local_cases": [
+    {
+      "projection_order": 4,
+      "kernel_order": 4,
+      "quotient_order": 1,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 4,
+      "kernel_order": 4,
+      "quotient_order": 1,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": true,
+      "V4_intersection_order": 2
+    },
+    {
+      "projection_order": 4,
+      "kernel_order": 4,
+      "quotient_order": 1,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": true,
+      "V4_intersection_order": 2
+    },
+    {
+      "projection_order": 4,
+      "kernel_order": 4,
+      "quotient_order": 1,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": true,
+      "V4_intersection_order": 2
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 4,
+      "quotient_order": 2,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": true,
+      "V4_intersection_order": 2
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 4,
+      "quotient_order": 2,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 4,
+      "quotient_order": 2,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": true,
+      "V4_intersection_order": 2
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 8,
+      "quotient_order": 1,
+      "other_projection_index": 1,
+      "share_index": 3,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 8,
+      "quotient_order": 1,
+      "other_projection_index": 2,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 8,
+      "quotient_order": 1,
+      "other_projection_index": 3,
+      "share_index": 9,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 4,
+      "quotient_order": 2,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": true,
+      "V4_intersection_order": 2
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 4,
+      "quotient_order": 2,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 4,
+      "quotient_order": 2,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": true,
+      "V4_intersection_order": 2
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 8,
+      "quotient_order": 1,
+      "other_projection_index": 1,
+      "share_index": 3,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 8,
+      "quotient_order": 1,
+      "other_projection_index": 2,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 8,
+      "quotient_order": 1,
+      "other_projection_index": 3,
+      "share_index": 9,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 4,
+      "quotient_order": 2,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": true,
+      "V4_intersection_order": 2
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 4,
+      "quotient_order": 2,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 4,
+      "quotient_order": 2,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": true,
+      "V4_intersection_order": 2
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 8,
+      "quotient_order": 1,
+      "other_projection_index": 1,
+      "share_index": 3,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 8,
+      "quotient_order": 1,
+      "other_projection_index": 2,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 8,
+      "kernel_order": 8,
+      "quotient_order": 1,
+      "other_projection_index": 3,
+      "share_index": 9,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 12,
+      "kernel_order": 12,
+      "quotient_order": 1,
+      "other_projection_index": 1,
+      "share_index": 2,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 12,
+      "kernel_order": 12,
+      "quotient_order": 1,
+      "other_projection_index": 2,
+      "share_index": 4,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 12,
+      "kernel_order": 12,
+      "quotient_order": 1,
+      "other_projection_index": 3,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 12,
+      "kernel_order": 12,
+      "quotient_order": 1,
+      "other_projection_index": 4,
+      "share_index": 8,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 4,
+      "quotient_order": 6,
+      "other_projection_index": 1,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 12,
+      "quotient_order": 2,
+      "other_projection_index": 1,
+      "share_index": 2,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 12,
+      "quotient_order": 2,
+      "other_projection_index": 2,
+      "share_index": 4,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 12,
+      "quotient_order": 2,
+      "other_projection_index": 3,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 12,
+      "quotient_order": 2,
+      "other_projection_index": 4,
+      "share_index": 8,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 24,
+      "quotient_order": 1,
+      "other_projection_index": 1,
+      "share_index": 1,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 24,
+      "quotient_order": 1,
+      "other_projection_index": 2,
+      "share_index": 2,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 24,
+      "quotient_order": 1,
+      "other_projection_index": 3,
+      "share_index": 3,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 24,
+      "quotient_order": 1,
+      "other_projection_index": 4,
+      "share_index": 4,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 24,
+      "quotient_order": 1,
+      "other_projection_index": 5,
+      "share_index": 5,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 24,
+      "quotient_order": 1,
+      "other_projection_index": 6,
+      "share_index": 6,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 24,
+      "quotient_order": 1,
+      "other_projection_index": 7,
+      "share_index": 7,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 24,
+      "quotient_order": 1,
+      "other_projection_index": 8,
+      "share_index": 8,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    },
+    {
+      "projection_order": 24,
+      "kernel_order": 24,
+      "quotient_order": 1,
+      "other_projection_index": 9,
+      "share_index": 9,
+      "fails_to_contain_first_V4": false,
+      "V4_intersection_order": 4
+    }
+  ],
+  "status": "PASS"
+}

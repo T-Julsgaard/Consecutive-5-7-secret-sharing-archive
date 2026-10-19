@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "local_coalitions": 128,
+  "local_projection_dimensions": {
+    "(6, 0)": 5,
+    "(2, 1)": 27,
+    "(1, 2)": 96
+  },
+  "relative_S3_two_factor_checks": 16384,
+  "single_coordinate_C4_and_nonregular_V4_checks": 768,
+  "at_most_one_small_share_integer_comparison": true,
+  "one_index6_implies_at_most_two_index8_integer_comparison": true,
+  "unresolved": "One twisted D8-character share coupled to other coordinate parities"
+}

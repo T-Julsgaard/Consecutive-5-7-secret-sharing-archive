@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "point_stabilizer_character_checks": 8,
+  "one_block_point_pool_simulation_checks": 544,
+  "opposite_block_formula_counterexamples": [
+    {
+      "epsilon": 0,
+      "selected_point_labels": [
+        2
+      ],
+      "selected_partition_labels": [],
+      "include_twist": true,
+      "group_observed_parity_forms": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "linear_information_dimension": 1
+    },
+    {
+      "epsilon": 1,
+      "selected_point_labels": [
+        2
+      ],
+      "selected_partition_labels": [],
+      "include_twist": true,
+      "group_observed_parity_forms": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "linear_information_dimension": 1
+    }
+  ],
+  "scope": "The formula works for no point or any point-label pool in one p0 block; opposite-block pool remains unresolved",
+  "independent_special_triples": 7,
+  "distinguished_twisted_placement_checks": 21
+}
