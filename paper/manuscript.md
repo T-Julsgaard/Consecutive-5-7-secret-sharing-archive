@@ -6,7 +6,7 @@ Thomas Julsgaard | IT University of Copenhagen | 19 October 2026
 
 ## Abstract
 
-Seven participants are arranged on a circle. A group may recover the secret precisely when it contains five consecutive participants; every other group must learn nothing. We give an explicit perfect linear scheme over the field of seventeen elements with a five-coordinate secret and eight coordinates per share. The construction improves the upper bound 13/8 reported by Herranz and Sáez to 8/5. Combined with a prior lower bound obtained from a six-participant graph access structure, it determines the optimal linear information ratio exactly.
+Seven participants are arranged on a circle. A group may recover the secret precisely when it contains five consecutive participants; every other group must learn nothing. We give an explicit perfect linear scheme over the field of seventeen elements with a five-coordinate secret and eight coordinates per share. The construction improves the upper bound 13/8 reported by Herranz and Sáez to 8/5. Combined with a prior lower bound obtained from a six-participant graph access structure, it determines the optimal linear information ratio exactly. A direct common-information certificate extends the same optimum to every finite homomorphic scheme, including nonabelian normal-subgroup schemes.
 We also prove a uniform lower bound for arbitrary perfect schemes, including nonlinear ones: 50/33 ≤ c(5,7) ≤ 8/5. The lower bound improves 3/2 by 1/66 and rules out even a sequence of schemes approaching the former endpoint. It strengthens a finite-nonattainment argument based on the exact endpoint entropy face and the Double Markov property.
 The new lower-bound proof uses a conditional refinement of a recent almost-entropic extension construction. A sharper chain-rule estimate controls approximate common information while retaining the secret and every share. An exact rational combination of this extension bound and 23 Shannon inequalities proves the result. We provide explicit finite-field matrices, reconstruction determinants, readable arguments and separately implemented certificate checkers. The unrestricted optimum remains open; optimality at 8/5 is established for linear schemes.
 
@@ -274,7 +274,30 @@ The exact identity in Appendix B expresses h<sub>1</sub>-50/33 as a nonnegative 
 The improvement is 50/33-3/2=1/66. Unlike endpoint exclusion, this number is independent of alphabet size and applies to sequences as well as individual schemes. No assertion of attainability at 50/33 is made.
 
 
-## 9 Reproducibility and the role of computation
+## 9 Homomorphic optimality and a proved method barrier
+
+
+### 9.1 A broader class with exact optimum 8/5
+
+<b>Theorem 5.</b> Every finite homomorphic scheme for Γ has average share entropy at least (8/5)H(S). Its optimal maximum alphabet-log ratio is exactly 8/5. Here homomorphic means equivalently [6] that S=gK and X<sub>i</sub>=gH<sub>i</sub>, for uniform g in a finite group G, with every subgroup K,H<sub>i</sub> normal in G. This includes nonabelian groups and finite abelian schemes of mixed characteristics.
+
+For any two joint subcollections let L,M be the intersections of their subgroup labels. Normality makes LM a subgroup. The coset g(LM) is determined by both gL and gM. Since |LM|=|L||M|/|L∩M|, the usual coset entropy formula gives H(g(LM))=I(gL;gM). Thus every such pair has genuine common information.
+
+Concatenate fourteen independent dihedral images of the scheme. Direct products preserve the normal-subgroup class. Its normalized original entropy profile is symmetric, and its singleton entropy is the original average share entropy divided by H(S). For B={0,1,2,4} and C={1,2,4,5}, an exact certificate combines only Shannon inequalities, perfectness, original symmetry and one common information U with H(U|X<sub>B</sub>)=H(U|X<sub>C</sub>)=0 and H(U)=I(X<sub>B</sub>;X<sub>C</sub>). Its 163 nonnegative rational multipliers give h<sub>1</sub>≥8/5. The standard-library checker reconstructs every source row; no linear rank axiom is added.
+
+Uniform coset images have entropy equal to the logarithm of their actual alphabet sizes. The lower bound therefore applies to the alphabet objective. The F<sub>17</sub> scheme attains it. The direct-original certificate is robust_round4/nonlinear/original_ci_8_5.json, checked with entropy/check_extensions.py --ci. This argument uses no nonabelian access-structure duality. The normal-subgroup characterization and general CI method are prior work [6]; the specialized certificate is supplied here.
+
+
+### 9.2 Why enlarging the present entropy tests is insufficient
+
+<b>Proposition 6.</b> The fixed-target Shannon relaxation of the conditional source construction in Section 8 has optimum 50/33 for every chain length at least three, even with all joint Shannon inequalities and all 32 exact recurrences H(T,U<sub>i</sub>)=H(T,A,U<sub>i-1</sub>)-H(A|M), T contained in M={0,1,2,4,5}.
+
+An exact three-stage dual gives the lower bound. A full joint six-stage rational witness attains it and has H(U<sub>6</sub>,U<sub>5</sub>)=H(U<sub>6</sub>)=H(U<sub>5</sub>). Duplicate this terminal label at every later stage. Duplication preserves all Shannon inequalities and the functional dependencies; the last recurrence is stationary and repeats exactly. Truncation gives every shorter chain. The independent fourteen-variable checker is robust_round5/entropy/check_joint_exact.py, with joint_exact_6_stationary.json. This is a polymatroid witness, not an almost-entropic construction.
+
+A complementary barrier explains the one-auxiliary tests. Their 50/33 witness has U equivalent to E and original profile h=(28/33)h<sub>0</sub>+(5/33)h<sub>L</sub>, where h<sub>0</sub> is the old t=23/4 endpoint profile and h<sub>L</sub> is the actual symmetrized F<sub>17</sub> profile. The exact conditional Ingleton enumeration for h<sub>0</sub>, together with the complete four-variable rank inequalities [7], shows that it satisfies every homogeneous four-variable entropy inequality. The linear profile does too. Convexity transfers this property to h, even with U present and arbitrary overlapping aggregates or a common conditioner. All seven rotated auxiliaries can simultaneously be their literal E tuples. Exact ranks, this identity and all fifteen-variable Shannon inequalities are checked in robust_round5/root/check_convex_barrier.py. New source choices or genuinely stronger higher-variable constraints are therefore needed.
+
+
+## 10 Reproducibility and the role of computation
 
 The upper construction is specified by (3)-(7) and Table 1. The endpoint contradiction is the algebra in (11)-(15). The stronger uniform bound follows from Lemma 4 and the 24-term identity in Appendix B. Computation discovers finite identities; exact rational arithmetic audits their coefficients. Floating-point optimization is not accepted as proof.
 
@@ -290,12 +313,12 @@ The upper construction is specified by (3)-(7) and Table 1. The endpoint contrad
 All paths are relative to the accompanying research package. The main construction and proof checks use Python 3.12 and its standard library. Rebuilding this typeset PDF additionally requires ReportLab and the Times New Roman font files. NumPy and SciPy are needed only for the documented exploratory LP regeneration and selected scans.
 
 
-### 9.1 Independent construction checks
+### 10.1 Independent construction checks
 
 The matrix verifier computes rank(M<sub>A</sub>)-rank(M<sub>A,R</sub>) for each of the 128 coalitions, testing exact zero leakage or full recovery. Its elimination code is separate from the construction code. Additional full-pivot elimination and direct authorization tests were implemented separately. The checker tests include a small valid scheme, deliberate privacy and reconstruction failures, and a case with partial leakage. Independent constructions over <i>F</i><sub>101</sub> provide a second field realization.
 
 
-### 9.2 What the exact checkers certify
+### 10.2 What the exact checkers certify
 
 The face checker reads exact rational primal points and nonnegative dual multipliers, independently reconstructs every labelled Shannon inequality, and verifies each coefficient and bound. The nonattainment checker then reconstructs the six-term identity in two ways. Its stronger audit keeps all seven exceptional entropies as independent symbols, eliminates one auxiliary at a time, and sums the rotated identities to -7. It imports neither the discovery LP builder nor its functional-closure implementation.
 
@@ -360,9 +383,9 @@ Expanding the 24 weighted terms cancels every auxiliary and every original coord
 Verification command, with the argument on the same command line:<br/>python robust_round4/entropy/check_finite_k.py<br/>    robust_round4/entropy/sharpened_k_4.json
 
 
-## 10 Discussion and conclusion
+## 11 Discussion and conclusion
 
-The fourteen-atom construction closes the linear problem at 8/5. The new quantitative argument also improves the unrestricted lower bound to 50/33, including every nonlinear perfect scheme. It rules out approaching the former 3/2 endpoint, overcoming the principal limitation of finite nonattainment. The unrestricted optimum is still undetermined.
+The fourteen-atom construction closes the linear problem at 8/5; the direct CI certificate extends this optimum to finite homomorphic schemes. The uniform lower bound 50/33 includes every nonlinear perfect scheme and excludes approaching the former 3/2 endpoint. The unrestricted optimum is still undetermined.
 
 The remaining question is whether the interval [50/33,8/5] can be closed. A nonlinear construction below 8/5 would disprove universal optimality of the linear scheme. A stronger closure-valid entropy argument might instead raise the lower bound. Relaxation witnesses, failed finite searches and linear rank inequalities alone cannot decide this question.
 
@@ -390,3 +413,7 @@ This work involved substantial assistance from OpenAI Codex in mathematical expl
 [4] Csirmaz L. Revisiting the Stability of the Ingleton Inequality: A Tropicalization-Free Approach. <link href="https://arxiv.org/abs/2607.16773v1" color="#275E79">arXiv:2607.16773v1</link>, 18 July 2026. Construction 1, Lemma 6 and Construction 2 supply the prior machinery used in Section 8. References here follow the audited arXiv version.
 
 [5] Matveev R, Romashchenko A. Structural Properties of Entropic Vectors and Stability of the Ingleton Inequality. <link href="https://arxiv.org/abs/2512.02767v2" color="#275E79">arXiv:2512.02767v2</link>, revised 23 March 2026. Section 1.4, Lemma E and Corollaries F-G; the last extends the Double Markov lemma to almost-entropic profiles.
+
+[6] Kaboli R, Khazaei S, Parviz M. On Group-Characterizability of Homomorphic Secret Sharing Schemes. <link href="https://eprint.iacr.org/2019/576" color="#275E79">Cryptology ePrint2019/576</link>, revised 28 April 2020; journal version <i>Theoretical Computer Science.</i> 2021;891. <link href="https://doi.org/10.1016/j.tcs.2021.08.032" color="#275E79">doi:10.1016/j.tcs.2021.08.032</link>. Normal-subgroup characterization; the elementary common-information argument is given directly in Section 9.
+
+[7] Hammer D, Romashchenko A, Shen A, Vereshchagin N. Inequalities for Shannon Entropy and Kolmogorov Complexity. <i>Journal of Computer and System Sciences.</i> 2000;60:442-464. <link href="https://doi.org/10.1006/jcss.1999.1677" color="#275E79">doi:10.1006/jcss.1999.1677</link>. Theorems 2 and 5; <link href="https://www.lirmm.fr/~ashen/mathtext/inequal/final.pdf" color="#275E79">author-hosted text</link>.

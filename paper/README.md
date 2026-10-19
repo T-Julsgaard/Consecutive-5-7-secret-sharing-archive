@@ -19,7 +19,7 @@ Rebuild from the repository root:
 This requires ReportLab, Windows Times New Roman font files, and Cambria Math
 for four mathematical symbols absent from Times New Roman. The PDF and
 the individual PDF figures embed their fonts. Mathematical proof checks remain standard-library
-only and do not depend on the typesetting system. The five principal literature
+only and do not depend on the typesetting system. The seven principal literature
 references were checked against primary-source records during preparation.
 
 The final section near the end of the manuscript declares substantial AI
@@ -41,3 +41,10 @@ included. No source code license has been selected by the author.
 The 19 October 2026 revision has 16 pages and proves the uniform unrestricted
 lower bound 50/33. Section 8 derives the conditional extension, Appendix B
 lists all 24 exact certificate weights, and Figure 1 shows the improved gap.
+
++The round5 revision has17 pages and seven references. Section9 adds the
++direct homomorphic8/5 theorem and the exact fixed-target method barrier.
++The unrestricted numerical interval remains50/33 to8/5. Proof checks now
++also include the direct CI certificate, full-joint stationary witness and
++convex-decomposition/seven-rotation verifier.
++

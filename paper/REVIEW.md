@@ -53,3 +53,12 @@ updated gap figure and five primary references. Three separate mathematical
 audits checked the source bridge and exact identity. All sixteen latest
 Poppler-rendered pages were visually inspected; bounds/fonts/proof checks pass.
 The author affiliation is retained pending an explicit author edit.
+
++## Round5 mathematical revision
++
++Added the parent-audited homomorphic optimum8/5 and exact fixed-target
++Shannon-chain barrier, plus the independently checked convex decomposition.
++The global bounds remain50/33 to8/5. Checked all17 current Poppler renders;
++the new proof page, abstract and seven-reference page have no clipping or
++overlap. Equal title rules and existing typography/AI disclosure are retained.
++

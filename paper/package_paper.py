@@ -9,7 +9,7 @@ OUT=ROOT/'output/pdf';PDF=OUT/'cyclic_secret_sharing_paper.pdf'
 
 def main():
     pages=pdfplumber.open(PDF);texts=[p.extract_text() or '' for p in pages.pages]
-    assert len(pages.pages)==16
+    assert len(pages.pages)==17
     assert all(text and '\x00' not in text and '\ufffd' not in text for text in texts)
     outside=[]
     for i,p in enumerate(pages.pages):
@@ -30,6 +30,9 @@ def main():
     assert fonts and all(fonts.values()) and any('TimesNewRoman' in f for f in fonts)
     assert links>=4
     proofchecks=[
+        ['entropy/check_extensions.py','--ci','robust_round4/nonlinear/original_ci_8_5.json'],
+        ['robust_round5/root/check_convex_barrier.py'],
+        ['robust_round5/entropy/check_joint_exact.py','robust_round5/entropy/joint_exact_6_stationary.json'],
         ['robust_round4/entropy/check_finite_k.py','robust_round4/entropy/sharpened_k_4.json'],
         ['robust_round4/nonlinear/check_lower_bound_review.py'],
         ['endpoint_round3/check_face.py'],
@@ -41,10 +44,10 @@ def main():
     for args in proofchecks:
         result=subprocess.run([sys.executable]+args,cwd=ROOT,text=True,encoding='utf-8',capture_output=True,check=True)
         logs.append({'command':'python '+' '.join(args),'exit_code':result.returncode,'output':result.stdout+result.stderr})
-    audit={'pages':16,'page_size':'US Letter','body_font':'Times New Roman 10 pt','math_symbol_fallback':'Cambria Math, four glyphs absent from Times New Roman',
+    audit={'pages':17,'page_size':'US Letter','body_font':'Times New Roman 10 pt','math_symbol_fallback':'Cambria Math, four glyphs absent from Times New Roman',
         'embedded_fonts':fonts,'external_reference_links':links,'missing_glyph_or_replacement_characters':False,'characters_outside_body_column':0,
-        'visual_review':'All sixteen rendered pages reviewed; three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.',
-        'proof_checks':logs,'research_base_commit':'cc82942'}
+        'visual_review':'All seventeen rendered pages reviewed; three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.',
+        'proof_checks':logs,'research_base_commit':'9a9ab33'}
     (HERE/'production_checks.json').write_text(json.dumps(audit,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
     tracked=subprocess.check_output(['git','ls-files'],cwd=ROOT,text=True).splitlines()
     files={ROOT/p for p in tracked if (ROOT/p).is_file() and not p.startswith('output/')}

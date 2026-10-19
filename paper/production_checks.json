@@ -1,5 +1,5 @@
 {
-  "pages": 16,
+  "pages": 17,
   "page_size": "US Letter",
   "body_font": "Times New Roman 10 pt",
   "math_symbol_fallback": "Cambria Math, four glyphs absent from Times New Roman",
@@ -9,11 +9,26 @@
     "/AAAAAA+TimesNewRomanPS-ItalicMT": true,
     "/AAAAAA+CambriaMath-1": true
   },
-  "external_reference_links": 6,
+  "external_reference_links": 10,
   "missing_glyph_or_replacement_characters": false,
   "characters_outside_body_column": 0,
-  "visual_review": "All sixteen rendered pages reviewed; three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.",
+  "visual_review": "All seventeen rendered pages reviewed; three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.",
   "proof_checks": [
+    {
+      "command": "python entropy/check_extensions.py --ci robust_round4/nonlinear/original_ci_8_5.json",
+      "exit_code": 0,
+      "output": "PASS: exact original common-information linear bound 8/5, 163 dual terms.\n"
+    },
+    {
+      "command": "python robust_round5/root/check_convex_barrier.py",
+      "exit_code": 0,
+      "output": "PASS exact convex decomposition, U=E, all seven simultaneous extension bounds, 860160 joint elemental CMIs.\n"
+    },
+    {
+      "command": "python robust_round5/entropy/check_joint_exact.py robust_round5/entropy/joint_exact_6_stationary.json",
+      "exit_code": 0,
+      "output": "PASS exact full joint chain lower bound50/33, 6auxiliaries,55 rational weights.\n"
+    },
     {
       "command": "python robust_round4/entropy/check_finite_k.py robust_round4/entropy/sharpened_k_4.json",
       "exit_code": 0,
@@ -42,8 +57,8 @@
     {
       "command": "python -m unittest discover -s tests -v",
       "exit_code": 0,
-      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.004s\n\nOK\n"
+      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.008s\n\nOK\n"
     }
   ],
-  "research_base_commit": "cc82942"
+  "research_base_commit": "9a9ab33"
 }
