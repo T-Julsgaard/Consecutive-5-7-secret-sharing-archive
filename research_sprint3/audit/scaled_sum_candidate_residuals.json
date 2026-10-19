@@ -1,0 +1,254 @@
+{
+  "source": "research_sprint3/endpoint_0_3_m3_highs-ipm_sum.json",
+  "rounded_denominator": null,
+  "scope": "Finite rational entropy relaxation with explicit necessary endpoint face equations; no entropic realization asserted",
+  "profile_entries": 4096,
+  "bound": "50/33",
+  "failed_rows": 1996,
+  "exact_feasible": false,
+  "denominators": [
+    [
+      "11",
+      757
+    ],
+    [
+      "33",
+      424
+    ],
+    [
+      "132",
+      34
+    ],
+    [
+      "3",
+      30
+    ],
+    [
+      "240957156",
+      27
+    ],
+    [
+      "252825441",
+      25
+    ],
+    [
+      "120582495",
+      24
+    ],
+    [
+      "294583509",
+      18
+    ],
+    [
+      "66930435",
+      18
+    ],
+    [
+      "311226399",
+      18
+    ],
+    [
+      "80319052",
+      16
+    ],
+    [
+      "305910099",
+      16
+    ]
+  ],
+  "checks": {
+    "normalization_empty": {
+      "rows": 1,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "normalization_secret": {
+      "rows": 1,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "entropy_nonnegative": {
+      "rows": 4096,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "perfect": {
+      "rows": 128,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "dihedral": {
+      "rows": 1792,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "function": {
+      "rows": 256,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "H": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "oo": {
+      "rows": 28672,
+      "failed": 799,
+      "worst": "30060895912110487/171811028367510312566079572124",
+      "example": [
+        "oo",
+        5,
+        7,
+        4,
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    "ov": {
+      "rows": 24576,
+      "failed": 978,
+      "worst": "613802401051517/479280049548724292691307914",
+      "example": [
+        "ov",
+        1,
+        1,
+        240,
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "vv": {
+      "rows": 4096,
+      "failed": 171,
+      "worst": "34990106570/19222570274279983849953",
+      "example": [
+        "vv",
+        1,
+        211,
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    "cross": {
+      "rows": 2304,
+      "failed": 46,
+      "worst": "446627090711/16256766121594457698478250",
+      "example": [
+        "cross",
+        0,
+        1,
+        202,
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "copy": {
+      "rows": 192,
+      "failed": 1,
+      "worst": "1/338665921394328",
+      "example": [
+        "copy",
+        1,
+        40,
+        3
+      ]
+    },
+    "information": {
+      "rows": 72,
+      "failed": 1,
+      "worst": "515626272682398875819652810993571/12335633823524551044323372785196242964903486424",
+      "example": [
+        "information",
+        [
+          "information",
+          1,
+          {
+            "atoms": [
+              8,
+              9,
+              1,
+              0
+            ],
+            "conditioner_original": 20,
+            "conditioner_copies": 0,
+            "slack": "-2/33"
+          },
+          [
+            3,
+            0
+          ]
+        ]
+      ]
+    },
+    "face_original": {
+      "rows": 17,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_U_entropy": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_leak_B": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_leak_C": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_J": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_no_leak_A_B": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_no_leak_A_C": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_dual_summand": {
+      "rows": 184,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_cross_CI": {
+      "rows": 16,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    }
+  }
+}

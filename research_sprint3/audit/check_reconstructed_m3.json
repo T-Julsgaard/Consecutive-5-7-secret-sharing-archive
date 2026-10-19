@@ -1,0 +1,205 @@
+{
+  "source": "research_sprint3/reconstructed_m3.json",
+  "rounded_denominator": null,
+  "scope": "Finite rational entropy relaxation with explicit necessary endpoint face equations; no entropic realization asserted",
+  "profile_entries": 4096,
+  "bound": "50/33",
+  "failed_rows": 0,
+  "exact_feasible": true,
+  "information_manifest": {
+    "catalog_cuts": 29,
+    "expected_rows": 72,
+    "recorded_rows": 72,
+    "complete": true
+  },
+  "denominators": [
+    [
+      "11",
+      757
+    ],
+    [
+      "2568603209402472137388955851595668",
+      564
+    ],
+    [
+      "33",
+      424
+    ],
+    [
+      "1284301604701236068694477925797834",
+      284
+    ],
+    [
+      "642150802350618034347238962898917",
+      283
+    ],
+    [
+      "856201069800824045796318617198556",
+      271
+    ],
+    [
+      "214050267450206011449079654299639",
+      176
+    ],
+    [
+      "428100534900412022898159308599278",
+      139
+    ],
+    [
+      "366943315628924591055565121656524",
+      122
+    ],
+    [
+      "285400356600274681932106205732852",
+      105
+    ],
+    [
+      "142700178300137340966053102866426",
+      99
+    ],
+    [
+      "71350089150068670483026551433213",
+      98
+    ]
+  ],
+  "checks": {
+    "normalization_empty": {
+      "rows": 1,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "normalization_secret": {
+      "rows": 1,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "entropy_nonnegative": {
+      "rows": 4096,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "perfect": {
+      "rows": 128,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "dihedral": {
+      "rows": 1792,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "function": {
+      "rows": 256,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "H": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "oo": {
+      "rows": 28672,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "ov": {
+      "rows": 24576,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "vv": {
+      "rows": 4096,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "cross": {
+      "rows": 2304,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "copy": {
+      "rows": 192,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "information": {
+      "rows": 72,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_original": {
+      "rows": 17,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_U_entropy": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_leak_B": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_leak_C": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_J": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_conditional_additivity": {
+      "rows": 16,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_no_leak_A_B": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_no_leak_A_C": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_dual_summand": {
+      "rows": 184,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_cross_CI": {
+      "rows": 16,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    }
+  }
+}

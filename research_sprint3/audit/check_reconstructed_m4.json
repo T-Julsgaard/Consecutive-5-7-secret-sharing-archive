@@ -1,0 +1,205 @@
+{
+  "source": "research_sprint3/reconstructed_m4.json",
+  "rounded_denominator": null,
+  "scope": "Finite rational entropy relaxation with explicit necessary endpoint face equations; no entropic realization asserted",
+  "profile_entries": 6400,
+  "bound": "50/33",
+  "failed_rows": 0,
+  "exact_feasible": true,
+  "information_manifest": {
+    "catalog_cuts": 29,
+    "expected_rows": 170,
+    "recorded_rows": 170,
+    "complete": true
+  },
+  "denominators": [
+    [
+      "28042959950626189305150267320445741070909181378698449051313008",
+      1429
+    ],
+    [
+      "11",
+      1057
+    ],
+    [
+      "14021479975313094652575133660222870535454590689349224525656504",
+      631
+    ],
+    [
+      "9347653316875396435050089106815247023636393792899483017104336",
+      615
+    ],
+    [
+      "33",
+      450
+    ],
+    [
+      "7010739987656547326287566830111435267727295344674612262828252",
+      339
+    ],
+    [
+      "4673826658437698217525044553407623511818196896449741508552168",
+      294
+    ],
+    [
+      "56085919901252378610300534640891482141818362757396898102626016",
+      207
+    ],
+    [
+      "2549359995511471755013660665495067370082652852608949913755728",
+      182
+    ],
+    [
+      "1752684996914136831571891707527858816931823836168653065707063",
+      169
+    ],
+    [
+      "2336913329218849108762522276703811755909098448224870754276084",
+      161
+    ],
+    [
+      "3505369993828273663143783415055717633863647672337306131414126",
+      143
+    ]
+  ],
+  "checks": {
+    "normalization_empty": {
+      "rows": 1,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "normalization_secret": {
+      "rows": 1,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "entropy_nonnegative": {
+      "rows": 6400,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "perfect": {
+      "rows": 128,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "dihedral": {
+      "rows": 1792,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "function": {
+      "rows": 400,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "H": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "oo": {
+      "rows": 44800,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "ov": {
+      "rows": 40960,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "vv": {
+      "rows": 7680,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "cross": {
+      "rows": 4096,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "copy": {
+      "rows": 256,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "information": {
+      "rows": 170,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_original": {
+      "rows": 17,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_U_entropy": {
+      "rows": 10,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_leak_B": {
+      "rows": 10,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_leak_C": {
+      "rows": 10,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_J": {
+      "rows": 10,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_conditional_additivity": {
+      "rows": 20,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_no_leak_A_B": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_no_leak_A_C": {
+      "rows": 8,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_dual_summand": {
+      "rows": 184,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    },
+    "face_cross_CI": {
+      "rows": 20,
+      "failed": 0,
+      "worst": "0",
+      "example": null
+    }
+  }
+}

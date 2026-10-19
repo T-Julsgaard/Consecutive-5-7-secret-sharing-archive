@@ -1,0 +1,19 @@
+{
+  "source": "research_sprint3/reconstructed_m3.json",
+  "scope": "Tests this exact finite witness only; a violation excludes its almost-entropic realization, not every endpoint extension",
+  "source_labels": [
+    8,
+    11
+  ],
+  "conditioners": [
+    0,
+    22,
+    51,
+    54
+  ],
+  "unique_ZY_rows": 600,
+  "violations": 0,
+  "minimum_slack": null,
+  "violating_rows": [],
+  "seconds": 0.078125
+}
