@@ -1,26 +1,33 @@
-# Verified improved bound for cyclic-consecutive c(5,7)
+# Verified bounds for cyclic-consecutive c(5,7)
 
-**An explicit finite perfect scheme proves**
+**The unrestricted bounds are now 50/33 <= c(5,7) <= 8/5.**
+The new universal lower bound is approximately 1.5151515 and improves 3/2
+by 1/66. It applies to arbitrary perfect schemes, including nonlinear ones,
+and rules out sequences approaching 3/2. The optimal linear ratio remains
+exactly 8/5. The unrestricted optimum is still open.
 
-    3/2 <= c(5,7) <= 8/5.
+The stronger theorem follows from a conditional refinement of Csirmaz's
+2026 almost-entropic extension construction, a sharpened chain-rule averaging
+estimate, and an exact 24-term rational identity. The original secret and all
+shares remain as spectators throughout. No unrestricted duality or linear
+rank restriction is used. See notes/universal_gap.md and
+notes/robust_literature_round4.md. The certificate and standalone checker are
+robust_round4/entropy/sharpened_k_4.json and check_finite_k.py.
 
-The upper bound improves the published 13/8 by 1/40. Moreover, **the optimal
-linear information ratio is exactly 8/5**, attained by the exhibited scheme.
-The unrestricted optimum remains open; no unrestricted 8/5 lower bound is claimed.
-
-**Further verified result: no finite perfect scheme attains ratio 3/2.**
-An exact six-term certificate, a separate symbolic checker, and a readable
-Double Markov argument prove nonattainment even for nonlinear schemes.
-Every finite scheme therefore has ratio strictly greater than 3/2, but the
-infimum could still equal 3/2. No uniform positive gap is claimed.
+Three separate mathematical audits and separately implemented exact checks
+found no flaw; these are AI-assisted checks, not independent human peer review.
+Recent general extension machinery is prior work and is explicitly credited.
+The dated priority audit is bounded, so historical novelty is qualified.
+The earlier finite-nonattainment proof and full endpoint face remain valid;
+their former limitation has been overcome by this new quantitative argument.
 
 The main construction is deterministic over F_17. For the original cyclic
 access structure its secret is in F_17^5, it uses 38 independent uniform random
 coordinates, and every share is in F_17^8. Both the graph scheme and its
 explicit original-structure dual pass all 128 exact coalition checks. A third
 checker independently implemented full-pivot elimination and defined the access
-structures directly, also passing every coalition. The working package has
-not been pushed or published. Historical novelty remains subject to a bounded
+structures directly, also passing every coalition. The initial manuscript package was shared in the author’s private GitHub
+repository with explicit permission; subsequent research changes remain local. Historical novelty remains subject to a bounded
 literature audit; the mathematical upper-bound certificate is explicit.
 
 ## 1. Established prior results reproduced

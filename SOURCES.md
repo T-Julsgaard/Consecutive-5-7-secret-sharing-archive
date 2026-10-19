@@ -36,7 +36,7 @@ The mathematical reproductions and indexing checks below are our own derivations
 
 The following searches were run with primary sources used for substantive claims: exact paper title and DOI; “secret sharing” with “complement of cycle,” “complements of cycles,” “anticycle,” “C7,” “seven vertices,” “seven participants,” “13/8,” and “8/13”; and graph information ratio searches including 2025 and 2026. We checked the [author’s publication page](https://web.mat.upc.edu/javier.herranz/papers.htm) and followed graph-classification leads into their primary papers. Search hits and crawl dates alone were not treated as proof of a theorem’s date or applicability.
 
-**No later primary result improving the unrestricted interval [3/2,13/8] was located in this bounded audit.** Both endpoints have now been independently reproduced in this package. The 8/5 linear lower bound derived from Γ93 is recorded separately; it does not improve the unrestricted lower endpoint. Primary sources for the four-variable entropy-cone barrier and recent higher-variable methods are documented precisely in notes/non_shannon_literature.md and notes/entropy.md.
+**No later primary publication explicitly improving the unrestricted interval [3/2,13/8] for this access structure was located in this bounded audit.** This is a statement about the publications located, not the current results of this package. Both starting endpoints have been independently reproduced. The prior 8/5 linear lower bound derived from Γ93 does not itself improve the unrestricted lower endpoint. Primary sources for the four-variable entropy-cone barrier and earlier higher-variable methods are documented in notes/non_shannon_literature.md and notes/entropy.md. The recent extension theorems below do improve the unrestricted lower bound when combined with our specialized argument.
 
 
 ## Verified improvement produced in this package
@@ -47,23 +47,25 @@ F_17. Thus this package improves the 2025 paper's stated 13/8 upper bound and
 matches the prior 8/5 linear lower bound. This is an exact construction claim,
 not a claim of an already published result or an exhaustive novelty search.
 See notes/eight_fifths.md and the independently recorded literature/proof audit
-in notes/eight_fifths_review.md. The unrestricted lower bound remains 3/2;
-unrestricted complexity-preserving duality is never assumed.
+in notes/eight_fifths_review.md. The unrestricted lower-bound improvement is
+recorded below; unrestricted complexity-preserving duality is never assumed.
 
 ## Endpoint nonattainment and combinatorial context
 
 The 2026-10-19 continuation derives finite nonattainment of 3/2 directly for
 the original access structure. The independent exact certificate and readable
 proof are in notes/endpoint_nonattainment.md. A bounded primary-source search
-located no prior statement of this specialized result; this is not an
-exhaustive novelty claim or a proof of a strict gap for the infimum.
+located no prior statement of this specialized result. Finite nonattainment
+alone does not prove a strict gap for the infimum. The additional closure
+theorem identified in the continuation below supplies that missing step.
 
 Tarik Kaced and Andrei Romashchenko, *Conditional Information Inequalities for
 Entropic and Almost Entropic Points*, [arXiv:1207.5742](https://arxiv.org/pdf/1207.5742),
 Section III-C, Lemma 1, supplies the prior Double Markov common-part lemma.
 The exact zero premises are independently verified on the endpoint face.
-Their four-variable almost-entropic implications do not automatically prove
-limiting validity of the new higher-variable application.
+Their four-variable almost-entropic implications do not by themselves prove
+limiting validity of the higher-variable application. The full-tuple 2026
+extension results below provide the stronger needed statement.
 
 Ryoh Fuji-Hara and Ying Miao, *Ideal Secret Sharing Schemes: Combinatorial
 Characterizations, Certain Access Structures, and Related Geometric Problems*,
@@ -73,3 +75,107 @@ The work was published in 2009 and uploaded to arXiv in 2023. Its ideal-scheme
 characterizations do not directly establish the specialized nonideal support
 counts derived here. The code/color reformulation is credited as standard
 background, with the forced endpoint counts derived separately.
+
+## Recent full-tuple Double Markov extensions and the unrestricted gap
+
+The following are **prior general entropy theorems**. Their specialized
+application to cyclic (5,7), and the conditional quantitative refinement
+stated afterward, are derived in this package.
+
+* **Rostislav Matveev and Andrei Romashchenko**, “Structural Properties of
+  Entropic Vectors and Stability of the Ingleton Inequality,”
+  [arXiv:2512.02767v2](https://arxiv.org/abs/2512.02767v2), first submitted
+  2025-12-02, revised 2026-03-23. Audited [primary PDF](https://arxiv.org/pdf/2512.02767v2):
+  Section 1.4, **Lemma E, Corollary F, and Corollary G**, PDF pages 7–8.
+  Corollary G explicitly extends the Double Markov common-part lemma to
+  almost-entropic points. The preceding construction retains an entire
+  original tuple, including spectators. The author's
+  [publication page](https://www.lirmm.fr/~romashchen/papers.html) lists the
+  work as accepted to *Information Geometry*; theorem numbering here refers
+  to the specified arXiv version.
+
+* **Laszlo Csirmaz**, “Revisiting the Stability of the Ingleton Inequality:
+  A Tropicalization-Free Approach,”
+  [arXiv:2607.16773v1](https://arxiv.org/abs/2607.16773v1), submitted
+  2026-07-18. Audited [primary PDF](https://arxiv.org/pdf/2607.16773):
+  Section III, **Construction 1**; **Lemma 6**; Section IV,
+  **Construction 2**; Section V, **Lemma 7**, PDF pages 2–4. Construction 2
+  preserves any prescribed finite original tuple. Lemma 7 states, for
+  integer k>1, that D≤J/k² implies an almost-entropic auxiliary w with
+  e≤J/k and r≤2J/k, where
+  D=I(x;a|y)+I(y;a|x), J=I(x;y),
+  e=H(w|x)+H(w|y), and r=I(x,y;a|w). Its construction also has
+  H(w|x,y)=0. A publisher record identifies the journal version as
+  *Mathematics* 14(16), 3015 (2026),
+  [DOI 10.3390/math14163015](https://www.mdpi.com/2227-7390/14/16/3015).
+  Publisher full text was inaccessible during this audit; the locations
+  above are verified against the six-page arXiv version.
+
+**Derived conditional quantitative corollary.** Let an almost-entropic
+profile contain x,y,a, a common part E satisfying
+H(E|x)=H(E|y)=0, and arbitrary additional original variables. For each
+integer k≥1 and real λ≥0, there is an almost-entropic extension preserving
+the entire original profile with
+
+    H(E|w)=H(w|x,y)=0,
+    r+λe ≤ [1+λ(k−1)/2]D + I(x;y|E)/k.
+
+This displayed estimate is our refinement of the cited construction,
+**not the literal statement of Csirmaz's Lemma 7**. Start Construction 1
+at z₀=E, rather than a trivial variable; since E is determined by x and y,
+the source induction and its error bounds are unchanged for those two
+conditioning sets. Every zᵢ retains E. Lemma 6's reduction over the full
+original tuple preserves H(E|wᵢ)=0 and H(wᵢ|x,y)=0. Construction 2 then gives
+eᵢ≤iD and
+
+    dᵢ=I(x;y|wᵢ)−I(x;y|wᵢ₊₁),
+    Σ_(i<k)dᵢ ≤ I(x;y|E).
+
+The chain rule, using H(wᵢ|x,y)=0, gives
+rᵢ=dᵢ+Dᵢ and
+Dᵢ=D−I(a;wᵢ|x)−I(a;wᵢ|y)≤D.
+Average rᵢ+λeᵢ over i=0,…,k−1 and retain one auxiliary attaining at most
+the average. This proves the estimate without a side hypothesis on D,
+without requiring finite exact common functions near the endpoint, and
+without assuming that arbitrary contracted extensions can be lifted.
+For λ=1 the coefficient is (k+1)/2. An independent rational check of the
+chain-rule identities is in
+robust_round4/literature/check_chain_rules.py; the full source/construction
+audit is in notes/robust_literature_round4.md.
+
+Overlapping participant aggregates are handled by adding distinct
+deterministic aggregate labels while retaining all eight original labels
+as spectators. This is a continuous linear entropy-coordinate operation,
+so is valid on the almost-entropic cone. In our application the common
+part is X_{1,2,4}, and I(x;y|E)=1/2 at the former endpoint, whereas the
+unconditional I(x;y) is 5. This difference matters quantitatively.
+
+The full-tuple closure theorem makes our endpoint contradiction valid
+also for almost-entropic perfect profiles. Compactness of normalized
+profiles with bounded singleton entropies then proves c(5,7)>3/2;
+the quantitative corollary supplies uniform rational lower-bound
+certificates. See REPORT.md for the strongest independently checked
+numerical certificate, rather than treating the literal source theorem
+as already containing that specialized numerical result.
+
+## Bounded priority check for the new application
+
+The continuation checked the exact title and DOI, c(5,7)/c(5, 7), five/seven
+consecutive formulations, cyclic-consecutive formulations, complement(C7)
+and anticycle formulations, and 3/2, 8/5, and 50/33 bound variants, with
+2025/2026 terms and primary arXiv, ePrint, publisher, and author-page leads.
+Herranz's currently available publication page lists the 2025 article and
+no 2026 follow-up on this question. The Csirmaz primary text contains no
+consecutive-access or Herranz application; the Matveev–Romashchenko text
+contains generic secret-sharing methodology references but no application
+to this access structure. Thus neither audited source already states our
+specialized strict-gap result.
+
+No later primary result explicitly giving such an unrestricted improvement
+was located. Search indexing and notation are incomplete, so an appropriate
+claim is **an improvement over the bounds stated by Herranz–Sáez (2025),
+derived here using recent general extension theorems**, with a bounded
+priority audit. An unqualified first-ever or exhaustive novelty claim is
+not supported. Group-characterizable and Abelian refinements are separate
+restricted classes and must not be silently identified with arbitrary
+perfect schemes.

@@ -1,0 +1,32 @@
+{
+  "audit_date": "2026-10-19",
+  "sources": [
+    {
+      "authors": ["Rostislav Matveev", "Andrei Romashchenko"],
+      "title": "Structural Properties of Entropic Vectors and Stability of the Ingleton Inequality",
+      "arxiv": "2512.02767v2",
+      "version_date": "2026-03-23",
+      "url": "https://arxiv.org/pdf/2512.02767v2",
+      "locations": ["Section 1.4 Lemma E, PDF pages 7-8", "Corollary F, PDF page 8", "Corollary G, PDF page 8", "Section 3 proof, PDF pages 13-17"],
+      "key_claim": "Robust full-tuple Double Markov extension; exact Double Markov holds on almost-entropic points",
+      "qualification": "Tropical formulation retains additional variables; used independently through Csirmaz's non-tropical Construction 2"
+    },
+    {
+      "authors": ["Laszlo Csirmaz"],
+      "title": "Revisiting the Stability of the Ingleton Inequality: A Tropicalization-Free Approach",
+      "arxiv": "2607.16773v1",
+      "version_date": "2026-07-18",
+      "url": "https://arxiv.org/pdf/2607.16773",
+      "locations": ["Construction 2, Section IV, PDF pages 3-4", "Lemma 7, Section V, PDF page 4"],
+      "literal_lemma": {
+        "premise": "integer k>1 and delta=I(x;a|y)+I(y;a|x)<=I(x;y)/k^2",
+        "conclusions": ["H(w|x,y)=0 from Construction 2", "H(w|x)+H(w|y)<=I(x;y)/k", "I(x,y;a|w)<=2I(x;y)/k"]
+      },
+      "derived_unconditional_integer_family": {
+        "premise": "every integer k>=1, arbitrary almost-entropic full tuple with spectators",
+        "conclusions": ["H(w|x,y)=0", "H(w|x)+H(w|y)<=(k-1)delta", "I(x,y;a|w)<=k delta+I(x;y)/k"]
+      },
+      "qualification": "This family is derived from the source proof; not a verbatim theorem quotation. Auxiliary is an almost-entropic extension, not necessarily a finite exact distribution."
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 **[Read the illustrated paper](output/pdf/cyclic_secret_sharing_paper.pdf)**
 or **[download the reproducibility package](output/pdf/cyclic_secret_sharing_source.zip)**.
-The manuscript has 12 pages, three vector figures, complete arguments and
+The manuscript includes three vector figures, complete arguments and
 an AI assistance disclosure. [Editable text](paper/manuscript.md),
 [production instructions](paper/README.md), matrices and exact certificates
 are included in this repository.
@@ -12,8 +12,9 @@ contains five cyclically consecutive participants. Equivalently its minimal
 authorized coalitions are the complements of adjacent pairs. The objective
 c(5,7) is the infimum of max_i log|share_i|/log|secret| over finite perfect schemes.
 
-The verified current result is 3/2<=c(5,7)<=8/5, and linear complexity is exactly 8/5.
-No finite perfect scheme attains 3/2; the unrestricted infimum remains open.
+The verified unrestricted bounds are **50/33<=c(5,7)<=8/5**, while linear complexity is exactly 8/5.
+The new uniform lower bound applies to nonlinear schemes and improves 3/2 by 1/66.
+The unrestricted optimum remains open. See [the proof](notes/universal_gap.md).
 The main scheme over F_17 has secret dimension 5, randomness 38, and eight field
 elements per participant. REPORT.md leads with the result and its limitations;
 SOURCES.md and the track notes contain proofs, prior art and unsuccessful work.
@@ -78,3 +79,12 @@ The nonattainment check uses the prior Double Markov lemma, not a generic
 common-information assumption. Its six exact source terms imply an impossible
 sum over seven rotations. This rules out finite attainment and does not
 exclude a family approaching 3/2. See notes/endpoint_nonattainment.md.
+
+## Uniform arbitrary-scheme lower bound
+
+`python robust_round4/entropy/check_finite_k.py robust_round4/entropy/sharpened_k_4.json`
+
+This standalone exact-fraction check proves the arithmetic identity for 50/33.
+The required closure-valid, spectator-preserving extension is proved in
+notes/universal_gap.md using the explicitly credited 2026 source construction.
+The source hypothesis is mathematical; it is not inferred from LP feasibility.

@@ -1,0 +1,1317 @@
+{
+  "access": "original cyclic five consecutive of seven",
+  "status": "passed",
+  "proper_nontrivial_blocks_checked": 119,
+  "witnesses": [
+    {
+      "block": 3,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        2,
+        3
+      ]
+    },
+    {
+      "block": 5,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        4,
+        5
+      ]
+    },
+    {
+      "block": 6,
+      "minimal_authorized": [
+        115,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        2,
+        6
+      ]
+    },
+    {
+      "block": 7,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        6,
+        7
+      ]
+    },
+    {
+      "block": 9,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        8,
+        9
+      ]
+    },
+    {
+      "block": 10,
+      "minimal_authorized": [
+        103,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        2,
+        10
+      ]
+    },
+    {
+      "block": 11,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        10,
+        11
+      ]
+    },
+    {
+      "block": 12,
+      "minimal_authorized": [
+        103,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        4,
+        12
+      ]
+    },
+    {
+      "block": 13,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        12,
+        13
+      ]
+    },
+    {
+      "block": 14,
+      "minimal_authorized": [
+        103,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        6,
+        14
+      ]
+    },
+    {
+      "block": 15,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        14,
+        15
+      ]
+    },
+    {
+      "block": 17,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        16,
+        17
+      ]
+    },
+    {
+      "block": 18,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        2,
+        18
+      ]
+    },
+    {
+      "block": 19,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        18,
+        19
+      ]
+    },
+    {
+      "block": 20,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        4,
+        20
+      ]
+    },
+    {
+      "block": 21,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        20,
+        21
+      ]
+    },
+    {
+      "block": 22,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        6,
+        22
+      ]
+    },
+    {
+      "block": 23,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        22,
+        23
+      ]
+    },
+    {
+      "block": 24,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        8,
+        24
+      ]
+    },
+    {
+      "block": 25,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        24,
+        25
+      ]
+    },
+    {
+      "block": 26,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        10,
+        26
+      ]
+    },
+    {
+      "block": 27,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        26,
+        27
+      ]
+    },
+    {
+      "block": 28,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        12,
+        28
+      ]
+    },
+    {
+      "block": 29,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        28,
+        29
+      ]
+    },
+    {
+      "block": 30,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        14,
+        30
+      ]
+    },
+    {
+      "block": 31,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        30,
+        31
+      ]
+    },
+    {
+      "block": 33,
+      "minimal_authorized": [
+        31,
+        103
+      ],
+      "nested_nonempty_intersections": [
+        1,
+        33
+      ]
+    },
+    {
+      "block": 34,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        2,
+        34
+      ]
+    },
+    {
+      "block": 35,
+      "minimal_authorized": [
+        31,
+        103
+      ],
+      "nested_nonempty_intersections": [
+        3,
+        35
+      ]
+    },
+    {
+      "block": 36,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        4,
+        36
+      ]
+    },
+    {
+      "block": 37,
+      "minimal_authorized": [
+        31,
+        103
+      ],
+      "nested_nonempty_intersections": [
+        5,
+        37
+      ]
+    },
+    {
+      "block": 38,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        6,
+        38
+      ]
+    },
+    {
+      "block": 39,
+      "minimal_authorized": [
+        31,
+        103
+      ],
+      "nested_nonempty_intersections": [
+        7,
+        39
+      ]
+    },
+    {
+      "block": 40,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        8,
+        40
+      ]
+    },
+    {
+      "block": 41,
+      "minimal_authorized": [
+        31,
+        121
+      ],
+      "nested_nonempty_intersections": [
+        9,
+        41
+      ]
+    },
+    {
+      "block": 42,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        10,
+        42
+      ]
+    },
+    {
+      "block": 43,
+      "minimal_authorized": [
+        124,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        40,
+        42
+      ]
+    },
+    {
+      "block": 44,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        12,
+        44
+      ]
+    },
+    {
+      "block": 45,
+      "minimal_authorized": [
+        115,
+        103
+      ],
+      "nested_nonempty_intersections": [
+        33,
+        37
+      ]
+    },
+    {
+      "block": 46,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        14,
+        46
+      ]
+    },
+    {
+      "block": 47,
+      "minimal_authorized": [
+        115,
+        103
+      ],
+      "nested_nonempty_intersections": [
+        35,
+        39
+      ]
+    },
+    {
+      "block": 48,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        16,
+        48
+      ]
+    },
+    {
+      "block": 49,
+      "minimal_authorized": [
+        31,
+        115
+      ],
+      "nested_nonempty_intersections": [
+        17,
+        49
+      ]
+    },
+    {
+      "block": 50,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        18,
+        50
+      ]
+    },
+    {
+      "block": 51,
+      "minimal_authorized": [
+        31,
+        115
+      ],
+      "nested_nonempty_intersections": [
+        19,
+        51
+      ]
+    },
+    {
+      "block": 52,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        20,
+        52
+      ]
+    },
+    {
+      "block": 53,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        5,
+        21
+      ]
+    },
+    {
+      "block": 54,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        22,
+        54
+      ]
+    },
+    {
+      "block": 55,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        7,
+        23
+      ]
+    },
+    {
+      "block": 56,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        24,
+        56
+      ]
+    },
+    {
+      "block": 57,
+      "minimal_authorized": [
+        31,
+        121
+      ],
+      "nested_nonempty_intersections": [
+        25,
+        57
+      ]
+    },
+    {
+      "block": 58,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        26,
+        58
+      ]
+    },
+    {
+      "block": 59,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        11,
+        27
+      ]
+    },
+    {
+      "block": 60,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        28,
+        60
+      ]
+    },
+    {
+      "block": 61,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        13,
+        29
+      ]
+    },
+    {
+      "block": 62,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        30,
+        62
+      ]
+    },
+    {
+      "block": 63,
+      "minimal_authorized": [
+        79,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        15,
+        31
+      ]
+    },
+    {
+      "block": 65,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        1,
+        65
+      ]
+    },
+    {
+      "block": 66,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        2,
+        66
+      ]
+    },
+    {
+      "block": 67,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        3,
+        67
+      ]
+    },
+    {
+      "block": 68,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        4,
+        68
+      ]
+    },
+    {
+      "block": 69,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        5,
+        69
+      ]
+    },
+    {
+      "block": 70,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        6,
+        70
+      ]
+    },
+    {
+      "block": 71,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        7,
+        71
+      ]
+    },
+    {
+      "block": 72,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        8,
+        72
+      ]
+    },
+    {
+      "block": 73,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        9,
+        73
+      ]
+    },
+    {
+      "block": 74,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        10,
+        74
+      ]
+    },
+    {
+      "block": 75,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        11,
+        75
+      ]
+    },
+    {
+      "block": 76,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        12,
+        76
+      ]
+    },
+    {
+      "block": 77,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        13,
+        77
+      ]
+    },
+    {
+      "block": 78,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        14,
+        78
+      ]
+    },
+    {
+      "block": 79,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        15,
+        79
+      ]
+    },
+    {
+      "block": 80,
+      "minimal_authorized": [
+        31,
+        115
+      ],
+      "nested_nonempty_intersections": [
+        16,
+        80
+      ]
+    },
+    {
+      "block": 81,
+      "minimal_authorized": [
+        31,
+        115
+      ],
+      "nested_nonempty_intersections": [
+        17,
+        81
+      ]
+    },
+    {
+      "block": 82,
+      "minimal_authorized": [
+        31,
+        115
+      ],
+      "nested_nonempty_intersections": [
+        18,
+        82
+      ]
+    },
+    {
+      "block": 83,
+      "minimal_authorized": [
+        31,
+        115
+      ],
+      "nested_nonempty_intersections": [
+        19,
+        83
+      ]
+    },
+    {
+      "block": 84,
+      "minimal_authorized": [
+        31,
+        124
+      ],
+      "nested_nonempty_intersections": [
+        20,
+        84
+      ]
+    },
+    {
+      "block": 85,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        20,
+        21
+      ]
+    },
+    {
+      "block": 86,
+      "minimal_authorized": [
+        121,
+        115
+      ],
+      "nested_nonempty_intersections": [
+        80,
+        82
+      ]
+    },
+    {
+      "block": 87,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        22,
+        23
+      ]
+    },
+    {
+      "block": 88,
+      "minimal_authorized": [
+        31,
+        121
+      ],
+      "nested_nonempty_intersections": [
+        24,
+        88
+      ]
+    },
+    {
+      "block": 89,
+      "minimal_authorized": [
+        31,
+        121
+      ],
+      "nested_nonempty_intersections": [
+        25,
+        89
+      ]
+    },
+    {
+      "block": 90,
+      "minimal_authorized": [
+        103,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        66,
+        74
+      ]
+    },
+    {
+      "block": 91,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        26,
+        27
+      ]
+    },
+    {
+      "block": 92,
+      "minimal_authorized": [
+        31,
+        124
+      ],
+      "nested_nonempty_intersections": [
+        28,
+        92
+      ]
+    },
+    {
+      "block": 93,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        28,
+        29
+      ]
+    },
+    {
+      "block": 94,
+      "minimal_authorized": [
+        103,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        70,
+        78
+      ]
+    },
+    {
+      "block": 95,
+      "minimal_authorized": [
+        62,
+        31
+      ],
+      "nested_nonempty_intersections": [
+        30,
+        31
+      ]
+    },
+    {
+      "block": 96,
+      "minimal_authorized": [
+        62,
+        103
+      ],
+      "nested_nonempty_intersections": [
+        32,
+        96
+      ]
+    },
+    {
+      "block": 97,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        1,
+        65
+      ]
+    },
+    {
+      "block": 98,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        2,
+        34
+      ]
+    },
+    {
+      "block": 99,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        3,
+        67
+      ]
+    },
+    {
+      "block": 100,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        4,
+        36
+      ]
+    },
+    {
+      "block": 101,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        5,
+        69
+      ]
+    },
+    {
+      "block": 102,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        6,
+        38
+      ]
+    },
+    {
+      "block": 103,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        7,
+        71
+      ]
+    },
+    {
+      "block": 104,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        8,
+        40
+      ]
+    },
+    {
+      "block": 105,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        9,
+        73
+      ]
+    },
+    {
+      "block": 106,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        10,
+        42
+      ]
+    },
+    {
+      "block": 107,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        11,
+        75
+      ]
+    },
+    {
+      "block": 108,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        12,
+        44
+      ]
+    },
+    {
+      "block": 109,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        13,
+        77
+      ]
+    },
+    {
+      "block": 110,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        14,
+        46
+      ]
+    },
+    {
+      "block": 111,
+      "minimal_authorized": [
+        31,
+        79
+      ],
+      "nested_nonempty_intersections": [
+        15,
+        79
+      ]
+    },
+    {
+      "block": 112,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        16,
+        48
+      ]
+    },
+    {
+      "block": 113,
+      "minimal_authorized": [
+        31,
+        115
+      ],
+      "nested_nonempty_intersections": [
+        17,
+        113
+      ]
+    },
+    {
+      "block": 114,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        18,
+        50
+      ]
+    },
+    {
+      "block": 115,
+      "minimal_authorized": [
+        31,
+        115
+      ],
+      "nested_nonempty_intersections": [
+        19,
+        115
+      ]
+    },
+    {
+      "block": 116,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        20,
+        52
+      ]
+    },
+    {
+      "block": 117,
+      "minimal_authorized": [
+        62,
+        124
+      ],
+      "nested_nonempty_intersections": [
+        52,
+        116
+      ]
+    },
+    {
+      "block": 118,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        22,
+        54
+      ]
+    },
+    {
+      "block": 119,
+      "minimal_authorized": [
+        79,
+        103
+      ],
+      "nested_nonempty_intersections": [
+        71,
+        103
+      ]
+    },
+    {
+      "block": 120,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        24,
+        56
+      ]
+    },
+    {
+      "block": 121,
+      "minimal_authorized": [
+        31,
+        121
+      ],
+      "nested_nonempty_intersections": [
+        25,
+        121
+      ]
+    },
+    {
+      "block": 122,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        26,
+        58
+      ]
+    },
+    {
+      "block": 123,
+      "minimal_authorized": [
+        103,
+        115
+      ],
+      "nested_nonempty_intersections": [
+        99,
+        115
+      ]
+    },
+    {
+      "block": 124,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        28,
+        60
+      ]
+    },
+    {
+      "block": 125,
+      "minimal_authorized": [
+        62,
+        124
+      ],
+      "nested_nonempty_intersections": [
+        60,
+        124
+      ]
+    },
+    {
+      "block": 126,
+      "minimal_authorized": [
+        31,
+        62
+      ],
+      "nested_nonempty_intersections": [
+        30,
+        62
+      ]
+    }
+  ],
+  "scope": "Exact combinatorial lemma only, not a group scheme search."
+}

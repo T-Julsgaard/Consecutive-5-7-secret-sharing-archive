@@ -188,3 +188,36 @@ the PDF and ZIP snapshot in output/pdf/. The author explicitly authorized
 creating a GitHub repository and uploading the finished paper. This supersedes
 the earlier no-push restriction for this delivery; it does not authorize
 automatic pushing of subsequent research. The repository is private by default.
+
+
+## 19 October 2026: uniform unrestricted gap, 50/33
+
+The new mission exposed a missing recent primary bridge: Matveev--Romashchenko
+2026 Corollary G makes Double Markov closure-valid with spectators, and
+Csirmaz 2026 Construction 2 supplies explicit quantitative auxiliaries.
+Initializing the underlying copy construction with E rather than a constant
+preserves the common conditioning tuple, reducing the initial mutual
+information from 5 to 1/2 at the endpoint. An exact chain-rule refinement
+gives r_i<=D+q_i, improving the source proof's looser estimate. Averaging
+then gives r+lambda*e <= [1+lambda*(k-1)/2]D + I(x;y|E)/k.
+
+For k=4, lambda=1, an exact 24-term certificate proves the uniform lower bound
+50/33, including arbitrary nonlinear perfect schemes. A standalone checker,
+a distinct local-time-chain certificate and a third raw-symbol expansion
+verify exact arithmetic. The conditional construction, overlapping aggregate
+labels, spectator retention and original-only symmetry were independently
+reviewed against the primary source. No human peer review is claimed.
+
+This achieves the requested intermediate strict-gap objective. It does not
+prove 8/5 unrestricted optimality. See notes/universal_gap.md and the round-4
+track notes for exact proofs, source priority, finite scope and next steps.
+The manuscript is being updated solely because a stronger theorem has been
+established. No subsequent research changes are authorized for pushing.
+
+Checkpoint: larger joint time chains and rotated auxiliary pairs retained
+50/33. A separate direct-original CI certificate gives 8/5 for the CI
+relaxation; the homomorphic/nonabelian normal-subgroup consequence is recorded
+in notes/robust_nonlinear_round4.md for next-round parent scrutiny, without
+promoting the unrestricted bound. Usage resumption scheduled 21:02 Copenhagen
+after the actual expected 21:00:21 reset. The revised 16-page PDF and source
+archive pass production/proof checks. All research remains local.
