@@ -511,3 +511,40 @@ bound. Main gap remains50/33to8/5. Four-secret searches must escape the
 conditional entropy grid;16-secret/F3^4 scaling is not excluded by this
 particular test but has no feasibility evidence. Full checkpoint:
 notes/unrestricted_sprint_piece4.md. Stop after this bounded piece.
+
+## Focused main-gap piece5:20October2026
+
+User explicitly prioritized determining the exact unrestricted optimum,
+with both universal and nonlinear directions, rigorous verification,
+preserved stable paper, and reports after focused pieces. Reviewed all
+previous certified barriers before choosing a sequential adaptive base
+construction and nonuniform probability trades.
+
+Adaptive proof independently audited: firstVfamily overM0=55,a0=64;
+laterWfamily over(M1=59,ALLV),target4. LaternoiseH(a1|M1,Vall), laterW
+functional enlargedbase, latercopies valid anyretainedVsubset. Earlier
+Vcopies stillonlyW0. AEapproximants, boundedsubsequences and postextension
+permutationaveraging preserve legitimacy. F17dihedralpositivecontrol
+passes and eachadaptive source gains3dimensions overoldM1onlysource.
+
+New4+2model n3321,51289inequalities,514equations. One-thread45secsolve,
+then coherentFractionelimination giveexactendpointpoint. MixedatomicZY
+screen316416quotientsubstitutions identifies3exactviolations, independently
+recomputed. Thatfirstwitness isNOTAE. Adding3cuts andreoptimizing yields
+anotherexact50/33point, independentlypassed55050Shannon,144functional,
+448copy,81oldinformation,101face and3newZYrows. An independentcomplete
+integeraudit accepts475648ordered-type mixedatomicZYrows, including all
+disjointoriginal/countconditioners; min0. NotallaggregateZY/allentropy.
+
+One4+4increment n5681,92094inequalities,832equations returnsnumericalpoint,
+butexactelimination timesout60sec, lastreportedrank5678. Noexact4+4claim;
+rawnumericalpoint and timeoutmetadata preserved. Do not repeat as proof.
+
+Nonlineartrack proves rationalmultisetrepresentation withoutalphabet
+enlargement; repeatedrowsmatter. Weighted2of2toy shows a real escape from
+uniformdistinctsupport restriction. Directsuminteractiondecomposition
+ofsecretlawdifferences has7authorized5,7six and1sevencomponents. Missing
+construction:sevencompatibledecodingtrades withnonnegativeglobalgluing.
+NoGamma candidate/competitive table orboundimprovement. Theseare tools,
+not a mainresult/historicalpriorityclaim. Bothdirections stopatcheckpoint
+notes/unrestricted_sprint_piece5.md; paperstable,nopush,heartbeatpaused.

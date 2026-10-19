@@ -311,3 +311,22 @@ did not establish historical novelty of the short lemma or this specific
 four-secret exclusion. No priority claim or unrestricted bound improvement
 is added to the manuscript. Scope, exact checkers and block-size limitation:
 notes/unrestricted_sprint_piece4.md and notes/sprint4_affine_entropy.md.
+
+## Fifth focused piece: adaptive bases and weighted probability trades
+
+The adaptive construction uses the SAME previously audited Csirmaz
+single-coordinate tightening theorem on entropic approximations to an
+earlier tightened profile. Later copying conditions on all previous
+sources; averaging the entire extension restores the legitimate source
+permutations. This is an audited specialization, not a claim of a new
+general extension theorem. Exact Zhang–Yeung and the saved Matúš rows
+are prior information inequalities, including their conditioned forms.
+
+The nonlinear rationalization, product-reference interaction decomposition
+and fixed-support Farkas alternative are standard finite probability and
+linear-algebra tools. Their access-specific decomposition and toy weighted
+trade are documented without historical-priority claims. No additional
+source theorem, unrestricted bound, or construction is claimed from this
+piece. Full scope and independently implemented exact checks:
+notes/unrestricted_sprint_piece5.md, notes/sprint5_adaptive_audit.md and
+notes/sprint5_nonlinear_mechanism.md.

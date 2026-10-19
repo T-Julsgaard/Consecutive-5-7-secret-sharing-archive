@@ -467,3 +467,43 @@ not suffice if they retain integral base-three conditional projection
 entropies. Full proof, independent audits, limitations and bounded primary-
 source context: `notes/unrestricted_sprint_piece4.md`. Manuscript unchanged;
 this bounded piece stops here. No historical-priority claim is made.
+
+## 13. Adaptive entropy and weighted nonlinear mechanisms
+
+20 October2026. The user reaffirmed the objective of exact unrestricted
+complexity and requested continued focused pieces on both possible
+outcomes. The interval remains50/33to8/5; no manuscript change or new
+main bound is made in this piece.
+
+A different valid auxiliary construction conditions the later copy family
+on its original support AND all earlier reduced sources. Its noise rate
+and functional base change. Independent proof/AE/symmetry audits validate
+its cross-context recurrences without reusing the disproved simultaneous-
+source shortcut. An actual F17 control confirms the source changes.
+
+The adaptive4+2 endpoint model has an exact rational witness at50/33.
+Three mixed-family Zhang–Yeung substitutions exclude that first witness,
+so it is not almost entropic. Adding all3cuts and reoptimizing again
+produces an independently verified rational endpoint point:55,050Shannon
+rows,448copy equations,81saved information rows and101endpoint checks.
+An independent integer audit then accepts ALL475,648ordered-type mixed-
+family distinct-atomicZYrows, including every disjoint original/count
+conditioner, with minimum0. This is a limitation of the specified finite
+adaptive model, not all adaptive methods or all entropy inequalities.
+The attempted4+4exact reconstruction hit its60second cap and is unresolved.
+
+On the nonlinear side, rationalization preserves any finite scheme's
+positive supports and actual alphabet sizes but may require repeated
+dealer microstates. Weighted overlapping trades therefore escape uniform
+distinct-support assumptions; a toy example is exactly verified. An
+access-specific interaction decomposition leaves seven authorized fifth-
+order components plus seven sixth-order and one seventh-order component.
+The missing construction ingredient is nonnegative gluing of seven local
+decoding trades. No competitive support or nonlinear scheme was found.
+
+Neither endpoint nonattainment nor any stronger infimum bound follows.
+The closed finite-system compactness criterion remains valid for a future
+exact infeasibility proof, but here the tested strengthened system is
+feasible. Details, checkers, timeout and next mathematical requirements:
+`notes/unrestricted_sprint_piece5.md`. Stable manuscript preserved; stop
+after this bounded piece, with no push or automatic continuation.

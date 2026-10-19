@@ -203,3 +203,24 @@ python research_sprint4/audit/check_rank_grid_lift.py
 python research_sprint4/theory/check_structure.py
 python robust_round6/unreduced/review_weighted_shannon.py
 ```
+
+## Adaptive entropy and weighted nonlinear trades, piece 5
+
+Sequential adaptive sources use an enlarged later conditioning base,
+giving genuinely different valid copy equations. An exact adaptive4+2
+endpoint point survives added mixed-family cuts and a complete exact
+mixed distinct-atomicZYscreen. It is a finite relaxation certificate,
+not an almost-entropic vector or a scheme. The4+4exact attempt timed out.
+The nonlinear track identifies weighted trades outside the rejected
+affine grid and a seven-trade nonnegative-gluing bottleneck; no actual
+competitive construction is found. Bounds and manuscript are unchanged.
+
+Scope and discovery commands: `notes/unrestricted_sprint_piece5.md`.
+Independent standard-library checks:
+
+```
+python research_sprint5/audit/check_adaptive_profile.py research_sprint5/adaptive_s3_4_2_cuts_exact.json
+python research_sprint5/audit/check_all_mixed_zy.py research_sprint5/adaptive_s3_4_2_cuts_exact.json
+python research_sprint5/audit/check_mixed_screen.py research_sprint5/adaptive_s3_4_2_exact_mixed_zy.json
+python research_sprint5/nonlinear/check_weighted_trade.py
+```
