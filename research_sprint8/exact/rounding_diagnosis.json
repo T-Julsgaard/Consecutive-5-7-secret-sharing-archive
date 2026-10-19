@@ -1,0 +1,32 @@
+{
+  "rounded_candidate_violations": 4301,
+  "rounded_minimum_slack": "-1514317323875263/60000324313264008793490952",
+  "exact_distinct_free_values": 2859,
+  "exact_max_coordinate_denominator": 9006169418590066828061708,
+  "rounding_denominator_bound": 1000000000,
+  "example": {
+    "compressed_row": 68164,
+    "coefficients": [
+      [
+        2512,
+        1
+      ],
+      [
+        2523,
+        -1
+      ],
+      [
+        2693,
+        -1
+      ],
+      [
+        2705,
+        1
+      ]
+    ],
+    "rhs": 0,
+    "rounded_slack": "-1514317323875263/60000324313264008793490952",
+    "corrected_slack": "0"
+  },
+  "scope": "Failure of coordinate-wise reconstruction, not model infeasibility"
+}

@@ -1,0 +1,36 @@
+{
+  "complete": true,
+  "verified_arithmetic": true,
+  "source": "research_sprint8/exact/two_bases_exact.json",
+  "cases": 8192,
+  "aggregate_coverage": "All literal aggregates in the declared full entropy profile",
+  "common_denominator": "297203590813472205326036364",
+  "records": {
+    "conditioned_source_budget": {
+      "minimum": {
+        "Z_mask": 0,
+        "slack": "0"
+      },
+      "negative_count": 0,
+      "examples": []
+    },
+    "conditioned_full_lower": {
+      "minimum": {
+        "Z_mask": 0,
+        "slack": "0"
+      },
+      "negative_count": 0,
+      "examples": []
+    },
+    "approximate_common_information": {
+      "minimum": {
+        "Z_mask": 0,
+        "slack": "0"
+      },
+      "negative_count": 0,
+      "examples": []
+    }
+  },
+  "seconds": 1.5309999999881256,
+  "scope": "Necessary closed inequalities; no almost-entropic realization or endpoint infeasibility claim."
+}

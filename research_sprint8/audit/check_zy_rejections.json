@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "saved_negative_rows_verified": 20,
+  "recorded_minimum_substitution_verified": true,
+  "minimum_among_saved_rows": "-8397158250149631882071831/74300897703368051331509091",
+  "recorded_minimum_term_values": [
+    "0",
+    "16582429379394130684305001/74300897703368051331509091",
+    "26323092562496052400407611/49533931802245367554339394",
+    "-136431315662476997240617285/148601795406736102663018182",
+    "1875715678975328726660197/74300897703368051331509091",
+    "1875715678975328726660197/74300897703368051331509091"
+  ],
+  "mutated_slack_rejected": true,
+  "candidate_is_not_almost_entropic": true,
+  "whole_face_infeasibility_established": false,
+  "search_complete": false,
+  "search_rows_reported_not_rerun": 4211200,
+  "scope": "Independent verification of saved substitutions only; excludes this point, not the fixed endpoint face or all two-base completions."
+}

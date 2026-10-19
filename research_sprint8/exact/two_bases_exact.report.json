@@ -1,0 +1,19 @@
+{
+  "tolerance": 1e-08,
+  "variables": 5178,
+  "rows": 112592,
+  "float_minimum_slack": -2.523847797419876e-11,
+  "selected_equations": 18743,
+  "denominator_limit": 1000000,
+  "exact": true,
+  "status": "reduced",
+  "rank": 5178,
+  "processed_equations": 18743,
+  "maximum_pivot_width": 276,
+  "elimination_seconds": 5.469000000011874,
+  "violations": 0,
+  "negative_entropies": 0,
+  "minimum_exact_slack": "0",
+  "free_parameters": 0,
+  "maximum_displacement": 5.880451681150589e-11
+}
