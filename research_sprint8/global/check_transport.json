@@ -1,0 +1,44 @@
+{
+  "controls": [
+    {
+      "name": "2-of-2 OTP over F3",
+      "scope": "genuine threshold control, not cyclic(5,7)",
+      "rows": 9,
+      "secret_values": 3,
+      "private_bases": 2,
+      "composition_instances": 324,
+      "noncommuting_instances": 252,
+      "derangement_instances": 108,
+      "normal_form_verified": true,
+      "component_and_loop_orbits": 1
+    },
+    {
+      "name": "2-of-3 affine threshold over F5",
+      "scope": "genuine threshold control, not cyclic(5,7)",
+      "rows": 25,
+      "secret_values": 5,
+      "private_bases": 3,
+      "composition_instances": 5625,
+      "noncommuting_instances": 5100,
+      "derangement_instances": 3000,
+      "normal_form_verified": true,
+      "component_and_loop_orbits": 1
+    }
+  ],
+  "approximate_common_label": {
+    "noise_symbols": 64,
+    "balanced_label_entropy_bits": 1,
+    "conditional_label_entropies_bits": [
+      "0",
+      "1/32"
+    ],
+    "directed_cut_flows": [
+      "0",
+      "1/128"
+    ],
+    "holonomy_transitive": true,
+    "cyclic_endpoint_profile": false
+  },
+  "balanced_cut_flow_endpoint_bound": "some private U has Q_U > 1/4096",
+  "scope": "exact controls and arithmetic; no cyclic endpoint realization or exclusion"
+}
