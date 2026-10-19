@@ -1,0 +1,26 @@
+{
+  "scope": "conditional-code control only; not cyclic secret sharing",
+  "rows": 192,
+  "share_alphabets": [
+    6,
+    6,
+    4,
+    6,
+    6,
+    4,
+    4
+  ],
+  "adjacent_pair_fiber_size": 2,
+  "all_14_nonadjacent_pair_projections_injective": true,
+  "neighboring_heat_baths_commute": true,
+  "neighbor_products_uniform_four_point_fibers": true,
+  "noncommuting_edges": [
+    0,
+    3
+  ],
+  "noncommuting_start_states": 192,
+  "joint_edge_move_graph_connected": true,
+  "endpoint_conditional_endpoint_entropy_log_b": 17,
+  "endpoint_conditional_middle_entropy_log_b": 34,
+  "no_endpoint_exclusion_or_bound_improvement": true
+}

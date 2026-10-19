@@ -1,0 +1,12 @@
+{
+  "source": "research_sprint7\\refresh\\two_bases_ipm.json",
+  "exact_candidate_rejected": true,
+  "row": {
+    "i": 0,
+    "j": 1,
+    "conditioner": 8144
+  },
+  "slack_scaled": "-48711/856916728178593984",
+  "slack_normalized": "-16237/9426084009964533824",
+  "scope": "This coordinatewise rational reconstruction is not feasible; no conclusion about the full two-base system."
+}

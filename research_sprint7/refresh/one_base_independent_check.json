@@ -1,0 +1,15 @@
+{
+  "terminal_conditional_entropies": 11,
+  "elemental_CMI_rows": 28160,
+  "original_marginal_equalities": 256,
+  "fresh_secret_independence_equalities": 256,
+  "refreshed_marginal_equalities": 256,
+  "all_context_functional_equalities": 32,
+  "common_denominator": 1,
+  "minimum_elemental_slack_scaled": "0",
+  "full_entropy_scaled": "300",
+  "exact": true,
+  "scope": "Finite fixed-face Shannon refresh relaxation only; not an entropic or almost-entropic realization",
+  "bad_secret_marginal_mutation_rejected": true,
+  "certificate": "research_sprint7\\refresh\\one_base.json"
+}

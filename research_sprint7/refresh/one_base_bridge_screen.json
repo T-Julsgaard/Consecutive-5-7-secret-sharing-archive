@@ -1,0 +1,36 @@
+{
+  "complete": true,
+  "verified_arithmetic": true,
+  "source": "research_sprint7/refresh/one_base.json",
+  "cases": 2048,
+  "aggregate_coverage": "All literal aggregates in the declared full entropy profile",
+  "common_denominator": "33",
+  "records": {
+    "conditioned_source_budget": {
+      "minimum": {
+        "Z_mask": 0,
+        "slack": "0"
+      },
+      "negative_count": 0,
+      "examples": []
+    },
+    "conditioned_full_lower": {
+      "minimum": {
+        "Z_mask": 0,
+        "slack": "0"
+      },
+      "negative_count": 0,
+      "examples": []
+    },
+    "approximate_common_information": {
+      "minimum": {
+        "Z_mask": 0,
+        "slack": "0"
+      },
+      "negative_count": 0,
+      "examples": []
+    }
+  },
+  "seconds": 0.32800000000861473,
+  "scope": "Necessary closed inequalities; no almost-entropic realization or endpoint infeasibility claim."
+}
