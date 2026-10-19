@@ -271,3 +271,16 @@ extend copy equations to those contexts; explicit scheme counterexamples
 show that shortcut is false. Exact checks, failed numerical endpoint
 profiles, and the unconstructed affine-support target are documented in
 notes/unrestricted_sprint_piece2.md.
+
+## Third focused piece: endpoint consistency certificates
+
+No new external theorem or historical-priority claim is introduced.
+The same previously audited source-tightening theorem and existing 50/33
+nonnegative identity justify the finite endpoint equations. Their exact
+joint consistency is now certified for two orientations at three and
+four copies per family, including the previously sourced applicable
+unconditional information cuts. The certificates are polymatroid
+relaxation points, not a claimed almost-entropic realization or scheme.
+An elementary bounded-subsequence argument distinguishes future closed
+endpoint-system infeasibility from finite-scheme nonattainment. Details:
+notes/unrestricted_sprint_piece3.md and notes/sprint3_face_audit.md.

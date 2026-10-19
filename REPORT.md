@@ -400,3 +400,38 @@ verifier is tested, but no satisfying supports or existence evidence were
 found. Full proofs, scope, failed numerical outputs, reproduction, and
 next steps are in `notes/unrestricted_sprint_piece2.md`. This bounded
 piece is checkpointed; the reset heartbeat remains paused between reports.
+
+## 11. Focused endpoint sprint: exact finite consistency
+
+The coupled endpoint uncertainty from Sprint 2 is now resolved for its
+specified two-orientation finite models. Explicit exact rational profiles
+at 50/33 pass independent checking with three and four source copies in
+each family. The four-copy certificate includes the proved fourth-stage
+entropy/leakage conditions and J4=0. It passes 97,544 elemental Shannon
+rows, 170 recorded conditioned information rows, all 256 own-base copy
+equations, 184 positive dual zeros and 20 cross-family CI equations,
+along with original perfectness, symmetry and functionality. A separate
+600-substitution cross-family ZY screen finds no violation on either point.
+
+The old rational candidate passed all tested endpoint equalities already;
+its failures were tiny exact residuals in other rows. Joint rational
+reconstruction of the reformulated LP's active equations repairs the
+feasibility question. Neither numerical tolerance nor solver success is
+used as proof: the exported profiles are checked independently with exact
+fractions, without importing the generator or solver.
+
+This proves a limitation of these finite constraints: they cannot exclude
+50/33. It proves neither almost-entropic realizability nor existence or
+nonattainment of a perfect scheme. Larger coupled extensions and stronger
+inequalities remain open. No improved infimum bound follows. The interval
+remains 50/33 to 8/5, and the manuscript is unchanged.
+
+The audit also establishes the relevant future compactness argument:
+every fixed finite tightened extension is bounded by H(all shares)<=7h.
+An approaching sequence would therefore limit to a point in any necessary
+closed endpoint system. Exact infeasibility of such a system could exclude
+approaching schemes; finite-scheme nonattainment alone could not. Here
+the tested systems are feasible. Recommend the next bounded piece pivot
+to the nonlinear affine-support target, reserving further entropy work
+for a genuinely stronger premise. Full proof scope and reproduction:
+`notes/unrestricted_sprint_piece3.md`. Research stops at this checkpoint.

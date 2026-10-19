@@ -166,3 +166,22 @@ python research_sprint2/audit/check_cross_context.py
 python research_sprint2/audit/check_coupled_profile.py research_sprint2/audit/F17_coupled_profile.json
 python research_sprint2/nonlinear/test_affine_switch.py
 ```
+
+## Focused endpoint sprint, piece 3
+
+Exact rational certificates now establish feasibility of the tested
+two-orientation endpoint relaxation at 50/33, with both three and four
+copies per family. All represented Sprint 2 face/CI conditions and saved
+information cuts pass independently. This is a finite relaxation result,
+not an almost-entropic vector or a secret-sharing construction. The bounds
+and manuscript remain unchanged. The failed earlier rationalization and
+the precise finite-method limitation are documented in
+`notes/unrestricted_sprint_piece3.md`.
+
+Independent verification needs only the Python standard library:
+
+```
+python research_sprint3/audit/audit_endpoint.py research_sprint3/reconstructed_m3.json --require-feasible
+python research_sprint3/audit/audit_endpoint.py research_sprint3/reconstructed_m4.json --require-feasible
+python research_sprint3/audit/test_endpoint_audit.py
+```

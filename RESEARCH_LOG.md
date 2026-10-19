@@ -433,3 +433,43 @@ coupled endpoint or a stronger valid information consequence, rather
 than more single-base Shannon layers. Full checkpoint:
 notes/unrestricted_sprint_piece2.md. Stop between pieces as requested;
 the reset heartbeat stays paused.
+
+## Focused endpoint sprint, piece 3
+
+User requested one bounded piece resolving the coupled endpoint, exact
+verification, diagnosis of prior numerical failures, and precise infimum
+scope. Continued on the research branch; stable manuscript preserved.
+
+Independent diagnosis finds the old candidate satisfies all 248 exported
+endpoint equations exactly. Its 2,711 failed labelled rows are residuals
+in Shannon/copy/information constraints, largest about1.85e-12. Merely
+adding endpoint equations does not explain or fix the saved point.
+
+Reformulated the same necessary system with variables33H, integer
+constants, explicit source equations and face equations. Bounded
+interior-point solving still did not produce independently roundable
+coordinates. A common-grid integer rounding heuristic returned no point;
+no exact exclusion is claimed from that solver result.
+
+New coherent exact reconstruction selects nearly active rows and solves
+them by sparse Fraction elimination, then checks every selected and
+unselected constraint exactly. Three-copy selected rank3530 and four-copy
+rank5633 give unique rational candidates. Both pass independently
+implemented full-profile audits. Three-copy:4096coordinates,59656elemental
+Shannon rows,72information rows. Four-copy:6400coordinates,97544Shannon,
+170information rows,256copy equations,184individual dual zeros and20cross
+CIs; includesJ4=0 and four-copy conditional additivity. All checks pass.
+Additional genuinely cross-familyZY screen600substitutions per witness
+also passes; it is not exhaustive over information inequalities.
+
+This demonstrates finite-relaxation consistency and a precise limitation
+of the tested constraints, not almost-entropic or scheme existence. No
+endpoint nonattainment or improved bound is claimed. The compactness
+audit explains why a future exact contradiction in a necessary closed
+finite system, with all coordinates<=7h, would also exclude approaching
+sequences. The present feasible systems cannot do that.
+
+Recommend a next bounded pivot to the affine-support target rather than
+continued numerical tuning of these same models. Additional entropy work
+needs an absent mathematical ingredient. No manuscript edits or pushes.
+Full checkpoint:notes/unrestricted_sprint_piece3.md. Stop here as requested.
