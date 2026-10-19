@@ -269,3 +269,25 @@ python research_sprint7/global/check_heat_bath.py
 python research_sprint7/refresh/check_refresh_profile.py research_sprint7/refresh/one_base.json
 python research_sprint7/refresh/check_rounding_rejection.py
 ```
+
+## Exact shared-secret test and global transport, piece 8
+
+The two-base finite Shannon relaxation is now exactly feasible at 50/33,
+with a separately checked rational certificate. The point also passes the
+three stability tests for all 8,192 literal aggregates, but violates valid
+Zhang--Yeung inequalities and therefore is not almost entropic. This is
+a model-feasibility certificate, not a construction or improved bound.
+
+The global completion analysis gives a permutation-coordinate formulation
+and an entropy-expansion interpretation of the stability bridge. Neither
+forces the missing nontrivial common information. Main bounds and the
+manuscript remain unchanged. Scope and reproduction:
+`notes/unrestricted_sprint_piece8.md`.
+
+```
+python research_sprint7/refresh/check_refresh_profile.py research_sprint8/exact/two_bases_exact.json
+python research_sprint8/exact/diagnose_rounding.py
+python research_sprint8/audit/check_zy_rejections.py
+python research_sprint8/global/check_transport.py
+python research_sprint8/audit/check_secret_alignment.py
+```

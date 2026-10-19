@@ -591,3 +591,41 @@ Full proof, exact scopes, numerical failure witness, reproduction commands
 and next extraction/compatibility target:
 `notes/unrestricted_sprint_piece7.md`. The manuscript and stable branch
 remain unchanged. This focused piece stops at a local checkpoint; no push.
+
+## 16. Exact shared-secret feasibility and global transport, piece 8
+
+20 October 2026. **The unrestricted interval remains 50/33 to 8/5.**
+No endpoint exclusion, stronger bound or nonlinear construction is proved.
+
+The two-base shared-secret Shannon model, unresolved in Piece 7, now has
+an exact rational feasible point. Coherent integer elimination of 18,743
+active equations has rank 5,178 and restores cancellations broken by
+coordinatewise rounding. A separate verifier accepts all 159,744 elemental
+CMIs, every required marginal and completion equation, and a corruption
+control. All three stability inequalities pass all 8,192 literal aggregates.
+The previous rounded point broke 4,301 compressed rows; this was a
+reconstruction failure rather than evidence of infeasibility.
+
+The exact point is nevertheless provably NOT almost entropic: a bounded
+Zhang--Yeung challenge finds negative exact slacks, independently verified.
+One row has slack -2/33. This rejects the point, not the entire endpoint
+face or approaching schemes. The specified Shannon model plus tested
+bridge rows is feasible; the full almost-entropic realization is unresolved.
+
+Actual reversible endpoint completions admit a global permutation-coordinate
+normal form, with same-target absorption rather than commutation. Closed
+transport orbits coincide exactly with the old private-fiber components,
+so they do not automatically produce a new positive-entropy common label.
+The stability bridge translates into an entropy-expansion condition for
+private resampling. At an exact endpoint, every quarter-balanced cut has
+some private directed cut flow greater than 1/4096. This is a consequence
+of the bridge, not an independent stronger bound; one-bit cuts do not
+settle normalized limits with growing secrets.
+
+Exact perfect-scheme controls reject path-independence and transitivity-to-
+expansion shortcuts. A separate 27-row control shows identical complete
+entropy signatures can hide different named completion kernels. This
+diagnoses the finite entropy relaxation's scope, not all entropy methods.
+Full proofs, certificates, non-Shannon rejections and the remaining
+macroscopic extraction/compatibility target:
+`notes/unrestricted_sprint_piece8.md`. Stable manuscript unchanged; no push.

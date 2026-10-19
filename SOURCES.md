@@ -385,3 +385,30 @@ The exact stability inequalities, local operator counterexample and
 padding control have no historical-priority assertion. No new published
 bound for cyclic (5,7) was identified in this focused search, and no claim
 of an exhaustive literature review or independent human peer review is made.
+
+## Eighth focused piece: exact refresh feasibility and global transport
+
+20 October 2026. The new exact certificate establishes a finite Shannon
+relaxation result only. Its disproof as almost entropic uses the classical
+Zhang--Yeung inequality, not a new source theorem. The exact form was
+checked against Dougherty, Freiling and Zeger, *Non-Shannon Information
+Inequalities in Four Random Variables*, arXiv 1104.3602v1, Theorem 3,
+printed page 4. The source gives the formula and a one-copy proof:
+[primary paper](https://arxiv.org/pdf/1104.3602).
+Conditioning this unconditional linear inequality is valid, and continuity
+extends it to the almost-entropic cone. The saved negative substitutions
+reject one profile; they do not reject its whole feasible face.
+
+The permutation normal form and private heat-bath expansion statement are
+derived directly in notes/sprint8_global_completion.md from the previously
+verified finite endpoint facts and Piece 7 bridge. The entropy-signature
+alignment control is proved by an elementary finite-field relabeling and
+checked by exact projection counts. No attribution to an unverified
+external theorem, historical novelty assertion, or generic reduction of
+nonlinear schemes to group schemes is made.
+
+Focused searches on nonlinear support switching, conditional resampling
+and secret-sharing combinatorial designs did not identify a stronger
+published cyclic (5,7) result or establish priority for the present structural
+deductions. This is not an exhaustive priority review. No new paper theorem
+or submission claim is made from this piece.

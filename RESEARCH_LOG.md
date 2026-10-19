@@ -652,3 +652,60 @@ F17 padded families approach 8/5; near 50/33 remains conditional only.
 No stronger bound, endpoint exclusion or construction. Main checkpoint:
 notes/unrestricted_sprint_piece7.md. Preserve stable manuscript, commit
 locally, stop after this bounded piece; heartbeat remains paused, no push.
+
+## Focused shared-secret compatibility piece 8: 20 October 2026
+
+Continued the recommended two-base/extraction direction. Reused the saved
+IPM point; no new numerical optimization or larger model. Coherent integer
+active-equation elimination reconstructs an exact rational vertex in about
+5.5 seconds: 18,743 selected equations, exact rank 5,178, maximum pivot
+width 276, no free parameters, all 112,592 compressed rows pass. Maximum
+displacement from the numerical point is approximately 5.88e-11; this is
+diagnostic only. Certificate denominator 9006169418590066828061708.
+
+Separate full-profile checker verifies 159,744 CMIs, 13 terminal entropies,
+original and refreshed marginals, T independence, contextual completion
+and block CI, plus deliberate corruption rejection. Three bridge tests
+pass all 8,192 literal aggregates. Thus the specified finite relaxation
+cannot exclude the endpoint. Coordinatewise rounding had broken 4,301
+compressed rows and missed coupled equalities; the rational point is the
+evidence, not numerical feasibility or a denominator guess.
+
+Root performs one bounded 20-second exact non-Shannon challenge, testing
+4,211,200 distinct-atomic/conditioner rows modulo first-pair symmetry before
+the cap. Saved twenty violations and the minimum tested instance. One
+simple row is -2/33. A separate direct Fraction MI checker verifies all
+saved rows and rejects corrupted metadata. Hence this exact Shannon point
+is NOT almost entropic. No whole-face exclusion or reoptimization follows.
+Four-variable original-only method barriers are not contradicted: these
+rows involve new refresh auxiliaries.
+
+Analytical track derives a full permutation-coordinate normal form for
+finite uniform-secret reversible-private-fiber schemes, including a
+converse with explicit reconstruction/coordinate compatibility. Correct
+composition is same-target absorption, not commutation. Closed secret
+loops have exactly the old private-component orbits; finite endpoint
+requires transitive holonomy. Cross-base distinct-secret loops are
+derangements. Small genuine threshold controls verify the laws and reject
+unsupported path independence. A large-cycle binary OTP has connected
+loops but a balanced approximate invariant with eta=2/n, so transitivity
+alone gives no uniform quantitative extraction.
+
+The bridge becomes an entropy-expansion requirement on private heat baths:
+H(f(X')|X)=H(f(X)|X_U). Binary cuts obey eta_U<=h2(2Q_U), yielding a
+necessary exact-endpoint quarter-balanced cut flow >1/4096 for some U,
+and >1/57344 for the uniform mixture. The proof retains ABSOLUTE delta;
+it does not turn normalized approaching excess into small one-bit-cut
+errors. A decisive argument needs macroscopic labels or closed normalized
+inequalities, neither supplied here.
+
+Root adds a separate named-kernel audit: F3 two-out-of-two genuine and
+twisted completions have identical all 32 subset entropy signatures on
+27 rows, but identity on T=S holds with probabilities 1 and 1/3 respectively.
+This forbids equating finite entropy-marginal matching with equality of
+actual decoder functions, without excluding arbitrary auxiliary methods.
+
+No improved bound or construction. Full checkpoint:
+notes/unrestricted_sprint_piece8.md. Stable manuscript unchanged. All new
+work uses standard-library bounded local CPU. Stop after local commits;
+no push/publication, heartbeat paused between user-directed pieces.
