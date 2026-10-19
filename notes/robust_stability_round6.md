@@ -164,3 +164,35 @@ as a restricted application of standard group facts and the established
 entropy bound, with novelty explicitly qualified, is appropriate. It gives
 no stronger unrestricted c(5,7) bound and excludes neither proper ambient
 subgroups of S4^m nor normal index-four secrets.
+
+## Short independent audit of the A5-product candidate
+
+The parent's proposed obstruction for uniform-coset schemes on the entire
+A5^m with an index-five secret also passes a proof audit: some share index
+must be at least fifteen. I reran the separate weighted-entropy certificate
+checker, which verifies all seven rotated identities. Its corollary
+q_i*q_max>=125 makes the small-index reduction valid: if q_max<15,
+all subgroup indices are at most twelve; hence q_i>=11, and divisibility
+by 60^m forces every share index to be twelve.
+
+For index twelve, Goursat's formula forces the first projection index to
+divide twelve. Proper projection indices two, three and four are impossible
+by simplicity of A5 and the coset action into S_d, whose order is less than
+60. Thus only order-ten and order-five projections remain. An order-ten
+projection has the low-cost possibilities of trivial quotient with a
+rest subgroup of index two, or quotient C2 with the full rest group. Both
+are impossible because a direct power of A5 is perfect. A full A5
+projection either splits off or costs quotient order sixty, beyond the
+index cap. Peeling split full factors therefore leaves precisely one C5
+factor and full remaining factors for each share subgroup.
+
+The secret's action on five cosets has commuting factor images, each
+trivial or A5 by simplicity. The centralizer of A5 in S5 is trivial, so
+there is exactly one active factor and the secret subgroup has order
+twelve there. Active-factor shares are C5 subgroups. Two distinct such
+subgroups intersect trivially and would let an unauthorized pair recover.
+If all are equal, the full share intersection retains that C5 outside the
+order-twelve secret subgroup, so even the full coalition cannot recover.
+No existence or historical-novelty assertion follows from this proof audit;
+the separate A5 local verifier remains part of the parent's verification
+workflow. The ambient full direct-power hypothesis remains essential.

@@ -296,6 +296,18 @@ third review: notes/robust_normal_S4_review_round6.md. Exact permutation and
 GF4 checks supplement, rather than replace, the proof for arbitrary m.
 Historical priority of this restricted application is unestablished.
 
+The same weighted certificate yields a further verified obstruction:
+every uniform-coset scheme on the full A5^m with five secret values needs
+a share alphabet of at least fifteen. Assuming smaller shares forces all
+subgroup indices to be twelve. Goursat then makes every share a single
+coordinate C5 coset; two distinct active C5s would let an unauthorized pair
+recover, while identical active C5s prevent full recovery. The argument for
+arbitrary m, third mathematical review and exact checks of all 59 A5
+subgroups are in notes/A5_obstruction_candidate_round6.md (the historical
+filename is retained; verification is now complete). This is another
+restricted-family exclusion, with priority unestablished and no change to
+the unrestricted interval.
+
 The entropy investigation also found an explicit Zhang--Yeung violation
 of -1/33 on the previous joint stationary witness. That witness is therefore
 not almost entropic, despite proving the exact Shannon-method barrier.

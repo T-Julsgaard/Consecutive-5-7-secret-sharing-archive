@@ -332,3 +332,15 @@ CI8/5 certificate, subgroup/port checks and recursive-model exact checker
 also pass. Local S4 theorem commit:1103bb6. Automatic resumption is now
 scheduled20October2026 at02:03Europe/Copenhagen, after the account's actual
 expected02:01:09 reset. Check actual usage again before resumed research.
+
+Final checkpoint addendum: the weighted tradeoff also excludes fullA5^m
+with secretfive/allshares<15. All indices would have to be12; Goursat
+forces single-coordinateC5 observations, incompatible with simultaneous
+two-share privacy and full recovery. A third mathematical audit and the
+root's rerun of the exact59-subgroup checker both pass. Proof and precise
+scope: notes/A5_obstruction_candidate_round6.md, now marked verified despite
+its historical filename. The latest usage check jumped from86% to91%;
+substantive work stopped immediately, and only verification/checkpointing
+of already completed work continued. Both new group results leave the
+unrestricted interval unchanged. The next run should preserve these family
+exclusions rather than repeating their searches.

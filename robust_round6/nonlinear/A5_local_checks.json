@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "A5_order": 60,
+  "all_subgroups": 59,
+  "subgroup_order_counts": {
+    "1": 1,
+    "2": 15,
+    "3": 10,
+    "4": 5,
+    "5": 6,
+    "6": 10,
+    "10": 6,
+    "12": 5,
+    "60": 1
+  },
+  "normal_subgroup_orders": [
+    1,
+    60
+  ],
+  "index5_point_stabilizers": 5,
+  "regular_C5_subgroups": 6,
+  "distinct_C5_trivial_intersection_checks": 15,
+  "index12_local_Goursat_cases": [
+    [
+      5,
+      5,
+      1,
+      1
+    ],
+    [
+      10,
+      5,
+      2,
+      1
+    ],
+    [
+      10,
+      10,
+      1,
+      2
+    ],
+    [
+      60,
+      60,
+      1,
+      12
+    ]
+  ],
+  "possible_indices_below15": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12
+  ],
+  "exact_small_index_comparison": "10*12=120<125=5^3"
+}
