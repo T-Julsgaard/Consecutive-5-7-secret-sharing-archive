@@ -168,16 +168,17 @@ bound arbitrary constructions.
 
 ## 3. Candidates and remaining gaps
 
-The unrestricted lower endpoint remains 3/2. Common-information lower bounds
-apply to linear ranks and do not bridge the remaining gap. Passing many copy
-extensions does not make the 3/2 point entropic, almost entropic, or a scheme.
-No nonlinear scheme below 8/5 or stronger unrestricted lower bound is known
-from this investigation.
+The unrestricted interval is 50/33 <= c(5,7) <= 8/5. No nonlinear scheme
+below 8/5 has been found. The closure-valid quantitative argument now excludes
+the entire former 3/2 face from the almost-entropic cone; the earlier
+nonattainment proof's limiting gap has been resolved. Passing finitely many
+copy or AK extensions still does not establish almost-entropicity.
 
-The new nonattainment proof does not resolve whether the 3/2 entropy point is
-almost entropic. The common-part extension uses exact conditional independence;
-its limiting validity has not been established. Hence nonattainment cannot
-be promoted to a strict lower bound for the infimum.
+The 8/5 optimum also holds for all finite homomorphic schemes, including
+nonabelian normal-subgroup schemes, by a direct original-access CI certificate.
+See notes/homomorphic_optimum.md. Common information and the homomorphic
+characterization are prior machinery; the restricted theorem does not supply
+an unrestricted lower bound or nonlinear access-structure duality.
 
 The fixed 3/2 point now has a full one-step Ahlswede--Koerner extension
 certificate: all 48,400 ordered flat pairs pass exact checks, including
@@ -223,8 +224,39 @@ further linear upper bound below 8/5.
 
 Focus on the genuinely unrestricted problem: either strengthen the lower bound
 using higher-variable entropy methods, or find a nonlinear scheme below 8/5.
-Exact endpoint constructions at 3/2 are now impossible. A productive lower-bound
-direction is a quantitative or limiting replacement for the Double Markov step.
+Exact endpoint constructions at 3/2 are now impossible. The first quantitative
+replacement for Double Markov has already produced 50/33. Productive next
+steps must go beyond its certified fixed-target Shannon-chain barrier.
 The linear part is solved. Any further claimed improvement needs a uniform
 exact certificate or an explicit construction with complete privacy and
 reconstruction checks. Do not repeat searches below 8/5 within linear schemes.
+
+## 7. New exact method barriers and bounded nonlinear progress
+
+The original 50/33 witness is exactly (28/33) times the old endpoint profile
+at t=23/4 plus (5/33) times the symmetrized entropy profile of the explicit
+F17 scheme. Its selected auxiliary is entropy-equivalent to E={1,2,4}.
+Consequently every homogeneous four-variable inequality, with arbitrary
+overlapping aggregates and a common conditioner, also passes this nine-variable
+witness. Seven simultaneous rotated auxiliaries can all be the literal
+rotated E tuples; all fifteen-variable Shannon inequalities and all seven
+sharp k=4, lambda=1 bounds hold. The separate standard-library checker
+robust_round5/root/check_convex_barrier.py verifies actual matrix ranks,
+the decomposition, all 512 auxiliary substitutions and 860,160 elemental CMIs.
+
+The full fixed-target conditional source construction gives 32 exact entropy
+recurrences per stage. Even retaining every joint Shannon inequality cannot
+improve 50/33 by lengthening that particular chain: an exact six-stage witness
+has U6 and U5 deterministically equivalent and therefore extends indefinitely.
+A three-stage dual matches the lower bound. This is an exact theorem about
+the specified relaxation, not a construction or an almost-entropic witness.
+See notes/robust_entropy_round5.md and notes/robust_root_round5.md.
+
+The nonlinear audit ruled out binary-secret, three-value-share candidates,
+then correctly identified this as an immediate corollary of Bogdanov--Guo--
+Komargodski (2020), rather than a new bound. A separate proved restricted
+obstruction excludes ambient groups A4^m with secret size four and all shares
+smaller than twelve. The constant twelve is attained in a different,
+two-participant example. Neither assertion improves the unrestricted interval.
+An attempted S4^m extension was rejected with an explicit counterexample.
+Full proofs and qualifications are in notes/robust_nonlinear_round5.md.

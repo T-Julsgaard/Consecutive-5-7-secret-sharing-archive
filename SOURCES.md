@@ -179,3 +179,32 @@ priority audit. An unqualified first-ever or exhaustive novelty claim is
 not supported. Group-characterizable and Abelian refinements are separate
 restricted classes and must not be silently identified with arbitrary
 perfect schemes.
+
+## Resumption audit: restricted classes and finite alphabets
+
+Kaboli, Khazaei and Parviz, *On Group-Characterizability of Homomorphic Secret
+Sharing Schemes*, [ePrint 2019/576](https://eprint.iacr.org/2019/576), revised
+2020-04-28, establishes equivalence with group-coset schemes whose labels are
+normal subgroups. The journal DOI is 10.1016/j.tcs.2021.08.032. The normal-
+subgroup description and elementary subgroup product formula give genuine
+common information. Together with our direct-original exact certificate,
+they imply the specialized homomorphic optimum 8/5. Details and precise
+attribution are in notes/homomorphic_optimum.md. The broader permutability
+and recursive-CI characterization is prior work in Khazaei, ePrint2026/1644.
+
+Bogdanov, Guo and Komargodski, *Threshold Secret Sharing Requires a Linear-Size
+Alphabet*, Theory of Computing16(2),2020,
+[official article](https://theoryofcomputing.org/articles/v016a002/),
+[primary PDF](https://theoryofcomputing.org/articles/v016a002/v016a002.pdf),
+DOI10.4086/toc.2020.v016a002, Theorem1.2 (printed page3), gives the ramp bound
+q >= (r+1)/(r-s). Our access structure is private on every four-set and
+reconstructible by every six-set, so q>=7/2 and integral shares require q>=4
+when the secret is binary. Restricting any larger secret to two values gives
+the same absolute-alphabet exclusion. The independently derived ternary
+spectral obstruction is therefore a reproduction of a prior consequence,
+not a new discovery or a new asymptotic complexity bound.
+
+The A4^m class obstruction in notes/robust_nonlinear_round5.md is separate
+and narrower. A bounded primary-source search located no identical statement,
+but its historical priority is unestablished. Its group scope and rejected
+S4^m extension are explicit; no unrestricted optimality claim follows.

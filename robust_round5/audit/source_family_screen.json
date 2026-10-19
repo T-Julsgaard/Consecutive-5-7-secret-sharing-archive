@@ -1,0 +1,1042 @@
+{
+  "scale": 33,
+  "witness": "robust_round4/entropy/sharpened_k_4.json",
+  "screens": [
+    {
+      "conditioner": 0,
+      "k": 1,
+      "minimum": "175/33",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 2,
+      "minimum": "94/33",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 3,
+      "minimum": "205/99",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 4,
+      "minimum": "113/66",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 5,
+      "minimum": "251/165",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 6,
+      "minimum": "140/99",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 7,
+      "minimum": "313/231",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 8,
+      "minimum": "175/132",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 9,
+      "minimum": "391/297",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 10,
+      "minimum": "218/165",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 11,
+      "minimum": "485/363",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 12,
+      "minimum": "269/198",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 13,
+      "minimum": "595/429",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 14,
+      "minimum": "328/231",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 15,
+      "minimum": "721/495",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 16,
+      "minimum": "395/264",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 17,
+      "minimum": "863/561",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 18,
+      "minimum": "470/297",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 19,
+      "minimum": "1021/627",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 20,
+      "minimum": "553/330",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 21,
+      "minimum": "1195/693",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 22,
+      "minimum": "644/363",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 23,
+      "minimum": "1385/759",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 24,
+      "minimum": "743/396",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 25,
+      "minimum": "1591/825",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 26,
+      "minimum": "850/429",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 27,
+      "minimum": "1813/891",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 28,
+      "minimum": "965/462",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 29,
+      "minimum": "2051/957",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 30,
+      "minimum": "1088/495",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 31,
+      "minimum": "2305/1023",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 32,
+      "minimum": "1219/528",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 33,
+      "minimum": "2575/1089",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 34,
+      "minimum": "1358/561",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 35,
+      "minimum": "2861/1155",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 36,
+      "minimum": "1505/594",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 37,
+      "minimum": "3163/1221",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 38,
+      "minimum": "1660/627",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 39,
+      "minimum": "3481/1287",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 40,
+      "minimum": "1823/660",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 41,
+      "minimum": "3815/1353",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 42,
+      "minimum": "1994/693",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 43,
+      "minimum": "4165/1419",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 44,
+      "minimum": "2173/726",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 45,
+      "minimum": "4531/1485",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 46,
+      "minimum": "2360/759",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 47,
+      "minimum": "4913/1551",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 48,
+      "minimum": "2555/792",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 49,
+      "minimum": "5311/1617",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 50,
+      "minimum": "2758/825",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 51,
+      "minimum": "5725/1683",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 52,
+      "minimum": "2969/858",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 53,
+      "minimum": "6155/1749",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 54,
+      "minimum": "3188/891",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 55,
+      "minimum": "6601/1815",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 56,
+      "minimum": "3415/924",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 57,
+      "minimum": "7063/1881",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 58,
+      "minimum": "3650/957",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 59,
+      "minimum": "7541/1947",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 60,
+      "minimum": "3893/990",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 61,
+      "minimum": "8035/2013",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 62,
+      "minimum": "4144/1023",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 63,
+      "minimum": "8545/2079",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 0,
+      "k": 64,
+      "minimum": "4403/1056",
+      "b": 0,
+      "c": 0,
+      "d": 23
+    },
+    {
+      "conditioner": 22,
+      "k": 1,
+      "minimum": "25/33",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 2,
+      "minimum": "19/33",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 3,
+      "minimum": "5/9",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 4,
+      "minimum": "19/33",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 5,
+      "minimum": "101/165",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 6,
+      "minimum": "65/99",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 7,
+      "minimum": "163/231",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 8,
+      "minimum": "25/33",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 9,
+      "minimum": "241/297",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 10,
+      "minimum": "13/15",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 11,
+      "minimum": "335/363",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 12,
+      "minimum": "97/99",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 13,
+      "minimum": "445/429",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 14,
+      "minimum": "23/21",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 15,
+      "minimum": "571/495",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 16,
+      "minimum": "40/33",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 17,
+      "minimum": "713/561",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 18,
+      "minimum": "395/297",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 19,
+      "minimum": "871/627",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 20,
+      "minimum": "239/165",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 21,
+      "minimum": "95/63",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 22,
+      "minimum": "569/363",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 23,
+      "minimum": "1235/759",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 24,
+      "minimum": "167/99",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 25,
+      "minimum": "131/75",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 26,
+      "minimum": "775/429",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 27,
+      "minimum": "1663/891",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 28,
+      "minimum": "445/231",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 29,
+      "minimum": "1901/957",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 30,
+      "minimum": "1013/495",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 31,
+      "minimum": "2155/1023",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 32,
+      "minimum": "13/6",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 33,
+      "minimum": "2425/1089",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 34,
+      "minimum": "1283/561",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 35,
+      "minimum": "2711/1155",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 36,
+      "minimum": "65/27",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 37,
+      "minimum": "3013/1221",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 38,
+      "minimum": "1585/627",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 39,
+      "minimum": "3331/1287",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 40,
+      "minimum": "437/165",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 41,
+      "minimum": "3665/1353",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 42,
+      "minimum": "1919/693",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 43,
+      "minimum": "365/129",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 44,
+      "minimum": "1049/363",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 45,
+      "minimum": "4381/1485",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 46,
+      "minimum": "2285/759",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 47,
+      "minimum": "433/141",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 48,
+      "minimum": "310/99",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 49,
+      "minimum": "5161/1617",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 50,
+      "minimum": "2683/825",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 51,
+      "minimum": "5575/1683",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 52,
+      "minimum": "1447/429",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 53,
+      "minimum": "6005/1749",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 54,
+      "minimum": "283/81",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 55,
+      "minimum": "6451/1815",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 56,
+      "minimum": "835/231",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 57,
+      "minimum": "6913/1881",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 58,
+      "minimum": "325/87",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 59,
+      "minimum": "7391/1947",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 60,
+      "minimum": "1909/495",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 61,
+      "minimum": "7885/2013",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 62,
+      "minimum": "4069/1023",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 63,
+      "minimum": "8395/2079",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    },
+    {
+      "conditioner": 22,
+      "k": 64,
+      "minimum": "541/132",
+      "b": 0,
+      "c": 0,
+      "d": 1
+    }
+  ],
+  "dihedral_stabilizers": [
+    {
+      "sign": 1,
+      "shift": 0,
+      "images_E_B_C_A": [
+        22,
+        23,
+        54,
+        86
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 **[Read the illustrated paper](output/pdf/cyclic_secret_sharing_paper.pdf)**
 or **[download the reproducibility package](output/pdf/cyclic_secret_sharing_source.zip)**.
-The manuscript includes three vector figures, complete arguments and
+The 17-page manuscript includes three vector figures, complete arguments and
 an AI assistance disclosure. [Editable text](paper/manuscript.md),
 [production instructions](paper/README.md), matrices and exact certificates
 are included in this repository.
@@ -88,3 +88,18 @@ This standalone exact-fraction check proves the arithmetic identity for 50/33.
 The required closure-valid, spectator-preserving extension is proved in
 notes/universal_gap.md using the explicitly credited 2026 source construction.
 The source hypothesis is mathematical; it is not inferred from LP feasibility.
+
++## Broader optimality and exact method limits
++
++The optimum8/5 also holds for all finite homomorphic schemes (including
++nonabelian normal-subgroup schemes): see notes/homomorphic_optimum.md.
++The fixed-target full-joint entropy chain has exact optimum50/33 for every
++length>=3; notes/robust_entropy_round5.md proves this limit of that method.
++These are distinct from the still-open unrestricted optimum.
++
++```
++python entropy/check_extensions.py --ci robust_round4/nonlinear/original_ci_8_5.json
++python robust_round5/entropy/check_joint_exact.py robust_round5/entropy/joint_exact_6_stationary.json
++python robust_round5/root/check_convex_barrier.py
++```
++

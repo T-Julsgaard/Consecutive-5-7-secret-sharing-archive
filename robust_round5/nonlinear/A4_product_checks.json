@@ -1,0 +1,13 @@
+{
+  "status": "all A4-product module checks passed",
+  "coordinate_projection_tests": 228,
+  "hyperplane_and_functional_tests": 882,
+  "invariant_hyperplanes_encountered": 18,
+  "sharpness_two_participant_source_points": 144,
+  "sharpness_secret_alphabet": 4,
+  "sharpness_share_alphabets": [
+    12,
+    12
+  ],
+  "scope": "Every finite A4 power is addressed by the written proof; finite audit uses m=1,2,3."
+}

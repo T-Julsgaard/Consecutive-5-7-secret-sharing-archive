@@ -221,3 +221,46 @@ in notes/robust_nonlinear_round4.md for next-round parent scrutiny, without
 promoting the unrestricted bound. Usage resumption scheduled 21:02 Copenhagen
 after the actual expected 21:00:21 reset. The revised 16-page PDF and source
 archive pass production/proof checks. All research remains local.
+
++
++## Round 5 resumption: broader class optimum and exact method barriers
++
++Read REPORT/OBJECTIVE/logs and verified clean Git state at17272ca. The actual
++five-hour allowance had reset. Independently reran both50/33 arithmetic
++checks and the direct-original CI8/5 certificate. The unrestricted interval
++remains50/33 to8/5; no nonlinear construction or stronger numerical bound
++was found in this round.
++
++The homomorphic/normal-subgroup optimum8/5 now has a complete parent-audited
++proof in notes/homomorphic_optimum.md, including the broader1-CI scope and
++explicit prior attribution. No nonlinear duality is used.
++
++New exact source entropy recurrences retain all32 individual contexts in
++M55. An independently checked full joint six-stage stationary witness proves
++that this fixed-target Shannon-chain relaxation cannot improve50/33 for
++ANY chain length. A separate exact decomposition writes the selected witness
++as28/33 of the old endpoint plus5/33 of the actual symmetrized F17 entropy
++profile. Its auxiliary is equivalent toE22. Thus all homogeneous grouped
++four-variable inequalities still pass, and seven simultaneously rotated
++literalE auxiliaries satisfy every15-variable Shannon inequality and all
++seven sharp k4/lambda1 bounds. Parent check reconstructs exact ranks and
++checks860,160 elemental CMIs; this is a method barrier, not a scheme.
++
++Bounded searches included5,551 low-defect aggregate triples,4,997 exact-DM
++zero-defect classes (numerical feasible outcomes only), exact parameter
++families and copy extensions at both the selected and nontrivial time-chain
++auxiliary profiles. Complete scope and proof/evidence distinctions are in
++the round5 notes. Varying-target source recurrences were independently
++derived and verified; the documented target sequences did not improve.
++
++A promising finite-alphabet spectral argument was correctly identified as
++a prior Bogdanov--Guo--Komargodski2020 consequence, not promoted as new.
++The narrower A4^m secret4/share>=12 obstruction was independently audited,
++with an exact sharp two-participant example. A tempting S4 extension was
++rejected by the transitiveC4 counterexample; the false premise is preserved.
++
++The manuscript now has17 pages, adding the homomorphic theorem and exact
++method barrier with proofs and source attribution; the unrestricted claim
++is unchanged. All17 current Poppler page renders were visually reviewed.
++All changes remain local, with no publication or external messages.
++

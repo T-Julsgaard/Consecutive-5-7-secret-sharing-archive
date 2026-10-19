@@ -1,0 +1,2632 @@
+{
+  "description": "Complete fixed-witness Zhang--Yeung scan over overlapping four aggregates and every common conditioner. Trivial I(a;b|E)=0 cases follow directly from Shannon nonnegativity.",
+  "conditioners": 262,
+  "complete": true,
+  "tests": 3641313658,
+  "violations": 0,
+  "cases": [
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 0,
+      "closed_groups": 261,
+      "tests": 2229191604,
+      "minimum": "0",
+      "violations": [],
+      "matus_parameters": "all positive integers, exact quadratic minimization",
+      "matus_minimum": "0",
+      "matus_violations": [],
+      "complete": true,
+      "seconds": 64.85899999999674
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 1,
+      "closed_groups": 122,
+      "tests": 105721052,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.625
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 2,
+      "closed_groups": 136,
+      "tests": 164281472,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.8910000000032596
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 3,
+      "closed_groups": 60,
+      "tests": 6145200,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.10899999999674037
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 4,
+      "closed_groups": 136,
+      "tests": 164281472,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.875
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 5,
+      "closed_groups": 61,
+      "tests": 6604775,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.11000000001513399
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 6,
+      "closed_groups": 74,
+      "tests": 14336168,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.17199999999138527
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 7,
+      "closed_groups": 30,
+      "tests": 379800,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.062000000005355105
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 8,
+      "closed_groups": 124,
+      "tests": 112967472,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.6410000000032596
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 9,
+      "closed_groups": 57,
+      "tests": 5006709,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.09399999998277053
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 10,
+      "closed_groups": 63,
+      "tests": 7529193,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.14000000001396984
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 11,
+      "closed_groups": 27,
+      "tests": 248589,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 12,
+      "closed_groups": 62,
+      "tests": 7022988,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.125
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 13,
+      "closed_groups": 27,
+      "tests": 248589,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 14,
+      "closed_groups": 32,
+      "tests": 493568,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 15,
+      "closed_groups": 12,
+      "tests": 9360,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 16,
+      "closed_groups": 136,
+      "tests": 164281472,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.9070000000065193
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 17,
+      "closed_groups": 61,
+      "tests": 6593612,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.139999999984866
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 18,
+      "closed_groups": 75,
+      "tests": 15170625,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.20300000000861473
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 19,
+      "closed_groups": 31,
+      "tests": 434372,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 20,
+      "closed_groups": 75,
+      "tests": 15187500,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.1879999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 21,
+      "closed_groups": 32,
+      "tests": 491520,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 22,
+      "closed_groups": 45,
+      "tests": 1838700,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.062000000005355105
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 23,
+      "closed_groups": 17,
+      "tests": 32946,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.014999999984866008
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 24,
+      "closed_groups": 62,
+      "tests": 7022988,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.125
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 25,
+      "closed_groups": 27,
+      "tests": 248589,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 26,
+      "closed_groups": 33,
+      "tests": 559746,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 27,
+      "closed_groups": 13,
+      "tests": 12844,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 28,
+      "closed_groups": 32,
+      "tests": 493568,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 29,
+      "closed_groups": 13,
+      "tests": 12844,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 30,
+      "closed_groups": 18,
+      "tests": 42768,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 32,
+      "closed_groups": 122,
+      "tests": 105721052,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.610000000015134
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 33,
+      "closed_groups": 55,
+      "tests": 4334825,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.09400000001187436
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 34,
+      "closed_groups": 61,
+      "tests": 6593612,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.10899999999674037
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 35,
+      "closed_groups": 25,
+      "tests": 181250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 36,
+      "closed_groups": 61,
+      "tests": 6593612,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.125
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 37,
+      "closed_groups": 26,
+      "tests": 210912,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 38,
+      "closed_groups": 31,
+      "tests": 434372,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046000000002095476
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 39,
+      "closed_groups": 11,
+      "tests": 6413,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 40,
+      "closed_groups": 57,
+      "tests": 5016456,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.10899999999674037
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 41,
+      "closed_groups": 26,
+      "tests": 210912,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 42,
+      "closed_groups": 28,
+      "tests": 286160,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 43,
+      "closed_groups": 12,
+      "tests": 9072,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 44,
+      "closed_groups": 27,
+      "tests": 248589,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 45,
+      "closed_groups": 12,
+      "tests": 9072,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 46,
+      "closed_groups": 13,
+      "tests": 12844,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 47,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 48,
+      "closed_groups": 60,
+      "tests": 6145200,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.125
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 49,
+      "closed_groups": 25,
+      "tests": 181250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 50,
+      "closed_groups": 31,
+      "tests": 434372,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 51,
+      "closed_groups": 11,
+      "tests": 6413,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 52,
+      "closed_groups": 31,
+      "tests": 434372,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.07800000000861473
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 53,
+      "closed_groups": 12,
+      "tests": 9072,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 54,
+      "closed_groups": 17,
+      "tests": 32946,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 56,
+      "closed_groups": 26,
+      "tests": 212940,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 57,
+      "closed_groups": 11,
+      "tests": 6413,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 58,
+      "closed_groups": 13,
+      "tests": 12844,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 59,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 60,
+      "closed_groups": 12,
+      "tests": 9360,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 61,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 64,
+      "closed_groups": 126,
+      "tests": 120594096,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.7029999999795109
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 65,
+      "closed_groups": 57,
+      "tests": 4987215,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.1090000000258442
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 66,
+      "closed_groups": 65,
+      "tests": 8551400,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.1409999999741558
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 67,
+      "closed_groups": 27,
+      "tests": 247860,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 68,
+      "closed_groups": 65,
+      "tests": 8538725,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.15599999998812564
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 69,
+      "closed_groups": 28,
+      "tests": 287728,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 70,
+      "closed_groups": 35,
+      "tests": 711725,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0779999999795109
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 71,
+      "closed_groups": 13,
+      "tests": 12844,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 72,
+      "closed_groups": 59,
+      "tests": 5761055,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.125
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 73,
+      "closed_groups": 26,
+      "tests": 212940,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046000000002095476
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 74,
+      "closed_groups": 30,
+      "tests": 378900,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 75,
+      "closed_groups": 12,
+      "tests": 9216,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 76,
+      "closed_groups": 29,
+      "tests": 332195,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.062000000005355105
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 77,
+      "closed_groups": 12,
+      "tests": 9216,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 78,
+      "closed_groups": 15,
+      "tests": 22950,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 80,
+      "closed_groups": 65,
+      "tests": 8551400,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.14000000001396984
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 81,
+      "closed_groups": 28,
+      "tests": 287728,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 82,
+      "closed_groups": 36,
+      "tests": 790560,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 83,
+      "closed_groups": 14,
+      "tests": 17248,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 84,
+      "closed_groups": 36,
+      "tests": 790560,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 85,
+      "closed_groups": 15,
+      "tests": 22725,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 86,
+      "closed_groups": 22,
+      "tests": 95832,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 87,
+      "closed_groups": 8,
+      "tests": 1344,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 88,
+      "closed_groups": 29,
+      "tests": 332195,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 89,
+      "closed_groups": 12,
+      "tests": 9216,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 90,
+      "closed_groups": 16,
+      "tests": 29696,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 91,
+      "closed_groups": 6,
+      "tests": 540,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 92,
+      "closed_groups": 15,
+      "tests": 22950,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 93,
+      "closed_groups": 6,
+      "tests": 540,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 94,
+      "closed_groups": 9,
+      "tests": 2268,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 96,
+      "closed_groups": 57,
+      "tests": 4987215,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.10899999999674037
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 97,
+      "closed_groups": 24,
+      "tests": 153216,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 98,
+      "closed_groups": 28,
+      "tests": 287728,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 99,
+      "closed_groups": 10,
+      "tests": 4400,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 100,
+      "closed_groups": 28,
+      "tests": 287728,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 101,
+      "closed_groups": 11,
+      "tests": 6413,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 102,
+      "closed_groups": 14,
+      "tests": 17248,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 104,
+      "closed_groups": 26,
+      "tests": 212940,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.062000000005355105
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 105,
+      "closed_groups": 11,
+      "tests": 6413,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 106,
+      "closed_groups": 13,
+      "tests": 12675,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 107,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 108,
+      "closed_groups": 12,
+      "tests": 9216,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 109,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 110,
+      "closed_groups": 6,
+      "tests": 540,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 112,
+      "closed_groups": 27,
+      "tests": 247860,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 113,
+      "closed_groups": 10,
+      "tests": 4400,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 114,
+      "closed_groups": 14,
+      "tests": 17248,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 116,
+      "closed_groups": 14,
+      "tests": 17248,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 117,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 118,
+      "closed_groups": 8,
+      "tests": 1344,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 120,
+      "closed_groups": 11,
+      "tests": 6534,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 122,
+      "closed_groups": 6,
+      "tests": 540,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 128,
+      "closed_groups": 140,
+      "tests": 184338000,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.9220000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 129,
+      "closed_groups": 68,
+      "tests": 10242160,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.14100000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 130,
+      "closed_groups": 76,
+      "tests": 16080384,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.20300000000861473
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 131,
+      "closed_groups": 36,
+      "tests": 804816,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 132,
+      "closed_groups": 76,
+      "tests": 16080384,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.2029999999795109
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 133,
+      "closed_groups": 36,
+      "tests": 807408,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 134,
+      "closed_groups": 44,
+      "tests": 1808224,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.07800000000861473
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 135,
+      "closed_groups": 20,
+      "tests": 76000,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 136,
+      "closed_groups": 70,
+      "tests": 11524800,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.17199999999138527
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 137,
+      "closed_groups": 34,
+      "tests": 639268,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 138,
+      "closed_groups": 38,
+      "tests": 1005024,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.10899999999674037
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 139,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 140,
+      "closed_groups": 38,
+      "tests": 1002136,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 141,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 142,
+      "closed_groups": 22,
+      "tests": 111804,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 143,
+      "closed_groups": 10,
+      "tests": 4300,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 144,
+      "closed_groups": 76,
+      "tests": 16080384,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.21900000001187436
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 145,
+      "closed_groups": 36,
+      "tests": 806112,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 146,
+      "closed_groups": 44,
+      "tests": 1810160,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.09299999999348074
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 147,
+      "closed_groups": 20,
+      "tests": 76000,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 148,
+      "closed_groups": 44,
+      "tests": 1812096,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 149,
+      "closed_groups": 20,
+      "tests": 75600,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 150,
+      "closed_groups": 28,
+      "tests": 275184,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046000000002095476
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 151,
+      "closed_groups": 12,
+      "tests": 7920,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 152,
+      "closed_groups": 38,
+      "tests": 1002136,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.09400000001187436
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 153,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 154,
+      "closed_groups": 22,
+      "tests": 111804,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 155,
+      "closed_groups": 10,
+      "tests": 4500,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 156,
+      "closed_groups": 22,
+      "tests": 111804,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 157,
+      "closed_groups": 10,
+      "tests": 4500,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 158,
+      "closed_groups": 14,
+      "tests": 14504,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0159999999741558
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 159,
+      "closed_groups": 6,
+      "tests": 360,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 160,
+      "closed_groups": 68,
+      "tests": 10242160,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.15599999998812564
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 161,
+      "closed_groups": 32,
+      "tests": 500736,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 162,
+      "closed_groups": 36,
+      "tests": 806112,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 163,
+      "closed_groups": 16,
+      "tests": 30720,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 164,
+      "closed_groups": 36,
+      "tests": 806112,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.062000000005355105
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 165,
+      "closed_groups": 16,
+      "tests": 30464,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 166,
+      "closed_groups": 20,
+      "tests": 76000,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 167,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 168,
+      "closed_groups": 34,
+      "tests": 640424,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 169,
+      "closed_groups": 16,
+      "tests": 30464,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 170,
+      "closed_groups": 18,
+      "tests": 49248,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 171,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 172,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 173,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 174,
+      "closed_groups": 10,
+      "tests": 4500,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 175,
+      "closed_groups": 4,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 176,
+      "closed_groups": 36,
+      "tests": 804816,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 177,
+      "closed_groups": 16,
+      "tests": 30720,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 178,
+      "closed_groups": 20,
+      "tests": 76000,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 179,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 180,
+      "closed_groups": 20,
+      "tests": 76000,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 181,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 182,
+      "closed_groups": 12,
+      "tests": 7920,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 184,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 185,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 186,
+      "closed_groups": 10,
+      "tests": 4500,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 187,
+      "closed_groups": 4,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.014999999984866008
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 188,
+      "closed_groups": 10,
+      "tests": 4300,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 189,
+      "closed_groups": 4,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 190,
+      "closed_groups": 6,
+      "tests": 360,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 192,
+      "closed_groups": 70,
+      "tests": 11524800,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.15700000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 193,
+      "closed_groups": 34,
+      "tests": 638112,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.062000000005355105
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 194,
+      "closed_groups": 38,
+      "tests": 1005024,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 195,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 196,
+      "closed_groups": 38,
+      "tests": 1003580,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.062000000005355105
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 197,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 198,
+      "closed_groups": 22,
+      "tests": 111804,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 199,
+      "closed_groups": 10,
+      "tests": 4400,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 200,
+      "closed_groups": 35,
+      "tests": 719075,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 201,
+      "closed_groups": 17,
+      "tests": 39304,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 202,
+      "closed_groups": 19,
+      "tests": 61370,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 203,
+      "closed_groups": 9,
+      "tests": 2916,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 204,
+      "closed_groups": 19,
+      "tests": 61731,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 205,
+      "closed_groups": 9,
+      "tests": 2916,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 206,
+      "closed_groups": 11,
+      "tests": 6655,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 207,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 208,
+      "closed_groups": 38,
+      "tests": 1005024,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0629999999946449
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 209,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.014999999984866008
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 210,
+      "closed_groups": 22,
+      "tests": 110836,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0470000000204891
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 211,
+      "closed_groups": 10,
+      "tests": 4500,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 212,
+      "closed_groups": 22,
+      "tests": 110836,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 213,
+      "closed_groups": 10,
+      "tests": 4500,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 214,
+      "closed_groups": 14,
+      "tests": 15288,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 215,
+      "closed_groups": 6,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 216,
+      "closed_groups": 19,
+      "tests": 61731,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 217,
+      "closed_groups": 9,
+      "tests": 2916,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 218,
+      "closed_groups": 11,
+      "tests": 6655,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 219,
+      "closed_groups": 5,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 220,
+      "closed_groups": 11,
+      "tests": 6655,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0159999999741558
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 221,
+      "closed_groups": 5,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 222,
+      "closed_groups": 7,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 223,
+      "closed_groups": 3,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 224,
+      "closed_groups": 34,
+      "tests": 638112,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 225,
+      "closed_groups": 16,
+      "tests": 30720,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 226,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 227,
+      "closed_groups": 8,
+      "tests": 1728,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 228,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.046999999991385266
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 229,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 230,
+      "closed_groups": 10,
+      "tests": 4500,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 231,
+      "closed_groups": 4,
+      "tests": 96,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 232,
+      "closed_groups": 17,
+      "tests": 39304,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 233,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 234,
+      "closed_groups": 9,
+      "tests": 2916,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 235,
+      "closed_groups": 4,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.014999999984866008
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 236,
+      "closed_groups": 9,
+      "tests": 2916,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 237,
+      "closed_groups": 4,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.0159999999741558
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 238,
+      "closed_groups": 5,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 239,
+      "closed_groups": 2,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 240,
+      "closed_groups": 18,
+      "tests": 49572,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 241,
+      "closed_groups": 8,
+      "tests": 1728,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 242,
+      "closed_groups": 10,
+      "tests": 4500,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 243,
+      "closed_groups": 4,
+      "tests": 96,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 244,
+      "closed_groups": 10,
+      "tests": 4500,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 245,
+      "closed_groups": 4,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 246,
+      "closed_groups": 6,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 248,
+      "closed_groups": 9,
+      "tests": 2835,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.031000000017229468
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 249,
+      "closed_groups": 4,
+      "tests": 96,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 250,
+      "closed_groups": 5,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.014999999984866008
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 251,
+      "closed_groups": 2,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 252,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 253,
+      "closed_groups": 2,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 254,
+      "closed_groups": 3,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 256,
+      "closed_groups": 25,
+      "tests": 181250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 278,
+      "closed_groups": 25,
+      "tests": 181250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 279,
+      "closed_groups": 11,
+      "tests": 6413,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 286,
+      "closed_groups": 10,
+      "tests": 4400,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 310,
+      "closed_groups": 11,
+      "tests": 6413,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 311,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.014999999984866008
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 342,
+      "closed_groups": 12,
+      "tests": 9072,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 343,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 350,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 374,
+      "closed_groups": 5,
+      "tests": 250,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 406,
+      "closed_groups": 16,
+      "tests": 30720,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 407,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 414,
+      "closed_groups": 8,
+      "tests": 1728,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 415,
+      "closed_groups": 4,
+      "tests": 96,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 438,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.01600000000325963
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 439,
+      "closed_groups": 4,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 446,
+      "closed_groups": 4,
+      "tests": 96,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 447,
+      "closed_groups": 2,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 470,
+      "closed_groups": 8,
+      "tests": 1792,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 471,
+      "closed_groups": 4,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 478,
+      "closed_groups": 4,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.014999999984866008
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 479,
+      "closed_groups": 2,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 502,
+      "closed_groups": 4,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.030999999988125637
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 503,
+      "closed_groups": 2,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.015000000013969839
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 510,
+      "closed_groups": 2,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.03200000000651926
+    },
+    {
+      "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+      "conditioner": 511,
+      "closed_groups": 1,
+      "tests": 0,
+      "minimum": "0",
+      "violations": [],
+      "complete": true,
+      "seconds": 0.014999999984866008
+    }
+  ]
+}

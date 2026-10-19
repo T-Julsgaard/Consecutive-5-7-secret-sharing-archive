@@ -1,0 +1,15 @@
+{
+  "description": "Exact integer Zhang--Yeung separation on the nine-variable 50/33 witness.\n\nUnlike the old original-eight-variable endpoint screen, this test allows the\nnew approximate common-part auxiliary in each of the four aggregates. Only\nthe stated unconditional (or fixed common conditioner) family is screened.\n",
+  "source": "robust_round5/entropy/exact_all_8.json",
+  "stage": 4,
+  "conditioner": 0,
+  "closed_groups": 261,
+  "tests": 2230349661,
+  "minimum": "0",
+  "violations": [],
+  "matus_parameters": "not screened in this run (ZY-only)",
+  "matus_minimum": null,
+  "matus_violations": [],
+  "complete": true,
+  "seconds": 47.484000000025844
+}
