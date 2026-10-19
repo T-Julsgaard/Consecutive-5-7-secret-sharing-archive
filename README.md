@@ -185,3 +185,21 @@ python research_sprint3/audit/audit_endpoint.py research_sprint3/reconstructed_m
 python research_sprint3/audit/audit_endpoint.py research_sprint3/reconstructed_m4.json --require-feasible
 python research_sprint3/audit/test_endpoint_audit.py
 ```
+
+## Nonlinear affine-support sprint, piece 4
+
+The proposed four-secret uniform-affine target in (F3^2)^7 is now proved
+impossible by exact conditional-entropy grid lifting and an existing
+Shannon certificate. A finite-field corollary excludes four-secret
+uniform-affine schemes below 8/5 over any common finite field. The
+unrestricted interval and stable manuscript are unchanged. This does not
+exclude general nonlinear laws or larger secret blocks.
+
+Proof and next-step scope: `notes/unrestricted_sprint_piece4.md`.
+Independent checks require only the standard library:
+
+```
+python research_sprint4/audit/check_rank_grid_lift.py
+python research_sprint4/theory/check_structure.py
+python robust_round6/unreduced/review_weighted_shannon.py
+```

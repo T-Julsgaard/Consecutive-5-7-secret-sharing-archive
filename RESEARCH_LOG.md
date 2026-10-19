@@ -473,3 +473,41 @@ Recommend a next bounded pivot to the affine-support target rather than
 continued numerical tuning of these same models. Additional entropy work
 needs an absent mathematical ingredient. No manuscript edits or pushes.
 Full checkpoint:notes/unrestricted_sprint_piece3.md. Stop here as requested.
+
+## Nonlinear affine-support sprint, piece 4: 19 October 2026
+
+User authorized the recommended nonlinear pivot as another bounded piece.
+Read target, exact verifier, fixed-encoder barriers and endpoint checkpoint.
+Planned a structured conditional-rank model rather than random subspaces.
+Before launching it, independent derivations found an exact obstruction:
+four uniform affine secret supports force averaged conditional coalition
+entropies into(1/4)Z in base3. Perfectness decomposes h=r+t*w. The Boolean
+access indicator contributes only−1,0,+1 to every elemental CMI. Negative
+coefficients force their grid slack to be>=3/2 since log_3(4)>5/4; raising
+the formal secret weight to3/2 preserves all Shannon rows. With singleton
+cap2, the existing weighted53-term pure-Shannon certificate yields8>=9.
+
+Thus the entire proposed four-secret/F3^2 target is impossible, not just
+a searched subfamily. Rank MILP was not launched. This does not require
+common affine directions, Ingleton, symmetry or equal full source ranks.
+The argument extends to conditional entropy grids without representability.
+An actual-alphabet corollary excludes four-secret uniform affine supports
+over any common finite field below8/5: weighted Shannon forces alphabet
+sizes8/9; all8 is excluded by50/33, all9 reduces toF3. This is not a
+block-length-uniform rate theorem.
+
+Independent proof audit and root reruns pass all1800elemental coefficient
+cases, exact power brackets,53-term weighted expansion and all7rotations.
+An auxiliary enumeration checks402local disjoint fiber configurations,
+preserving a counterexample to an overstrong common-parity-check assertion.
+A secondary two-secret linearization argument rejects scalar-field-share
+affine proposals; it gives no comparable vector-share rate obstruction.
+
+Bounded literature checks reviewed the 2013 polymatroid compatibility
+framework, Abbe–Spirkl's integral-entropy/almost-affine-code context and
+Csirmaz's distinction of entropic/AE/polymatroid complexities. No historical
+priority established. Stable paper unchanged, no pushes or new upper/lower
+bound. Main gap remains50/33to8/5. Four-secret searches must escape the
+conditional entropy grid;16-secret/F3^4 scaling is not excluded by this
+particular test but has no feasibility evidence. Full checkpoint:
+notes/unrestricted_sprint_piece4.md. Stop after this bounded piece.

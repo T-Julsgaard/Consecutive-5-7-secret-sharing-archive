@@ -284,3 +284,30 @@ relaxation points, not a claimed almost-entropic realization or scheme.
 An elementary bounded-subsequence argument distinguishes future closed
 endpoint-system infeasibility from finite-scheme nonattainment. Details:
 notes/unrestricted_sprint_piece3.md and notes/sprint3_face_audit.md.
+
+## Fourth focused piece: conditional entropy grid obstruction
+
+Bounded primary-source review on19October2026:
+
+- Martín, Padró and Yang, *Secret Sharing, Rank Inequalities and Information
+  Inequalities*, CRYPTO2013, Section3, Propositions2–3, state perfect-access
+  polymatroid compatibility criteria. This is prior framework, not a new
+  construction or an entropicity guarantee for the grid lift.
+  [Primary paper](https://www.iacr.org/archive/crypto2013/80420177/80420177.pdf).
+- Abbe and Spirkl, *Entropic matroids and their representation*,2019,
+  Sections1.2–1.3 and4, discuss integral entropies, secret-sharing matroids
+  and almost-affine codes. This provides context for the integrality
+  assumption; nonlinearity alone does not negate it.
+  [Authors' preprint](https://arxiv.org/abs/1909.12175).
+- Csirmaz, *Secret sharing and duality*, arXiv1909.13663v2, Section2.3,
+  distinguishes polymatroid, entropic and almost-entropic complexity.
+  Section4's rounding construction is a different operation; it is not
+  invoked to assert that the present promoted vector is entropic.
+  [Primary text](https://arxiv.org/html/1909.13663v2).
+
+The current target obstruction uses a direct conditional-entropy-grid
+lemma plus our existing exact53-term Shannon certificate. Focused searches
+did not establish historical novelty of the short lemma or this specific
+four-secret exclusion. No priority claim or unrestricted bound improvement
+is added to the manuscript. Scope, exact checkers and block-size limitation:
+notes/unrestricted_sprint_piece4.md and notes/sprint4_affine_entropy.md.

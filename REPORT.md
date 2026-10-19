@@ -435,3 +435,35 @@ the tested systems are feasible. Recommend the next bounded piece pivot
 to the nonlinear affine-support target, reserving further entropy work
 for a genuinely stronger premise. Full proof scope and reproduction:
 `notes/unrestricted_sprint_piece3.md`. Research stops at this checkpoint.
+
+## 12. Nonlinear affine-support sprint: target ruled out exactly
+
+The Sprint 2 target of four uniform affine supports in (F3^2)^7 is
+impossible, even allowing all four direction spaces and source dimensions
+to differ. Its averaged conditional coalition entropies lie on a 1/4 grid.
+A general grid-lifting lemma permits replacing secret entropy log_3(4) by
+3/2 while preserving every elemental Shannon inequality and perfect access
+equality. Singleton entropies stay at most two. The existing exact weighted
+Shannon certificate then requires 8>=9, a contradiction. No Ingleton or
+assumed entropicity of the lifted polymatroid is used.
+
+Independent finite audits check all 1,800 elemental coefficient cases,
+both exact logarithm brackets, and all 53 positive rational terms of the
+weighted certificate. An independently implemented review checks its
+seven rotations. No rank MILP or global subspace enumeration was needed.
+The proof also excludes four-secret uniform-affine schemes over any common
+finite field below 8/5, using actual alphabet powers and the already
+verified 50/33 theorem for the all-eight-symbol case.
+
+This is a precise construction-family obstruction, not an improvement of
+50/33<=c(5,7)<=8/5. It proves neither universal 8/5 optimality nor endpoint
+nonattainment at 50/33. General nonlinear distributions and finer-grid
+block constructions remain open; a 16-secret/F3^4 parameter scaling is not
+excluded by this particular rounding test, with no existence claim.
+
+Further construction work must identify a mechanism escaping the rejected
+conditional entropy grid before searching. Nonaffine supports alone do
+not suffice if they retain integral base-three conditional projection
+entropies. Full proof, independent audits, limitations and bounded primary-
+source context: `notes/unrestricted_sprint_piece4.md`. Manuscript unchanged;
+this bounded piece stops here. No historical-priority claim is made.
