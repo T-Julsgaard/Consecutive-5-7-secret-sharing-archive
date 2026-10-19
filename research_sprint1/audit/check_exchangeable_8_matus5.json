@@ -1,0 +1,14 @@
+{
+  "source": "research_sprint1/exchangeable_8_matus5.json",
+  "copies": 8,
+  "primal_rows": 26660,
+  "worst_violation": "0",
+  "worst_label": null,
+  "non_Shannon_rows": 28,
+  "minimum_added_slack": "0",
+  "dual_exact": true,
+  "dual_constant": "50/33",
+  "primal_exact": true,
+  "terminal_stationary": true,
+  "infinite_Shannon_count_extension": "h(T,k)=h(T,min(k,m-1)); all orbit Shannon and copy rows hold; no new non-Shannon instances asserted"
+}

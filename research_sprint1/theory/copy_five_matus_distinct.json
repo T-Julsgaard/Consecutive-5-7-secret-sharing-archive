@@ -1,0 +1,57 @@
+{
+  "source": "research_sprint1/exchangeable_8_matus5.json",
+  "source_families": "Kaced-Romashchenko1207.5742 Theorem2(iii)",
+  "complete": false,
+  "assignments": 57,
+  "negative_ingleton_contexts": 10,
+  "parameter_evaluations": 30,
+  "cuts": [
+    {
+      "family": 3,
+      "roles": [
+        2,
+        8,
+        16,
+        256,
+        512
+      ],
+      "original_conditioner": 69,
+      "extra_copy_conditioner_count": 1,
+      "k": 1,
+      "twice_k_slack": "-1/22",
+      "ingleton": "-1/44"
+    },
+    {
+      "family": 3,
+      "roles": [
+        2,
+        8,
+        16,
+        256,
+        512
+      ],
+      "original_conditioner": 69,
+      "extra_copy_conditioner_count": 1,
+      "k": 1,
+      "twice_k_slack": "-1/22",
+      "ingleton": "-1/44"
+    },
+    {
+      "family": 3,
+      "roles": [
+        2,
+        8,
+        16,
+        256,
+        512
+      ],
+      "original_conditioner": 69,
+      "extra_copy_conditioner_count": 1,
+      "k": 1,
+      "twice_k_slack": "-1/22",
+      "ingleton": "-1/44"
+    }
+  ],
+  "seconds": 0.015000000013969839,
+  "scope": "D=V1,E=V2; distinct original atomic A,B,C; all disjoint original conditioners and other-copy conditioner counts; every k>=1"
+}

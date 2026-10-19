@@ -1,0 +1,85 @@
+{
+  "source": "research_sprint1/exchangeable_8.json",
+  "verified_recorded_cuts": 27,
+  "minimum": "-2/33",
+  "example": {
+    "atoms": [
+      6,
+      8,
+      1,
+      0
+    ],
+    "conditioner_original": 20,
+    "conditioner_copies": 0,
+    "slack": "-2/33",
+    "entropy_expansion": [
+      {
+        "original_mask": 86,
+        "copy_count": 0,
+        "coefficient": 3,
+        "entropy": "64/11"
+      },
+      {
+        "original_mask": 22,
+        "copy_count": 1,
+        "coefficient": 3,
+        "entropy": "53/11"
+      },
+      {
+        "original_mask": 22,
+        "copy_count": 0,
+        "coefficient": -1,
+        "entropy": "50/11"
+      },
+      {
+        "original_mask": 86,
+        "copy_count": 1,
+        "coefficient": -4,
+        "entropy": "199/33"
+      },
+      {
+        "original_mask": 85,
+        "copy_count": 0,
+        "coefficient": 1,
+        "entropy": "64/11"
+      },
+      {
+        "original_mask": 21,
+        "copy_count": 1,
+        "coefficient": 1,
+        "entropy": "53/11"
+      },
+      {
+        "original_mask": 85,
+        "copy_count": 1,
+        "coefficient": -1,
+        "entropy": "197/33"
+      },
+      {
+        "original_mask": 23,
+        "copy_count": 0,
+        "coefficient": -1,
+        "entropy": "200/33"
+      },
+      {
+        "original_mask": 84,
+        "copy_count": 0,
+        "coefficient": -2,
+        "entropy": "50/11"
+      },
+      {
+        "original_mask": 20,
+        "copy_count": 1,
+        "coefficient": -2,
+        "entropy": "39/11"
+      },
+      {
+        "original_mask": 84,
+        "copy_count": 1,
+        "coefficient": 3,
+        "entropy": "157/33"
+      }
+    ]
+  },
+  "meaning": "This exact Shannon witness is not almost entropic. It does not improve the bound for all perfect schemes."
+}

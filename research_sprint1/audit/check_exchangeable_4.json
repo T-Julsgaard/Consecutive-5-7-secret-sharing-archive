@@ -1,0 +1,16 @@
+{
+  "source": "research_sprint1/audit/exchangeable_4_reconstructed.json",
+  "copies": 4,
+  "primal_rows": 14088,
+  "worst_violation": "3399/23077000",
+  "worst_label": [
+    "Ioo",
+    5,
+    7,
+    64,
+    4
+  ],
+  "dual_exact": true,
+  "dual_constant": "50/33",
+  "primal_exact": false
+}

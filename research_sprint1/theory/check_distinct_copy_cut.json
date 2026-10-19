@@ -1,0 +1,255 @@
+{
+  "source": "research_sprint1/exchangeable_8_matus5.json",
+  "valid_source": "https://arxiv.org/html/1207.5742 Theorem2(iii), k=1",
+  "roles": {
+    "A": 2,
+    "B": 8,
+    "C": 16,
+    "D": 256,
+    "E": 512,
+    "Z": 1093
+  },
+  "slack": "-1/44",
+  "terms": [
+    [
+      -1,
+      1103
+    ],
+    [
+      -2,
+      1109
+    ],
+    [
+      1,
+      1111
+    ],
+    [
+      1,
+      1117
+    ],
+    [
+      -2,
+      1349
+    ],
+    [
+      1,
+      1351
+    ],
+    [
+      1,
+      1357
+    ],
+    [
+      3,
+      1365
+    ],
+    [
+      -1,
+      1367
+    ],
+    [
+      -1,
+      1373
+    ],
+    [
+      -1,
+      1605
+    ],
+    [
+      2,
+      1621
+    ],
+    [
+      2,
+      1861
+    ],
+    [
+      -3,
+      1877
+    ]
+  ],
+  "component_values": {
+    "I(C;D|A)": "0",
+    "I(C;D|B)": "0",
+    "I(A;B)": "0",
+    "-I(C;D)": "1/44",
+    "I(C;D|E)": "0",
+    "I(C;E|D)": "0",
+    "I(D;E|C)": "0"
+  },
+  "entropy_values": {
+    "1111": "235/33",
+    "1351": "202/33",
+    "1367": "236/33",
+    "1117": "238/33",
+    "1357": "205/33",
+    "1373": "239/33",
+    "1103": "250/33",
+    "1109": "197/33",
+    "1349": "19/4",
+    "1365": "6",
+    "1621": "6",
+    "1861": "631/132",
+    "1605": "19/4",
+    "1877": "199/33"
+  },
+  "verified": true,
+  "qualification": "Cuts this fixed relaxation witness; main bound must be reoptimized, not improved by this check alone.",
+  "orbit_terms": [
+    [
+      -3,
+      69,
+      2
+    ],
+    [
+      2,
+      69,
+      3
+    ],
+    [
+      1,
+      71,
+      2
+    ],
+    [
+      1,
+      77,
+      2
+    ],
+    [
+      -1,
+      79,
+      1
+    ],
+    [
+      -2,
+      85,
+      1
+    ],
+    [
+      5,
+      85,
+      2
+    ],
+    [
+      -3,
+      85,
+      3
+    ],
+    [
+      1,
+      87,
+      1
+    ],
+    [
+      -1,
+      87,
+      2
+    ],
+    [
+      1,
+      93,
+      1
+    ],
+    [
+      -1,
+      93,
+      2
+    ]
+  ],
+  "zero_premise_audit": [
+    {
+      "source": "exchangeable_8.json",
+      "positive_CMI_values": [
+        [
+          "I(C;D|A)",
+          "1/132"
+        ],
+        [
+          "I(C;D|B)",
+          "0"
+        ],
+        [
+          "I(A;B)",
+          "0"
+        ],
+        [
+          "I(C;D|E)",
+          "0"
+        ],
+        [
+          "I(C;E|D)",
+          "0"
+        ],
+        [
+          "I(D;E|C)",
+          "0"
+        ]
+      ]
+    },
+    {
+      "source": "exchangeable_8_zy1.json",
+      "positive_CMI_values": [
+        [
+          "I(C;D|A)",
+          "2/18117"
+        ],
+        [
+          "I(C;D|B)",
+          "0"
+        ],
+        [
+          "I(A;B)",
+          "0"
+        ],
+        [
+          "I(C;D|E)",
+          "2/18117"
+        ],
+        [
+          "I(C;E|D)",
+          "2/18117"
+        ],
+        [
+          "I(D;E|C)",
+          "0"
+        ]
+      ]
+    },
+    {
+      "source": "exchangeable_8_matus5.json",
+      "positive_CMI_values": [
+        [
+          "I(C;D|A)",
+          "0"
+        ],
+        [
+          "I(C;D|B)",
+          "0"
+        ],
+        [
+          "I(A;B)",
+          "0"
+        ],
+        [
+          "I(C;D|E)",
+          "0"
+        ],
+        [
+          "I(C;E|D)",
+          "0"
+        ],
+        [
+          "I(D;E|C)",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "not_forced_by_Shannon_copy_equality_face": [
+    "I(C;D|A,Z)",
+    "I(C;D|E,Z)",
+    "I(C;E|D,Z)"
+  ],
+  "remaining_zero_premises": "Observed zero in these witnesses; no proof of universal entailment is claimed."
+}

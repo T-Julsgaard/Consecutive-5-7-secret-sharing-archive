@@ -1,0 +1,15 @@
+{
+  "verified": true,
+  "dual_terms": 24,
+  "simultaneous_stages": 4,
+  "original_symmetry": true,
+  "identity": "33*(h1-50/33)=(33/4)*sum(G_i)+J4+sum(D-D_i)+sum(i*D-e_i)",
+  "modulo": "J_(i+1)=I(B;C|A,W_i)",
+  "equality_conditions": [
+    "G_i=0 for i0..3",
+    "J4=0",
+    "D_i=D for i0..3",
+    "e_i=iD for i0..3"
+  ],
+  "scope": "Every valid joint source chain, not merely one saved primal."
+}

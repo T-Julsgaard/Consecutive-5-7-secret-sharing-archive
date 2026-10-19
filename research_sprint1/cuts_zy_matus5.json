@@ -1,0 +1,320 @@
+{
+  "description": "Exact conditioned atomic ZY screen on the new individual-copy profile.\n\nUses copy permutation orbits, covering every four DISTINCT atomic labels\nand every literal common conditioner without enumerating 2^(8+m) sets.\nThis is a fixed-witness screen, not a universal bound or realizability test.\n",
+  "source": "research_sprint1/exchangeable_8.json",
+  "copies": 8,
+  "tested_orbits": 532608,
+  "minimum": "-2/33",
+  "cuts": [
+    {
+      "atoms": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 3,
+      "slack": "-1/33"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 4,
+      "slack": "-1/22"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 5,
+      "slack": "-1/22"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 6,
+      "slack": "-1/22"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 7,
+      "slack": "-1/22"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 8,
+      "slack": "-1/22"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        6,
+        3
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 4,
+      "slack": "-1/198"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        6,
+        3
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 5,
+      "slack": "-1/33"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        6,
+        3
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 6,
+      "slack": "-1/33"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        6,
+        3
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 7,
+      "slack": "-1/33"
+    },
+    {
+      "atoms": [
+        0,
+        1,
+        6,
+        3
+      ],
+      "conditioner_original": 144,
+      "conditioner_copies": 8,
+      "slack": "-1/33"
+    },
+    {
+      "atoms": [
+        0,
+        4,
+        6,
+        3
+      ],
+      "conditioner_original": 130,
+      "conditioner_copies": 5,
+      "slack": "-1/198"
+    },
+    {
+      "atoms": [
+        0,
+        4,
+        6,
+        3
+      ],
+      "conditioner_original": 130,
+      "conditioner_copies": 6,
+      "slack": "-1/198"
+    },
+    {
+      "atoms": [
+        0,
+        4,
+        6,
+        3
+      ],
+      "conditioner_original": 130,
+      "conditioner_copies": 7,
+      "slack": "-1/198"
+    },
+    {
+      "atoms": [
+        0,
+        4,
+        6,
+        3
+      ],
+      "conditioner_original": 130,
+      "conditioner_copies": 8,
+      "slack": "-1/198"
+    },
+    {
+      "atoms": [
+        4,
+        7,
+        0,
+        5
+      ],
+      "conditioner_original": 66,
+      "conditioner_copies": 2,
+      "slack": "-1/66"
+    },
+    {
+      "atoms": [
+        4,
+        7,
+        0,
+        5
+      ],
+      "conditioner_original": 66,
+      "conditioner_copies": 3,
+      "slack": "-1/132"
+    },
+    {
+      "atoms": [
+        6,
+        8,
+        1,
+        0
+      ],
+      "conditioner_original": 20,
+      "conditioner_copies": 0,
+      "slack": "-2/33"
+    },
+    {
+      "atoms": [
+        8,
+        9,
+        1,
+        0
+      ],
+      "conditioner_original": 148,
+      "conditioner_copies": 0,
+      "slack": "-2/33"
+    },
+    {
+      "atoms": [
+        8,
+        9,
+        1,
+        0
+      ],
+      "conditioner_original": 28,
+      "conditioner_copies": 0,
+      "slack": "-2/33"
+    },
+    {
+      "atoms": [
+        8,
+        9,
+        1,
+        0
+      ],
+      "conditioner_original": 20,
+      "conditioner_copies": 0,
+      "slack": "-2/33"
+    },
+    {
+      "atoms": [
+        8,
+        9,
+        4,
+        5
+      ],
+      "conditioner_original": 200,
+      "conditioner_copies": 2,
+      "slack": "-1/66"
+    },
+    {
+      "atoms": [
+        8,
+        9,
+        5,
+        4
+      ],
+      "conditioner_original": 200,
+      "conditioner_copies": 2,
+      "slack": "-1/99"
+    },
+    {
+      "atoms": [
+        8,
+        9,
+        4,
+        6
+      ],
+      "conditioner_original": 168,
+      "conditioner_copies": 2,
+      "slack": "-1/198"
+    },
+    {
+      "atoms": [
+        8,
+        9,
+        4,
+        7
+      ],
+      "conditioner_original": 100,
+      "conditioner_copies": 2,
+      "slack": "-1/66"
+    },
+    {
+      "atoms": [
+        8,
+        9,
+        5,
+        7
+      ],
+      "conditioner_original": 86,
+      "conditioner_copies": 2,
+      "slack": "-1/198"
+    },
+    {
+      "atoms": [
+        8,
+        9,
+        5,
+        7
+      ],
+      "conditioner_original": 84,
+      "conditioner_copies": 2,
+      "slack": "-1/198"
+    },
+    {
+      "family": "i",
+      "atoms": [
+        1,
+        0,
+        6,
+        8,
+        9
+      ],
+      "conditioner_original": 20,
+      "conditioner_copies": 0,
+      "k": 2
+    }
+  ],
+  "seconds": 0.6089999999967404
+}

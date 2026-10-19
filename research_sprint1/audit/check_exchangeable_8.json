@@ -1,0 +1,12 @@
+{
+  "source": "research_sprint1/exchangeable_8.json",
+  "copies": 8,
+  "primal_rows": 26632,
+  "worst_violation": "0",
+  "worst_label": null,
+  "dual_exact": true,
+  "dual_constant": "50/33",
+  "primal_exact": true,
+  "terminal_stationary": true,
+  "infinite_count_extension": "h(T,k)=h(T,min(k,m-1)); all orbit Shannon and copy rows hold"
+}

@@ -1,0 +1,27 @@
+{
+  "source": "research_sprint1/exchangeable_8_zy1.json",
+  "source_families": "Kaced-Romashchenko1207.5742 Theorem2(i)-(iii)",
+  "complete": false,
+  "assignments": 2116,
+  "negative_ingleton_contexts": 259,
+  "parameter_evaluations": 2331,
+  "cuts": [
+    {
+      "family": 1,
+      "roles": [
+        2,
+        1,
+        64,
+        256,
+        512
+      ],
+      "original_conditioner": 20,
+      "extra_copy_conditioner_count": 0,
+      "k": 2,
+      "twice_k_slack": "-4/99",
+      "ingleton": "-10/99"
+    }
+  ],
+  "seconds": 0.7030000000086147,
+  "scope": "five distinct atomic roles, all disjoint literal original conditioners and allowed copy counts; every integer k>=1"
+}
