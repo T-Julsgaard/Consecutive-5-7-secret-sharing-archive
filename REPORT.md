@@ -114,6 +114,16 @@ family has left-group cardinality at least two. All have independent exact
 checks. More joint-copy cases are recorded in higher_entropy/ with precise
 scope; feasible polymatroids are not claimed to be distributions.
 
+The full **unsymmetrized** 3/2 Shannon face is now independently certified.
+All entropy coordinates are fixed except seven four-participant coalitions.
+Writing their deficits from 6 as z_i in a specified cyclic order, the entire
+face is z_i>=0 and z_i+z_(i+1)<=1/2. It has dimension seven and exactly 30
+vertices. Thus actual attainment forces every authorized five-tuple to be
+independent, every unauthorized five-tuple to have entropy 7H(S), and every
+six-tuple and the full tuple to have entropy 8H(S). These statements require
+no symmetry of the scheme. See notes/endpoint_face_round3.md and the exact
+standard-library checker endpoint_round3/check_face.py.
+
 At the linear 8/5 graph endpoint, a separately certified unique symmetric
 entropy vector forces strong actual-scheme consequences: all shares have
 rank 8d/5, global rank 18d/5, adjacent-pair rank 13d/5, and nonadjacent-pair rank 16d/5.

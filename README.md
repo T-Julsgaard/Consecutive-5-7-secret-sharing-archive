@@ -44,6 +44,7 @@ The original F_101 lift is independently regenerated with
 ```
 python entropy/check_certificate.py
 python entropy/check_extensions.py
+python endpoint_round3/check_face.py
 python entropy/check_ak.py entropy/ak_disjoint_uniform.json
 python entropy_round2/check_graph_face.py
 python graph/verify_ideal_barrier.py

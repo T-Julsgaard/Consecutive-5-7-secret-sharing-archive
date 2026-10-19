@@ -122,3 +122,17 @@ The previous small-field searches were limited, not evidence of a theorem.
 The tensor compression sufficient-family experiment found twelve source
 patterns but no candidates: every pattern was pruned by a vanishing required
 evaluation. This is not a general multiple-copy impossibility result.
+
+## Third session: the unrestricted endpoint without symmetry
+
+Hypothesis: the symmetric 3/2 entropy face may hide asymmetric endpoint
+freedom. Result: 34 full 127-coordinate LP certificates prove that all
+participant entropies are fixed except seven exceptional four-sets. Their
+deficits z_i from 6 satisfy precisely z_i>=0 and z_i+z_(i+1)<=1/2, in the
+order [43,45,53,85,86,90,106]. This is a seven-dimensional polytope with
+30 vertices: scaled independent sets of C7 and the all-1/4 point.
+An independent standard-library checker reconstructs authorization and all
+source inequalities, verifies primal/dual certificates, enumerates every
+vertex and checks the full projected system. A separate agent reviewed
+the proof and checker. This is a relaxation/attainment structure theorem,
+not a stronger uniform lower bound or a finite scheme.
