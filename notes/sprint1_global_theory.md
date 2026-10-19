@@ -240,4 +240,3 @@ at 50/33. The separate checker verifies all 26,661 labelled orbit rows and
 its exact primal/dual. Thus the violations above separate intermediate
 witnesses, not the entire endpoint face. The complete first-piece outcome
 is in `notes/unrestricted_sprint_piece1.md`.
-

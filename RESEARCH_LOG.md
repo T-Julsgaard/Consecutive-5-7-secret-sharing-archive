@@ -344,3 +344,49 @@ substantive work stopped immediately, and only verification/checkpointing
 of already completed work continued. Both new group results leave the
 unrestricted interval unchanged. The next run should preserve these family
 exclusions rather than repeating their searches.
+
+## Focused unrestricted sprint, piece 1: 19 October 2026
+
+The user explicitly lifted the old90% cutoff for this focused sprint,
+authorized remaining allowance plus credits, and asked for bounded pieces
+with a report after the first. Created stable/verified-frontier-2026-10-19
+at8871149 and switched to research/unrestricted-optimum-sprint. The reset
+heartbeat is paused so it cannot silently start another piece between
+reports. No push or PDF/manuscript edits.
+
+Reviewed the exact frontier, source lemmas, unsuccessful batches and method
+barriers. The planned multi-orientation chain review exposed a stronger
+valid premise: individual coordinate tightening of conditionally IID
+sources yields exchangeable reduced copies and genuinely nested cumulative
+auxiliaries, preserving all original spectators. The proof was independently
+audited against the primary Lemma5 and AE limits.
+
+Built the full orbit-compressed Shannon system on original subsets and
+source counts. The eight-copy exact primal/dual remains50/33, with identical
+terminal layers for all256originalcontexts. Independent verification proves
+the new stronger Shannon relaxation's optimum50/33 for every horizon>=3.
+The four-copy numerical primal rounded badly and is explicitly exact:false;
+it is not used in any theorem.
+
+Non-Shannon separation of new individual-copy profiles gave27ZY cuts,
+then one Matús(i) cut effectively four-variable under symmetry, then one
+Matús(iii) cut with distinct-copy joint terms. Each intermediate violation
+was checked exactly. Three reoptimizations still give50/33. Final certificate
+exchangeable_8_joint_matus5.json independently passes26,661 orbit rows and
+the rational primal/dual identity. No new uniform lower bound follows.
+
+A separate symbolic identity quantitatively characterizes equality losses
+at50/33. Critically checking observedzeroCMIs against earlier exactwitnesses
+shows several are not universally forced; no unsupported zero-premise
+contradiction was promoted.
+
+The nonlinear track checks the actualF17 encoder and proves all-blocklength
+limits for local zero-error compression, source reweighting retaining raw
+privacy, and isolated secret repacking. Simultaneous support/encoder
+redesign escapes these premises; no below8/5 construction was found.
+
+The piece ends with the unrestricted interval unchanged. Useful next work
+must address the whole entropy face with genuinely stronger constraints
+or coupled different copy bases, or a new nonlinear joint support. It must
+not merely lengthen the certified single-base Shannon model. Full scope
+and reproduction: notes/unrestricted_sprint_piece1.md.

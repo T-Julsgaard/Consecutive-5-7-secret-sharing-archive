@@ -330,3 +330,44 @@ Completed round-6 research remains local. The PDF has not been revised in
 this round; integrating the new restricted theorem into the manuscript is
 deferred until the next production pass. No new unrestricted optimality or
 historical-priority claim should be inserted into the paper.
+
+## 9. Focused unrestricted sprint: first piece
+
+The user redirected research toward closing the main gap and authorized
+remaining allowance plus credits beyond the earlier cutoff. The existing
+paper and verified results are preserved on
+`stable/verified-frontier-2026-10-19` at8871149. New work is on
+`research/unrestricted-optimum-sprint`; the PDF remains unchanged.
+
+This piece derived a stronger, universally valid source construction:
+individually tighten conditionally IID copies before aggregating them.
+The resulting copies are exchangeable functions of the copy base; their
+cumulative tuples are genuinely nested. The prior coordinate-tightening
+theorem supplies the AE premise, independently audited twice. A complete
+copy-count Shannon model nevertheless has exact optimum50/33 for every
+horizon>=3, proved by an independently checked stationary witness.
+Further lengthening this single-base Shannon construction is insufficient.
+
+The explicit witness violates valid non-Shannon inequalities. Three rounds
+of exact separation/reoptimization added27ZY rows and two Matús instances,
+including one involving distinct copies jointly. The FINAL eight-copy model
+still has exact optimum50/33. Its independent checker verifies26,661 rows
+and the exact primal and dual. Neither the witness nor the relaxation is
+claimed to represent a real scheme. A separate symbolic stability identity
+records what the entire50/33 equality face actually forces, distinguishing
+those facts from accidental zero CMIs in individual witnesses.
+
+The construction track rigorously excludes nonlinear local compression,
+raw-source reweighting, and isolated secret repacking of the existing F17
+code at arbitrary block length. These are broad fixed-encoder method
+barriers, not more group-family exclusions. Simultaneously changing source
+support and local encoders remains outside those arguments.
+
+No unrestricted bound improved and no nonlinear construction below8/5 was
+found. The next substantive targets are stronger information inequalities
+on the whole equality face or jointly tightened sources on different copy
+bases, and genuinely redesigned nonlinear supports. Full scope, checks,
+failed rational rounding, and reproduction commands are in
+`notes/unrestricted_sprint_piece1.md`. The first piece is checkpointed;
+continuation waits for the user's next-piece instruction, with the prior
+reset heartbeat paused to avoid automatic work between reports.

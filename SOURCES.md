@@ -238,3 +238,19 @@ but does not establish historical priority. The same qualification applies
 to the asymmetric formulation of the Shannon bound. Earlier failed naive
 S4 arguments remain recorded; they are superseded by the new proof, not
 retroactively treated as valid.
+
+## First focused unrestricted sprint
+
+Csirmaz2607.16773v1, SectionIV, Lemma5, explicitly preserves the almost-
+entropic cone under single-coordinate private-entropy tightening. The
+new source construction uses this prior map on individual conditionally
+IID copies; it does not attribute the nested/exchangeable specialization
+to the source's separate whole-aggregate Construction2. The direct
+coordinate argument and AE-limit audit are in notes/sprint1_chain_audit.md.
+
+Kaced--Romashchenko1207.5742v4, Theorem2 proof, equations(i)--(iii), supplies
+the non-Shannon Matús families tested here. The selected(i) instance reduces
+to four variables under copy exchangeability; the selected(iii) instance
+has joint terms involving two distinct copies. Both are prior inequalities.
+Their explicit violated substitutions and exact reoptimized50/33
+certificates do not establish a stronger unrestricted theorem or priority.

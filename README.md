@@ -128,3 +128,20 @@ corresponding notes. Passing a relaxation does not establish an entropic
 scheme. The older stationary joint witness now has an explicit ZY violation;
 its exact Shannon-only barrier remains valid. Its replacement after valid
 cuts still attains 50/33, so the universal bound has not improved this round.
+
+## Focused unrestricted sprint, piece 1
+
+The stable manuscript/results branch is `stable/verified-frontier-2026-10-19`
+at8871149. The separate research branch is `research/unrestricted-optimum-sprint`.
+The first bounded piece developed a stronger nested/exchangeable source
+extension and its exact model; all tested valid information cuts still leave
+50/33. It also rules out broad fixed-code nonlinear compression/reweighting
+routes at arbitrary block length. No unrestricted solution is claimed.
+
+See notes/unrestricted_sprint_piece1.md. Independent reproduction:
+
+```
+python research_sprint1/audit/check_exchangeable.py research_sprint1/exchangeable_8_joint_matus5.json
+python research_sprint1/theory/check_face_identity.py
+python research_sprint1/nonlinear/check_fixed_encoder.py
+```
