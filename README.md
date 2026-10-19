@@ -145,3 +145,24 @@ python research_sprint1/audit/check_exchangeable.py research_sprint1/exchangeabl
 python research_sprint1/theory/check_face_identity.py
 python research_sprint1/nonlinear/check_fixed_encoder.py
 ```
+
+## Focused unrestricted sprint, piece 2
+
+The second bounded piece forces the entire original entropy profile of
+a hypothetical 50/33 endpoint and derives additional cross-orientation
+constraints. It also gives exact counterexamples to unjustified
+cross-family copy equations. The coupled endpoint computation remains
+unresolved: numerical candidates fail exact rational verification, and
+timeouts prove neither feasibility nor infeasibility. A proposed nonlinear
+support target is unconstructed. The bounds and manuscript are unchanged.
+
+See `notes/unrestricted_sprint_piece2.md` for scope and discovery commands.
+Independent standard-library checks:
+
+```
+python research_sprint2/theory/original_face.py
+python research_sprint2/theory/check_cross_face.py
+python research_sprint2/audit/check_cross_context.py
+python research_sprint2/audit/check_coupled_profile.py research_sprint2/audit/F17_coupled_profile.json
+python research_sprint2/nonlinear/test_affine_switch.py
+```

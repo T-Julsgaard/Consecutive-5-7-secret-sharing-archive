@@ -254,3 +254,20 @@ to four variables under copy exchangeability; the selected(iii) instance
 has joint terms involving two distinct copies. Both are prior inequalities.
 Their explicit violated substitutions and exact reoptimized50/33
 certificates do not establish a stronger unrestricted theorem or priority.
+
+## Second focused unrestricted sprint
+
+The simultaneous source-family construction uses the same previously
+audited Csirmaz coordinate-tightening lemma, rather than a new external
+extension theorem. The endpoint profile, fourth-stage leakage, and
+cross-orientation consequences are derived from the existing 50/33
+certificate and elementary entropy chain rules/data processing. Their
+historical novelty has not been established. No additional literature
+priority claim or new unrestricted main bound follows from this piece.
+
+The coupled model conditions previously sourced unconditional
+Zhang–Yeung/Matús inequalities on other-family sources. It does not
+extend copy equations to those contexts; explicit scheme counterexamples
+show that shortcut is false. Exact checks, failed numerical endpoint
+profiles, and the unconstructed affine-support target are documented in
+notes/unrestricted_sprint_piece2.md.

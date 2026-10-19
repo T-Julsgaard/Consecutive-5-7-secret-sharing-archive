@@ -390,3 +390,46 @@ must address the whole entropy face with genuinely stronger constraints
 or coupled different copy bases, or a new nonlinear joint support. It must
 not merely lengthen the certified single-base Shannon model. Full scope
 and reproduction: notes/unrestricted_sprint_piece1.md.
+
+## Focused unrestricted sprint, piece 2: 19–20 October 2026
+
+Continued on the user's instruction, using credits beyond the earlier
+cutoff. Reviewed piece-1 certified barriers and preserved the stable
+manuscript branch. No push or manuscript edit.
+
+Exact elimination of the initial-source positive dual equations has rank
+17 and forces the full original 50/33 endpoint profile. Derived fourth-
+stage directional leakage equality, conditional additivity of four copies,
+and cross-orientation conditional independence with quantitative stability.
+Independent rational and symbolic checks pass. No contradiction follows.
+
+Simultaneous independently sampled/tightened source families are valid,
+but cross-family conditioned copy recurrences are false: exact F17 and
+dihedral counterexamples, plus a rational-noise counterexample reversing
+the sign, reject both one-sided shortcuts. A separate model audit found
+no flaw in the weaker justified coupled-source system.
+
+Tested orientations 0 and 3, whose forced base-overlap CMI is 1/33, using
+three copies per family: 3,530 variables, 55,870 distinct inequalities.
+The global 90-second and fixed-face 60-second simplex runs timed out.
+Two fixed-face interior-point variants returned approximate candidates,
+but neither rational reconstruction passed exact feasibility. The saved
+final candidate's first independent negative row is -1/162652748955730.
+This is not a certificate of infeasibility or a proven method barrier.
+An actual F17 extension passes the independent full-profile checker at
+8/5 (30,984 Shannon rows plus functionality and copy equations).
+
+Formulated four secret-dependent affine supports in (F3^2)^7 as a precise
+nonlinear target: equal private projections and disjoint authorized
+projections would yield log(9)/log(4)<8/5. No candidate or exhaustive
+search is claimed. The exact all-128-coalition checker passes a known
+valid F17 restriction and rejects deliberate support collisions. A
+common-inner-linear/nonlinear-outer-code shortcut cannot improve 8/5;
+this triage argument does not exclude differing affine directions.
+
+The bounds remain unchanged. Preserve the whole-face relations and
+counterexamples. The next substantive step is exact resolution of the
+coupled endpoint or a stronger valid information consequence, rather
+than more single-base Shannon layers. Full checkpoint:
+notes/unrestricted_sprint_piece2.md. Stop between pieces as requested;
+the reset heartbeat stays paused.

@@ -371,3 +371,32 @@ failed rational rounding, and reproduction commands are in
 `notes/unrestricted_sprint_piece1.md`. The first piece is checkpointed;
 continuation waits for the user's next-piece instruction, with the prior
 reset heartbeat paused to avoid automatic work between reports.
+
+## 10. Focused unrestricted sprint: second piece
+
+**The interval remains 50/33 <= c(5,7) <= 8/5.** No unrestricted
+optimality proof, improved bound, or below-8/5 nonlinear construction was
+established. The stable branch and manuscript remain unchanged.
+
+The whole endpoint face now has a forced original entropy profile: the
+positive dual equations at the initial source have rational rank 17 in
+the 17 original orbit coordinates. Further deductions fix fourth-stage
+directional leakage and give conditional independences between rotated
+source families, with a 33-epsilon quantitative bound near the endpoint.
+These are necessary structural conditions, not a contradiction.
+
+The simultaneous coupled-source model was audited. Exact counterexamples
+on the actual F17 scheme and an independent noise augmentation disprove
+both possible directions of a tempting cross-family copy replacement,
+including under original dihedral symmetry. The justified model retains
+only own-base recurrences. Its two-orientation, three-copy computation
+remains unresolved: bounded simplex runs timed out, and numerical
+interior-point candidates failed exact rational feasibility. No method
+barrier or new certificate is inferred from these outcomes.
+
+The nonlinear track formulated a specific support-switching target that,
+if constructed, would give ratio log(9)/log(4)<8/5. An exact all-coalition
+verifier is tested, but no satisfying supports or existence evidence were
+found. Full proofs, scope, failed numerical outputs, reproduction, and
+next steps are in `notes/unrestricted_sprint_piece2.md`. This bounded
+piece is checkpointed; the reset heartbeat remains paused between reports.
