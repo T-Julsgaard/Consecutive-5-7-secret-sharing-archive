@@ -1,0 +1,42 @@
+{
+  "verified": true,
+  "private_endpoint_completions": 14,
+  "independent_authorized_fives": 7,
+  "six_share_completion_equations": 7,
+  "covered_fours": 28,
+  "exceptional_fours": 7,
+  "entropy_endpoint_powers": {
+    "secret": 11,
+    "private_support": 78,
+    "full_support": 89
+  },
+  "alphabet_endpoint_powers": {
+    "secret": 33,
+    "share": 50,
+    "private_support": 234,
+    "full_support": 267
+  },
+  "normalized_entropy_control": [
+    {
+      "secret_bits": 16,
+      "missing_bits": 4,
+      "normalized_missing_entropy": "1/4",
+      "best_guess_success": "1/16"
+    },
+    {
+      "secret_bits": 256,
+      "missing_bits": 16,
+      "normalized_missing_entropy": "1/16",
+      "best_guess_success": "1/65536"
+    },
+    {
+      "secret_bits": 4096,
+      "missing_bits": 64,
+      "normalized_missing_entropy": "1/64",
+      "best_guess_success": "1/18446744073709551616"
+    }
+  ],
+  "parity_local_marginals_compatible": true,
+  "parity_global_gluing_impossible": true,
+  "scope": "Necessary finite endpoint conditions and controls only; no endpoint exclusion or infimum improvement"
+}
