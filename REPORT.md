@@ -96,7 +96,7 @@ seven labeled vertices. This is an exact result about a restricted construction
 family, not a lower bound for arbitrary or all linear schemes. Its mathematical
 novelty has not been established. A separate enumeration checks all 4012 labeled
 multipartite pieces, including forbidden consecutive edges, and 127 singleton-OR
-pieces. Each obeys 6*(a 2-a 1)+7*(a 3-a 1)<=8*cost, where a_j counts pair authorization
+pieces. Each obeys 6*(a2-a1)+7*(a3-a1)<=8*cost, where a_j counts pair authorization
 at distance j. An entropy lemma reduces every perfect ideal block's pair profile
 to such pieces without increasing cost. Summation proves the broader additive
 ideal (lambda,omega) decomposition optimum 13/8. See notes/graph.md and its separate
@@ -104,8 +104,10 @@ adversarial review notes/ideal_barrier_review.md for the precise scope.
 
 Exact certificates also obstruct two narrow compression operations on the
 particular baseline: proper local linear postprocessing alone, or a
-secret-injective source quotient alone retaining each full share image. They
-do not exclude combining the operations or finding a new arrangement.
+secret-injective source quotient alone retaining each full share image. The
+resumed research also rules out combining these operations on one baseline
+copy with the same secret subspace. New arrangements and general operations
+mixing vectorized copies remain outside the result.
 
 ## 3. Candidate arguments with gaps
 
@@ -123,8 +125,8 @@ known valid schemes, intentional privacy/reconstruction failures, vector partial
 leakage, and duality. Both baseline matrices pass all 128 exact rank checks.
 The Shannon, optimal-face, graph common-information 8/5 and 523 single-copy
 certificates all pass their independent exact checkers. Six specified published
-weighted blocks overF 101, with 720 embeddings each modulo rotation, cannot
-improve the dictionary objective. Seeded coordinate searches overF 2/F_3 include
+weighted blocks over F_101, with 720 embeddings each modulo rotation, cannot
+improve the dictionary objective. Seeded coordinate searches over F_2/F_3 include
 scalar and two-dimensional secrets; no improvement was found. Every saved
 best witness has an independent rank check. Exact field, dimension, rank cap,
 seed and restart scopes are recorded in notes/graph.md and graph/*search*.json.
@@ -172,3 +174,17 @@ secret among the copied variables or conditioner. All were numerically feasible
 at 3/2 in 125.5 seconds. No exact extension witnesses were extracted; this is
 bounded exploratory evidence. The earlier 154-case sequential-copy experiment
 and this joint-copy experiment are distinct.
+
+## Resumed research: combined compression obstruction
+
+The previously open combination of a source quotient and local compression is
+now excluded for one copy of the explicit F_23 baseline, preserving its secret
+subspace. The new certificate verifies that the five adjacent-pair share sums
+avoiding any chosen participant have zero intersection. The prior linear 8/5
+bound and cyclic concatenation force the total output rank to be at least 90,
+whereas the original total is 91. A reduction would therefore affect exactly
+one participant. Privacy of the five untouched pairs forces the quotient
+kernel to zero, after which the existing local projection-span obstruction
+rules out the last one-coordinate reduction. The full proof and limitations
+are in notes/baseline_round2.md. An independent exact checker verifies all
+finite-field prerequisites; no improved c(5,7) bound follows.

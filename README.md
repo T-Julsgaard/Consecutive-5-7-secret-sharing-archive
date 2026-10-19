@@ -62,3 +62,7 @@ are in notes/entropy.md and notes/graph.md; the full objective is OBJECTIVE.md.
 
 
 Check the final equality certificate with `python graph/optimal_cover_rigidity.py`.
+
+The resumed baseline compression theorem is checked with
+`python baseline_round2/check_joint_compression.py`; its proof is
+notes/baseline_round2.md.

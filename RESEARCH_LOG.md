@@ -58,8 +58,8 @@ and 127 singleton-ORpieces, and the classical pair-profile lemma handles larger
 minimal sets and nonlinear ideal blocks. Partial block-secret leakage and
 arbitrary correlated compositions remain outside this method barrier.
 
-Six specified published nonideal pieces overF 101 and bounded coordinate-ascent
-searches overF 2/F_3 found no improvement; see track notes for exact scopes.
+Six specified published nonideal pieces over F_101 and bounded coordinate-ascent
+searches over F_2/F_3 found no improvement; see track notes for exact scopes.
 The conjectural cyclic weighted linear-rank inequality remains unproved.
 An attempted baseline compression used a false all-pair-rank 26 guess:
 distance 2 rank is 25. The corrected narrow rigidity proof uses distance 3 rank 26.
@@ -86,3 +86,15 @@ equality is now classified by a separately reviewed exact certificate: exactly
 The edge equations have a rational left inverse and force normalized aggregate
 weights 1/4 and 1/8. See notes/optimal_cover_review.md. These are restricted-model
 results and do not close the unrestricted interval.
+
+## Second session after the 05:23 usage reset
+
+Hypothesis: the baseline might improve through simultaneously quotienting its
+source and compressing participant shares, even though neither operation alone
+works. Result: impossible for one fixed baseline copy with its secret subspace
+preserved. The seven relevant fivefold adjacent-share-sum intersections all
+have dimension zero. A rank-budget argument using the prior 8/5 linear bound
+reduces any putative improvement to exactly one lost share coordinate, which
+privacy and the earlier local projection-span certificate then exclude.
+Generator, exact independent checker, and proof are in baseline_round2/ and
+notes/baseline_round2.md. Multiple-copy mixing and new arrangements remain open.
