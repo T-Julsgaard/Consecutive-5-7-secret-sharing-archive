@@ -1,0 +1,12 @@
+{
+  "description": "Bounded cutting planes: conditioned atomic ZY on a joint AK chain.\n\nEvery added row is an unconditional valid information inequality (ZY\napplied conditionally on a literal aggregate). Only original participant\nentropies are symmetrized; no symmetry of auxiliary labels is assumed.\n",
+  "history": [
+    {
+      "iteration": 0,
+      "bound": "50/33",
+      "violations": 0,
+      "worst": null
+    }
+  ],
+  "seconds": 1.125
+}

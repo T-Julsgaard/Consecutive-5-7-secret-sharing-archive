@@ -222,45 +222,113 @@ promoting the unrestricted bound. Usage resumption scheduled 21:02 Copenhagen
 after the actual expected 21:00:21 reset. The revised 16-page PDF and source
 archive pass production/proof checks. All research remains local.
 
-+
-+## Round 5 resumption: broader class optimum and exact method barriers
-+
-+Read REPORT/OBJECTIVE/logs and verified clean Git state at17272ca. The actual
-+five-hour allowance had reset. Independently reran both50/33 arithmetic
-+checks and the direct-original CI8/5 certificate. The unrestricted interval
-+remains50/33 to8/5; no nonlinear construction or stronger numerical bound
-+was found in this round.
-+
-+The homomorphic/normal-subgroup optimum8/5 now has a complete parent-audited
-+proof in notes/homomorphic_optimum.md, including the broader1-CI scope and
-+explicit prior attribution. No nonlinear duality is used.
-+
-+New exact source entropy recurrences retain all32 individual contexts in
-+M55. An independently checked full joint six-stage stationary witness proves
-+that this fixed-target Shannon-chain relaxation cannot improve50/33 for
-+ANY chain length. A separate exact decomposition writes the selected witness
-+as28/33 of the old endpoint plus5/33 of the actual symmetrized F17 entropy
-+profile. Its auxiliary is equivalent toE22. Thus all homogeneous grouped
-+four-variable inequalities still pass, and seven simultaneously rotated
-+literalE auxiliaries satisfy every15-variable Shannon inequality and all
-+seven sharp k4/lambda1 bounds. Parent check reconstructs exact ranks and
-+checks860,160 elemental CMIs; this is a method barrier, not a scheme.
-+
-+Bounded searches included5,551 low-defect aggregate triples,4,997 exact-DM
-+zero-defect classes (numerical feasible outcomes only), exact parameter
-+families and copy extensions at both the selected and nontrivial time-chain
-+auxiliary profiles. Complete scope and proof/evidence distinctions are in
-+the round5 notes. Varying-target source recurrences were independently
-+derived and verified; the documented target sequences did not improve.
-+
-+A promising finite-alphabet spectral argument was correctly identified as
-+a prior Bogdanov--Guo--Komargodski2020 consequence, not promoted as new.
-+The narrower A4^m secret4/share>=12 obstruction was independently audited,
-+with an exact sharp two-participant example. A tempting S4 extension was
-+rejected by the transitiveC4 counterexample; the false premise is preserved.
-+
-+The manuscript now has17 pages, adding the homomorphic theorem and exact
-+method barrier with proofs and source attribution; the unrestricted claim
-+is unchanged. All17 current Poppler page renders were visually reviewed.
-+All changes remain local, with no publication or external messages.
-+
+
+## Round 5 resumption: broader class optimum and exact method barriers
+
+Read REPORT/OBJECTIVE/logs and verified clean Git state at17272ca. The actual
+five-hour allowance had reset. Independently reran both50/33 arithmetic
+checks and the direct-original CI8/5 certificate. The unrestricted interval
+remains50/33 to8/5; no nonlinear construction or stronger numerical bound
+was found in this round.
+
+The homomorphic/normal-subgroup optimum8/5 now has a complete parent-audited
+proof in notes/homomorphic_optimum.md, including the broader1-CI scope and
+explicit prior attribution. No nonlinear duality is used.
+
+New exact source entropy recurrences retain all32 individual contexts in
+M55. An independently checked full joint six-stage stationary witness proves
+that this fixed-target Shannon-chain relaxation cannot improve50/33 for
+ANY chain length. A separate exact decomposition writes the selected witness
+as28/33 of the old endpoint plus5/33 of the actual symmetrized F17 entropy
+profile. Its auxiliary is equivalent toE22. Thus all homogeneous grouped
+four-variable inequalities still pass, and seven simultaneously rotated
+literalE auxiliaries satisfy every15-variable Shannon inequality and all
+seven sharp k4/lambda1 bounds. Parent check reconstructs exact ranks and
+checks860,160 elemental CMIs; this is a method barrier, not a scheme.
+
+Bounded searches included5,551 low-defect aggregate triples,4,997 exact-DM
+zero-defect classes (numerical feasible outcomes only), exact parameter
+families and copy extensions at both the selected and nontrivial time-chain
+auxiliary profiles. Complete scope and proof/evidence distinctions are in
+the round5 notes. Varying-target source recurrences were independently
+derived and verified; the documented target sequences did not improve.
+
+A promising finite-alphabet spectral argument was correctly identified as
+a prior Bogdanov--Guo--Komargodski2020 consequence, not promoted as new.
+The narrower A4^m secret4/share>=12 obstruction was independently audited,
+with an exact sharp two-participant example. A tempting S4 extension was
+rejected by the transitiveC4 counterexample; the false premise is preserved.
+
+The manuscript now has17 pages, adding the homomorphic theorem and exact
+method barrier with proofs and source attribution; the unrestricted claim
+is unchanged. All17 current Poppler page renders were visually reviewed.
+All changes remain local, with no publication or external messages.
+
+## Round 6: full-S4-power obstruction and joint entropy separation
+
+Resumed from 88d3fc3 after reading the objective, reports and current usage.
+The unrestricted interval remains50/33 to8/5. The linear and homomorphic
+optima remain exactly8/5; no claimed solution of arbitrary schemes.
+
+The main new restricted theorem excludes EVERY uniform-coset scheme on
+the full ambient groupS4^m with secret sizefour and all shares smaller
+than twelve, for allm and allindex-four secret subgroups. Arbitrarily
+entangled participant subgroups are covered; proper ambient subgroups,
+larger secrets and nongroup schemes are outside the theorem.
+
+The decisive step was an unsymmetrized53-term Shannon certificate:
+2H(X_i)+H(X_(i+2))+H(X_(i+4))>=6H(S). Two separate symbolic implementations
+verify the exactsum and allrotations, without numerical tolerances or
+entropy-variable residue. It also gives the universal alphabet tradeoff
+min(q_i)*max(q_i)>=s^3. Hence secretfour/maxsharenine forces allshares
+eight/nine. In fullS4 powers these are the only remaining low subgroup
+indices. Their Goursat classification and explicitGF4 parity-information
+replacement contradict the proved linear optimum in the normal-secret
+case. The point-secret argument handles every nonnormalindex-four secret.
+Full proof and third review are in normal_S4_obstruction_round6.md and
+robust_normal_S4_review_round6.md. Priority remains unestablished.
+
+The earlier normal-secret investigation had isolated a difficult twisted
+D8-character share. Its tempting local representation does fail, and the
+counterexample remains recorded. The final Shannon step excludes its small
+index directly; no failed representation is used as a nonexistence proof.
+Furtherpoint/refinement simulations are preserved as intermediate history.
+
+Entropy progress: all six joint-stage auxiliaries expose166 exact-DM
+aggregate demands needing a nonliteral common part. One substitution gives
+an ordinary conditionedZY violation of−1/33, independently expanded into
+eleven entropy coordinates. Thus the prior stationary Shannon witness is
+notAE, while its exact Shannon-relaxation barrier theorem remains valid.
+Adding24 distinctvalidZY rows and reoptimizing still gives50/33. An
+independent checker verifies allShannon/source rows, all24ZY rows and all
+1,520,640 conditioned atomicZY substitutions. A complete groupedMatús
+family test within its four stated conditioner contexts also findsno cut.
+The sole remaining exact-DM demand led to a recursive robust extension
+withk16. Its new13-variable rational primal independently passes159,757
+Shannon rows and every source/extension identity, still at50/33. Numerical
+fixed-profile commonpart minima are discovery records without a separately
+verified optimality dual, not universal results.
+
+Separately retained unreduced copies plusAK reductions are exactly feasible
+for fullsource-symmetric fourstages and an eightcopy/final-only model.
+Fivefullstages timedout:unknown. Copying the entire outside-M block adds
+a valid independent copiedsecret and exchangestructure; its12-variable
+AK-coupled model is also exactly feasible. Originala cannot be exchanged
+with a fresh copy while keeping either outside spectatorb orS: their
+conditional mutual informations differ by at leastone secretunit.
+
+Independent core50/33 and original-CI8/5 checks were rerun successfully.
+All CPU was local and bounded; no paidcompute, remote publication orpush.
+The PDF was not edited this round. Next production pass should integrate
+the restricted theorem only after preserving its exact scope and qualified
+priority. Future research should target proper ambient subgroups/larger
+secret alphabets or genuinely stronger joint entropy extensions, avoiding
+the completed finite scans recorded in the round6 notes.
+
+Checkpoint: all eight core tests pass, and a fresh three-stage run after
+extending the model builder reproduces50/33 with an independently checked
+53-term exact dual. The separate50/33 universal certificate, original
+CI8/5 certificate, subgroup/port checks and recursive-model exact checker
+also pass. Local S4 theorem commit:1103bb6. Automatic resumption is now
+scheduled20October2026 at02:03Europe/Copenhagen, after the account's actual
+expected02:01:09 reset. Check actual usage again before resumed research.

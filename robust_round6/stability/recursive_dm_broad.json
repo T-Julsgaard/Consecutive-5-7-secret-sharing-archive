@@ -1,0 +1,11 @@
+{
+  "description": "Recursive exact Double Markov screens on a nontrivial source auxiliary.\n\nFixed nine-variable stage-one profile only. A new V is a common function\nof x,y and screens a from xy. Source profiles are NOT assumed almost entropic;\ninfeasibility is only a candidate, not a universal secret-sharing bound.\n",
+  "source": "robust_round5/entropy/exact_all_8.json",
+  "stage": 1,
+  "scale": 33,
+  "candidate_count": 0,
+  "tested": 0,
+  "seconds": 1.0929999999934807,
+  "records": [],
+  "violations": []
+}

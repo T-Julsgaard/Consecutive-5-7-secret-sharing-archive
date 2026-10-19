@@ -1,0 +1,170 @@
+{
+  "source": "robust_round6/root/joint_zy_4.json",
+  "group_count": 277,
+  "tested_pairs": 47906,
+  "conditioners": [
+    0,
+    22,
+    128,
+    1814
+  ],
+  "complete": true,
+  "records": [
+    {
+      "p": 82,
+      "q": 3862,
+      "z": 0,
+      "negative_ingleton_contexts": 18,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 82,
+      "q": 3990,
+      "z": 0,
+      "negative_ingleton_contexts": 18,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 84,
+      "q": 3862,
+      "z": 0,
+      "negative_ingleton_contexts": 8,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 84,
+      "q": 3990,
+      "z": 0,
+      "negative_ingleton_contexts": 8,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 86,
+      "q": 3862,
+      "z": 0,
+      "negative_ingleton_contexts": 30,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 86,
+      "q": 3990,
+      "z": 0,
+      "negative_ingleton_contexts": 30,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 342,
+      "q": 3862,
+      "z": 0,
+      "negative_ingleton_contexts": 31,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 342,
+      "q": 3990,
+      "z": 0,
+      "negative_ingleton_contexts": 31,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 854,
+      "q": 3862,
+      "z": 0,
+      "negative_ingleton_contexts": 32,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 854,
+      "q": 3990,
+      "z": 0,
+      "negative_ingleton_contexts": 32,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 1878,
+      "q": 3862,
+      "z": 0,
+      "negative_ingleton_contexts": 33,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 1878,
+      "q": 3990,
+      "z": 0,
+      "negative_ingleton_contexts": 33,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 86,
+      "q": 3862,
+      "z": 22,
+      "negative_ingleton_contexts": 9,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 86,
+      "q": 3990,
+      "z": 22,
+      "negative_ingleton_contexts": 9,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 342,
+      "q": 3862,
+      "z": 22,
+      "negative_ingleton_contexts": 10,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 342,
+      "q": 3990,
+      "z": 22,
+      "negative_ingleton_contexts": 10,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 854,
+      "q": 3862,
+      "z": 22,
+      "negative_ingleton_contexts": 11,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 854,
+      "q": 3990,
+      "z": 22,
+      "negative_ingleton_contexts": 11,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 1878,
+      "q": 3862,
+      "z": 22,
+      "negative_ingleton_contexts": 12,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 1878,
+      "q": 3990,
+      "z": 22,
+      "negative_ingleton_contexts": 12,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 1878,
+      "q": 3862,
+      "z": 1814,
+      "negative_ingleton_contexts": 3,
+      "minimum": "-1/33"
+    },
+    {
+      "p": 1878,
+      "q": 3990,
+      "z": 1814,
+      "negative_ingleton_contexts": 3,
+      "minimum": "-1/33"
+    }
+  ],
+  "cuts": [],
+  "seconds": 25.59299999999348
+}

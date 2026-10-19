@@ -89,17 +89,42 @@ The required closure-valid, spectator-preserving extension is proved in
 notes/universal_gap.md using the explicitly credited 2026 source construction.
 The source hypothesis is mathematical; it is not inferred from LP feasibility.
 
-+## Broader optimality and exact method limits
-+
-+The optimum8/5 also holds for all finite homomorphic schemes (including
-+nonabelian normal-subgroup schemes): see notes/homomorphic_optimum.md.
-+The fixed-target full-joint entropy chain has exact optimum50/33 for every
-+length>=3; notes/robust_entropy_round5.md proves this limit of that method.
-+These are distinct from the still-open unrestricted optimum.
-+
-+```
-+python entropy/check_extensions.py --ci robust_round4/nonlinear/original_ci_8_5.json
-+python robust_round5/entropy/check_joint_exact.py robust_round5/entropy/joint_exact_6_stationary.json
-+python robust_round5/root/check_convex_barrier.py
-+```
-+
+## Broader optimality and exact method limits
+
+The optimum8/5 also holds for all finite homomorphic schemes (including
+nonabelian normal-subgroup schemes): see notes/homomorphic_optimum.md.
+The fixed-target full-joint entropy chain has exact optimum50/33 for every
+length>=3; notes/robust_entropy_round5.md proves this limit of that method.
+These are distinct from the still-open unrestricted optimum.
+
+```
+python entropy/check_extensions.py --ci robust_round4/nonlinear/original_ci_8_5.json
+python robust_round5/entropy/check_joint_exact.py robust_round5/entropy/joint_exact_6_stationary.json
+python robust_round5/root/check_convex_barrier.py
+```
+
+## Asymmetric constraints and the full-S4-power obstruction
+
+The unrestricted interval remains 50/33 to 8/5. A separate theorem now
+excludes four-valued-secret uniform-coset schemes on the full group S4^m
+with every share smaller than twelve, for any m and any secret subgroup.
+See notes/normal_S4_obstruction_round6.md. This is a restricted nonlinear
+family, not all perfect schemes or arbitrary ambient subgroups of S4^m.
+
+The proof uses a universal asymmetric Shannon certificate. It also gives
+min(share alphabet size)*max(share alphabet size)>=secret alphabet size^3.
+See notes/weighted_entropy_tradeoff.md and run the separate exact checks:
+
+```
+python robust_round6/root/check_weighted_shannon.py
+python robust_round6/unreduced/review_weighted_shannon.py
+python robust_round6/nonlinear/normal_local_ports.py
+python robust_round6/nonlinear/check_S4_point.py
+python robust_round6/stability/audit_s4_obstruction.py
+```
+
+Round-6 joint-source and higher-variable experiments are documented in the
+corresponding notes. Passing a relaxation does not establish an entropic
+scheme. The older stationary joint witness now has an explicit ZY violation;
+its exact Shannon-only barrier remains valid. Its replacement after valid
+cuts still attains 50/33, so the universal bound has not improved this round.

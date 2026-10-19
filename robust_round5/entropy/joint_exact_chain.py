@@ -14,8 +14,8 @@ from scipy.optimize import linprog
 from scipy.sparse import coo_matrix
 from shannon import NONEMPTY,canonical,authorized
 
-def run(stages,output,stationary=False):
-    started=time.monotonic();total=8+stages;full=(1<<total)-1;all_aux=full^255
+def run(stages,output,stationary=False,additional_inequalities=(),auxiliary_dependencies=()):
+    started=time.monotonic();total=8+stages+len(auxiliary_dependencies);full=(1<<total)-1;all_aux=((1<<stages)-1)<<8
     def close(mask):
         while True:
             old=mask
@@ -23,6 +23,10 @@ def run(stages,output,stationary=False):
             if mask&all_aux:mask|=22
             if mask&55==55:mask|=all_aux
             if stationary and mask&((1<<(7+stages))|(1<<(6+stages))):mask|=(1<<(7+stages))|(1<<(6+stages))
+            for j,(determines,contained) in enumerate(auxiliary_dependencies):
+                bit=1<<(8+stages+j)
+                if mask&bit:mask|=contained
+                if mask&determines==determines:mask|=bit
             if mask==old:return mask
     known={}
     for mask in range(256):
@@ -61,6 +65,8 @@ def run(stages,output,stationary=False):
             if t&55!=t:continue
             terms=[(1,t|u),(-1,t|86|previous),(1,119),(-1,55)]
             add(terms,['exact+',stage,t],sign=1);add(terms,['exact-',stage,t],sign=-1)
+    for terms,label in additional_inequalities:
+        add(terms,label)
     rr=[];cc=[];vv=[];items=list(sources)
     for i,(row,b) in enumerate(items):
         for j,v in row:rr.append(i);cc.append(j);vv.append(float(v))
@@ -78,6 +84,10 @@ def run(stages,output,stationary=False):
     exact &= all(v>=(-1 if j==0 else 0) for j,v in enumerate(aty)) and sum(a*v for a,v in zip(b,y))==-x[0]
     data={'description':__doc__,'stages':stages,'stationary':stationary,'bound':str(x[0]),'exact':bool(exact),'free_auxiliary_sets':free,
         'primal':list(map(str,x)),'dual':[[labels[i],str(v)] for i,v in enumerate(y) if v],'elapsed':time.monotonic()-started}
+    if additional_inequalities:
+        data['additional_inequalities']=[{'terms':terms,'label':label}for terms,label in additional_inequalities]
+    if auxiliary_dependencies:
+        data['auxiliary_dependencies']=list(auxiliary_dependencies)
     Path(output).write_text(json.dumps(data,indent=2)+'\n');print('Jointchain',stages,x[0],float(x[0]),'exact',exact,'terms',len(data['dual']),flush=True)
     return data
 

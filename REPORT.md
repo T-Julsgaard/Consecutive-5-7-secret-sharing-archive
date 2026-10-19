@@ -258,5 +258,63 @@ Komargodski (2020), rather than a new bound. A separate proved restricted
 obstruction excludes ambient groups A4^m with secret size four and all shares
 smaller than twelve. The constant twelve is attained in a different,
 two-participant example. Neither assertion improves the unrestricted interval.
-An attempted S4^m extension was rejected with an explicit counterexample.
+An initial naive S4^m extension was rejected with an explicit counterexample;
+the more careful round-6 proof below now establishes that class obstruction.
 Full proofs and qualifications are in notes/robust_nonlinear_round5.md.
+
+## 8. Round 6: asymmetric entropy and a nonlinear class obstruction
+
+**New restricted theorem:** a perfect uniform-coset scheme on the full group
+S4^m, with four secret values, requires some share alphabet of size at least
+twelve. This holds for every m and every secret subgroup of index four,
+normal or nonnormal; participant subgroups may be arbitrarily entangled.
+Proper subgroups as ambient groups, other secret sizes and nongroup schemes
+are outside its scope. This excludes the nine-valued-share candidate with
+ratio log_4(9)<8/5, but does not change the unrestricted interval.
+
+The decisive new certificate is the unsymmetrized Shannon inequality
+
+    2 H(X_i)+H(X_(i+2))+H(X_(i+4)) >= 6 H(S).
+
+Its 53 positive rational terms are independently reconstructed by two
+standard-library checkers, including all rotations and a symbolic secret
+entropy. For arbitrary perfect schemes this gives the alphabet tradeoff
+min(q_i)*max(q_i)>=s^3. Thus secret size four and maximum share size nine
+force every share to have size eight or nine, even outside group schemes.
+See notes/weighted_entropy_tradeoff.md.
+
+For full S4 powers, subgroup indices below twelve can only be
+1,2,3,4,6,8,9. The weighted certificate removes all but eight/nine. A
+dimension-independent Goursat argument classifies the remaining subgroups.
+With a normal secret subgroup, their information about the coordinate
+parities admits an explicit GF4-linear replacement with two secret scalars
+and at most three share scalars. This contradicts linear optimality 8/5.
+The nonnormal secret reduces to a point action in one S4 factor and is
+excluded by the independently checked subgroup argument. Full proofs:
+notes/normal_S4_obstruction_round6.md and notes/robust_nonlinear_round6.md;
+third review: notes/robust_normal_S4_review_round6.md. Exact permutation and
+GF4 checks supplement, rather than replace, the proof for arbitrary m.
+Historical priority of this restricted application is unestablished.
+
+The entropy investigation also found an explicit Zhang--Yeung violation
+of -1/33 on the previous joint stationary witness. That witness is therefore
+not almost entropic, despite proving the exact Shannon-method barrier.
+Adding the 24 corresponding inequalities and reoptimizing still gives an
+exact feasible witness at 50/33. Its independently checked full Shannon
+system, source recurrences, all 24 added rows and 1,520,640 conditioned
+atomic ZY instances pass. A complete grouped Matús-family screen also
+finds no cut within its stated scope. A further recursive robust extension
+still gives 50/33; no stronger unrestricted bound is claimed.
+
+Retaining unreduced conditionally IID source copies alongside reductions
+is exactly feasible through four full symmetric stages, and through eight
+source copies when only the final reduction is retained. A five-stage full
+model timed out: unknown. A different full copied-spectator-block extension
+is also exactly feasible. These are polymatroid witnesses, not constructions
+or almost-entropicity claims. The round-6 notes record exact verification,
+finite coverage, and the remaining higher-variable frontier.
+
+Completed round-6 research remains local. The PDF has not been revised in
+this round; integrating the new restricted theorem into the manuscript is
+deferred until the next production pass. No new unrestricted optimality or
+historical-priority claim should be inserted into the paper.

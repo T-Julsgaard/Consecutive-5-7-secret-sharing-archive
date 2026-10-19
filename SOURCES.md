@@ -208,3 +208,33 @@ The A4^m class obstruction in notes/robust_nonlinear_round5.md is separate
 and narrower. A bounded primary-source search located no identical statement,
 but its historical priority is unestablished. Its group scope and rejected
 S4^m extension are explicit; no unrestricted optimality claim follows.
+
+## Round 6: conditional inequalities and S4 applications
+
+Kaced and Romashchenko, *Conditional Information Inequalities for Entropic
+and Almost Entropic Points*, IEEE TIT59(11),7149--7167 (2013),
+[arXiv:1207.5742v4](https://arxiv.org/html/1207.5742v4),
+DOI10.1109/TIT.2013.2274614: SectionIII-B, Theorem2 attributes the infinite
+unconditional families to Matús and proves their conditional consequences
+on the almost-entropic closure. The finite k=1 substitution used in round6
+is ordinary Zhang--Yeung, not a newly discovered inequality. Its explicit
+joint-Wi substitution cuts one saved Shannon witness but not every point
+at 50/33. See notes/robust_higher_entropy_round6.md.
+
+Markin, Thomas and Oggier, *On group violations of inequalities in five
+subgroups*, Advances in Mathematics of Communications10(4),871--893(2016),
+[DOI10.3934/amc.2016047](https://doi.org/10.3934/amc.2016047), and its Allerton
+2013 predecessor demonstrate that general S4 subgroup entropy tuples must
+not be silently identified with linear rank tuples. Our replacement in
+notes/normal_S4_obstruction_round6.md preserves the relevant parity-secret
+access information only, using a new alphabet; it asserts no equality of
+all original entropies.
+
+The full-S4^m four-valued-secret exclusion combines elementary Goursat and
+coset-action facts, a separately checked weighted Shannon inequality, the
+explicit GF4 local port and the already established linear optimum. A
+bounded primary-source search found no identical access-specific theorem,
+but does not establish historical priority. The same qualification applies
+to the asymmetric formulation of the Shannon bound. Earlier failed naive
+S4 arguments remain recorded; they are superseded by the new proof, not
+retroactively treated as valid.

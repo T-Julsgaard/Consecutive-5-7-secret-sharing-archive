@@ -1,0 +1,39 @@
+{
+  "description": "Bounded exact non-Shannon separation on JOINT source-stage marginals.\n\nRetains W1 and W2 from the full fourteen-variable stationary witness. The\nfour groups may overlap. A,B run over a finite selected dictionary involving\nthe source auxiliaries, while C,D run over every aggregate of the marginal.\nThis is a fixed-witness screen, not a universal lower-bound certificate.\n",
+  "source": "robust_round5/entropy/joint_exact_6_stationary.json",
+  "stages": [
+    1,
+    2
+  ],
+  "selected_labels": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    22,
+    23,
+    32,
+    54,
+    64,
+    86,
+    128,
+    278,
+    279,
+    286,
+    310,
+    342,
+    406,
+    790,
+    791,
+    798,
+    822,
+    823,
+    854,
+    918
+  ],
+  "all_aggregate_groups": 250,
+  "records": [],
+  "cuts": [],
+  "seconds": 0.26500000001396984
+}

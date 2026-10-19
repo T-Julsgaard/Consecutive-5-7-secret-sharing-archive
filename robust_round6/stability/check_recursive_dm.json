@@ -1,0 +1,13 @@
+{
+  "source": "robust_round5/entropy/exact_all_8.json",
+  "stage": 1,
+  "scale": 33,
+  "shannon_rows": 4617,
+  "distinct_functional_closures": 235,
+  "aggregate_triples": 6461325,
+  "zero_defect_triples": 179977,
+  "zero_defect_triples_involving_U": 27226,
+  "nontrivial_zero_defect_triples": 0,
+  "exact": true,
+  "seconds": 6.64100000000326
+}

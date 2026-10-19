@@ -1,0 +1,16 @@
+{
+  "source": "robust_round6\\root\\joint_recursive_robust_k16.json",
+  "exact_primal": true,
+  "variables": 13,
+  "shannon_rows": 159757,
+  "exact_recurrences": 128,
+  "ZY_rows": 24,
+  "k": 16,
+  "defect": "2/33",
+  "J": "8/33",
+  "residual": "2/33",
+  "leakage": "0",
+  "robust_integer_slack": "496/33",
+  "bound": "50/33",
+  "seconds": 0.45300000000861473
+}

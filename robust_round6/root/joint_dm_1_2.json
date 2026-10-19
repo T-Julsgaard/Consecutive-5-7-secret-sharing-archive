@@ -1,0 +1,13 @@
+{
+  "description": "Exact aggregate Double Markov saturation test on a joint-stage marginal.\n\nThis is a fixed rational polymatroid test, not an entropy-realizability claim.\nAll labels, all functional closures, and all unordered pair/target triples\nare considered. A zero defect with positive residual needs a genuinely new\ncommon part and is a candidate for a subsequent extension LP.\n",
+  "stages": [
+    1,
+    2
+  ],
+  "source": "robust_round5/entropy/joint_exact_6_stationary.json",
+  "closed_groups": 250,
+  "triples": 7781250,
+  "zero_defects": 206029,
+  "nontrivial": [],
+  "seconds": 1.4059999999881256
+}

@@ -1,0 +1,53 @@
+{
+  "description": "Exact-DM extension tests on genuinely joint multi-stage marginals.\n\nThe fixed source is a rational polymatroid, not assumed almost entropic.\nInfeasibility would reject this particular witness only. It would not by\nitself improve the universal bound. Functional and screening constraints\nare those of the almost-entropic Double Markov consequence at zero defect.\n",
+  "source": "robust_round6/root/joint_zy_4.json",
+  "stages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "x": 1822,
+  "y": 1878,
+  "a": 3862,
+  "e": 1814,
+  "scale": 33,
+  "defect": 0,
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "free": [
+    5910,
+    5911,
+    5942,
+    6038,
+    6039,
+    6070,
+    7958,
+    7959,
+    7990,
+    7991,
+    8086,
+    8087,
+    8118
+  ],
+  "minimum": 0.030303030303030304,
+  "exact": true,
+  "denominator": 1,
+  "numerators": [
+    171,
+    203,
+    203,
+    204,
+    236,
+    236,
+    174,
+    204,
+    204,
+    234,
+    207,
+    237,
+    237
+  ],
+  "exact_minimum": "1/33",
+  "seconds": 0.7809999999881256
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "ratio": "50/33",
+  "variables": 15,
+  "elemental_CMI_checks": 860160,
+  "AK_subset_identities": 224,
+  "auxiliaries": 7
+}

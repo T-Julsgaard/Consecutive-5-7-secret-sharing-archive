@@ -1,0 +1,24 @@
+{
+  "source": "robust_round6\\root\\joint_zy_4.json",
+  "scale": 33,
+  "exact_primal": true,
+  "shannon_rows": 67596,
+  "exact_recurrences": 128,
+  "declared_valid_ZY": 24,
+  "conditioned_atomic_tests": 1520640,
+  "conditioned_atomic_negative": [],
+  "closed_groups": 277,
+  "aggregate_DM_triples": 10588602,
+  "zero_defects": 261643,
+  "nontrivial": [
+    {
+      "x": 1822,
+      "y": 1878,
+      "a": 3862,
+      "E": 1814,
+      "residual": "1/33"
+    }
+  ],
+  "cuts": [],
+  "seconds": 13.937999999994645
+}

@@ -1,0 +1,118 @@
+{
+  "source": "robust_round5/entropy/joint_exact_6_stationary.json",
+  "inequality": "Zhang-Yeung, conditioned on F=(E22,W1,W2,W3)",
+  "conditioner_mask": 1814,
+  "groups_PQRS": [
+    2048,
+    64,
+    1,
+    32
+  ],
+  "unconditioned_aggregate_groups": [
+    3862,
+    1878,
+    1815,
+    32
+  ],
+  "entropy_coefficients": [
+    [
+      1815,
+      -1
+    ],
+    [
+      1847,
+      -1
+    ],
+    [
+      1878,
+      -2
+    ],
+    [
+      1879,
+      3
+    ],
+    [
+      1910,
+      1
+    ],
+    [
+      3862,
+      -2
+    ],
+    [
+      3863,
+      3
+    ],
+    [
+      3894,
+      1
+    ],
+    [
+      3926,
+      3
+    ],
+    [
+      3927,
+      -4
+    ],
+    [
+      3958,
+      -1
+    ]
+  ],
+  "entropy_values": [
+    [
+      1815,
+      "203/33"
+    ],
+    [
+      1847,
+      "78/11"
+    ],
+    [
+      1878,
+      "69/11"
+    ],
+    [
+      1879,
+      "79/11"
+    ],
+    [
+      1910,
+      "79/11"
+    ],
+    [
+      3862,
+      "58/11"
+    ],
+    [
+      3863,
+      "68/11"
+    ],
+    [
+      3894,
+      "68/11"
+    ],
+    [
+      3926,
+      "208/33"
+    ],
+    [
+      3927,
+      "238/33"
+    ],
+    [
+      3958,
+      "238/33"
+    ]
+  ],
+  "correction_CMIs": [
+    "0",
+    "0",
+    "0"
+  ],
+  "conditional_Ingleton": "-1/33",
+  "slack": "-1/33",
+  "exact": true,
+  "implication": "Saved fixed joint witness is not almost entropic; this alone is not a stronger universal c57 bound"
+}
