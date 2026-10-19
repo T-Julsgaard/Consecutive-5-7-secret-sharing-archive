@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "secret_dimension": 5,
+  "share_dimensions": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+  ],
+  "full_dimension": 48,
+  "ratio": "9/5",
+  "coalitions_checked": 128,
+  "authorized_five_independence": true,
+  "all_private_fibers_reversible": true,
+  "six_share_completeness": true,
+  "common_private_noise_dimension": 5,
+  "private_chain_invariant": "All five independent polynomial coefficients; private updates preserve them exactly.",
+  "private_chain_components": "17^5 copies of the original connected F17 private chain",
+  "scope": "Countercontrol for qualitative geometric arguments only; neither 50/33 endpoint nor a scheme below 8/5."
+}

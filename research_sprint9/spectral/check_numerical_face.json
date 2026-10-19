@@ -1,0 +1,58 @@
+{
+  "verified": true,
+  "normalization": "H(secret)=1; actual profiles dihedrally averaged",
+  "tuples": {
+    "E": 22,
+    "A": 86,
+    "B": 23,
+    "C": 54,
+    "M": 55
+  },
+  "profiles": {
+    "forced_50_33_face": {
+      "singleton": "50/33",
+      "exceptional_four": "64/11",
+      "exceptional_four_total_correlation": "8/33",
+      "full": "89/11",
+      "D": "2/33",
+      "J": "16/33",
+      "r": "3/11",
+      "J_over_D": "8",
+      "r_over_D": "9/2"
+    },
+    "cyclic_5_7_8_5.json": {
+      "singleton": "8/5",
+      "exceptional_four": "31/5",
+      "exceptional_four_total_correlation": "1/5",
+      "full": "43/5",
+      "D": "2/5",
+      "J": "2/5",
+      "r": "2/5",
+      "J_over_D": "1",
+      "r_over_D": "1"
+    },
+    "cyclic_5_7_8_5_F101.json": {
+      "singleton": "8/5",
+      "exceptional_four": "31/5",
+      "exceptional_four_total_correlation": "1/5",
+      "full": "43/5",
+      "D": "2/5",
+      "J": "2/5",
+      "r": "2/5",
+      "J_over_D": "1",
+      "r_over_D": "1"
+    },
+    "cyclic_5_7_13_8.json": {
+      "singleton": "13/8",
+      "exceptional_four": "25/4",
+      "exceptional_four_total_correlation": "1/4",
+      "full": "35/4",
+      "D": "3/8",
+      "J": "3/8",
+      "r": "3/8",
+      "J_over_D": "1",
+      "r_over_D": "1"
+    }
+  },
+  "scope": "Comparison of forced endpoint and known constructions only. No universal r/D or J/D inequality is asserted."
+}
