@@ -1,0 +1,78 @@
+{
+  "verified": true,
+  "controls": [
+    {
+      "k": 1,
+      "noise_alphabet": 3,
+      "noise_entropy_bits": "3/2",
+      "distance_from_uniform_noise": "1/6",
+      "actual_F17_k_squared_blocks_ratio_overhead_upper": "1/10"
+    },
+    {
+      "k": 2,
+      "noise_alphabet": 5,
+      "noise_entropy_bits": "2",
+      "distance_from_uniform_noise": "3/10",
+      "actual_F17_k_squared_blocks_ratio_overhead_upper": "3/80"
+    },
+    {
+      "k": 3,
+      "noise_alphabet": 9,
+      "noise_entropy_bits": "5/2",
+      "distance_from_uniform_noise": "7/18",
+      "actual_F17_k_squared_blocks_ratio_overhead_upper": "1/45"
+    },
+    {
+      "k": 4,
+      "noise_alphabet": 17,
+      "noise_entropy_bits": "3",
+      "distance_from_uniform_noise": "15/34",
+      "actual_F17_k_squared_blocks_ratio_overhead_upper": "1/64"
+    },
+    {
+      "k": 5,
+      "noise_alphabet": 33,
+      "noise_entropy_bits": "7/2",
+      "distance_from_uniform_noise": "31/66",
+      "actual_F17_k_squared_blocks_ratio_overhead_upper": "3/250"
+    },
+    {
+      "k": 6,
+      "noise_alphabet": 65,
+      "noise_entropy_bits": "4",
+      "distance_from_uniform_noise": "63/130",
+      "actual_F17_k_squared_blocks_ratio_overhead_upper": "7/720"
+    },
+    {
+      "k": 7,
+      "noise_alphabet": 129,
+      "noise_entropy_bits": "9/2",
+      "distance_from_uniform_noise": "127/258",
+      "actual_F17_k_squared_blocks_ratio_overhead_upper": "2/245"
+    },
+    {
+      "k": 8,
+      "noise_alphabet": 257,
+      "noise_entropy_bits": "5",
+      "distance_from_uniform_noise": "255/514",
+      "actual_F17_k_squared_blocks_ratio_overhead_upper": "9/1280"
+    },
+    {
+      "k": 9,
+      "noise_alphabet": 513,
+      "noise_entropy_bits": "11/2",
+      "distance_from_uniform_noise": "511/1026",
+      "actual_F17_k_squared_blocks_ratio_overhead_upper": "1/162"
+    },
+    {
+      "k": 10,
+      "noise_alphabet": 1025,
+      "noise_entropy_bits": "6",
+      "distance_from_uniform_noise": "1023/2050",
+      "actual_F17_k_squared_blocks_ratio_overhead_upper": "11/2000"
+    }
+  ],
+  "general_transformation": "Append independent W_k to one share; privacy and recovery remain exact.",
+  "scope": "Actual perfect cyclic schemes approaching8/5 follow from verified F17 tensor blocks; approaching50/33 is a conditional statement only.",
+  "caution": "Does not rule out removing padding or finding an equivalent uniform scheme."
+}

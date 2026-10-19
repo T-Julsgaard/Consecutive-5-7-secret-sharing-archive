@@ -1,0 +1,56 @@
+{
+  "verified": true,
+  "scope": "Exact recovery; dihedral entropy average; arbitrary private leakage",
+  "source_budget": "G0 <= 4*(delta-R)",
+  "R": {
+    "privacy:1": "37/33",
+    "privacy:9": "-4/33",
+    "privacy:11": "14/33",
+    "privacy:15": "-13/33",
+    "privacy:19": "5/22",
+    "privacy:21": "5/22",
+    "privacy:23": "-53/66",
+    "privacy:27": "-5/66",
+    "privacy:47": "-4/11",
+    "privacy:55": "-25/33"
+  },
+  "full_entropy_remainder_T": {
+    "privacy:1": "-6",
+    "privacy:11": "-1",
+    "privacy:15": "1",
+    "privacy:21": "-1",
+    "privacy:23": "3"
+  },
+  "lower": "Hfull >= (89/11)HS - 18 delta + lower_privacy_correction",
+  "upper": "Hfull <= (89/11)HS + 39 delta + upper_privacy_correction",
+  "lower_privacy_correction": {
+    "privacy:1": "230/11",
+    "privacy:9": "-32/11",
+    "privacy:11": "101/11",
+    "privacy:15": "-93/11",
+    "privacy:19": "60/11",
+    "privacy:21": "49/11",
+    "privacy:23": "-179/11",
+    "privacy:27": "-20/11",
+    "privacy:47": "-96/11",
+    "privacy:55": "-200/11"
+  },
+  "upper_privacy_correction": {
+    "privacy:1": "-43",
+    "privacy:9": "4",
+    "privacy:11": "-15",
+    "privacy:15": "14",
+    "privacy:19": "-15/2",
+    "privacy:21": "-17/2",
+    "privacy:23": "59/2",
+    "privacy:27": "5/2",
+    "privacy:47": "12",
+    "privacy:55": "25"
+  },
+  "negative_lower_total": "620/11",
+  "positive_upper_total": "87",
+  "approximate_common_information_constant": "620/11",
+  "secret_information_coefficient": "21",
+  "conclusion": "I(X_P;Z)+18 average_i I(X_i;Z)+21 I(S;Z) <=57 delta + (620/11) max_private_U H(Z|X_U)",
+  "caveat": "If Z is a function of all shares, the first left-hand term is H(Z); no endpoint exclusion."
+}

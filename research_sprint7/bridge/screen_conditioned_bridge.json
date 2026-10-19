@@ -1,0 +1,45 @@
+{
+  "complete": true,
+  "verified_arithmetic": true,
+  "source": "research_sprint5/adaptive_s3_4_2_cuts_exact.json",
+  "cases": 3840,
+  "aggregate_coverage": "All literal aggregates modulo declared within-family copy exchangeability",
+  "common_denominator": "58989212521094492736",
+  "records": {
+    "conditioned_source_budget": {
+      "minimum": {
+        "Z_original": 0,
+        "V_count": 0,
+        "W_count": 0,
+        "Z_mask": 0,
+        "slack": "0"
+      },
+      "negative_count": 0,
+      "examples": []
+    },
+    "conditioned_full_lower": {
+      "minimum": {
+        "Z_original": 0,
+        "V_count": 0,
+        "W_count": 0,
+        "Z_mask": 0,
+        "slack": "0"
+      },
+      "negative_count": 0,
+      "examples": []
+    },
+    "approximate_common_information": {
+      "minimum": {
+        "Z_original": 0,
+        "V_count": 0,
+        "W_count": 0,
+        "Z_mask": 0,
+        "slack": "0"
+      },
+      "negative_count": 0,
+      "examples": []
+    }
+  },
+  "seconds": 0.6560000000172295,
+  "scope": "Necessary closed inequalities; no almost-entropic realization or endpoint infeasibility claim."
+}
