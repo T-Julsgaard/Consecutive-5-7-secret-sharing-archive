@@ -1,0 +1,62 @@
+"""Audit the final PDF and assemble the local reproducibility package."""
+from pathlib import Path
+import hashlib,json,subprocess,zipfile
+import pdfplumber
+from pypdf import PdfReader
+
+ROOT=Path(__file__).resolve().parents[1];HERE=Path(__file__).parent
+OUT=ROOT/'output/pdf';PDF=OUT/'cyclic_secret_sharing_paper.pdf'
+
+def main():
+    pages=pdfplumber.open(PDF);texts=[p.extract_text() or '' for p in pages.pages]
+    assert len(pages.pages)==12
+    assert all(text and '\x00' not in text and '\ufffd' not in text for text in texts)
+    outside=[]
+    for i,p in enumerate(pages.pages):
+        assert (p.width,p.height)==(612,792)
+        outside += [(i+1,c['text']) for c in p.chars if c['x0']<107 or c['x1']>505 or c['top']<60 or c['bottom']>762]
+    assert not outside,outside
+    joined='\n'.join(texts)
+    for s in ('Figure 1.','Figure 2.','Figure 3.','Table 1.','Table 2.','Theorem 1.','Theorem 2.','AI assistance and manuscript status','References'):
+        assert s in joined,s
+    assert 'do not constitute independent human peer review' in ' '.join(joined.split())
+    reader=PdfReader(PDF);fonts={};links=0
+    for page in reader.pages:
+        for font in page['/Resources'].get('/Font',{}).values():
+            f=font.get_object();name=str(f.get('/BaseFont'))
+            if '/FontDescriptor' in f:
+                desc=f['/FontDescriptor'].get_object();fonts[name]=any(k in desc for k in ('/FontFile','/FontFile2','/FontFile3'))
+        links+=sum(a.get_object().get('/Subtype')=='/Link' for a in page.get('/Annots',[]))
+    assert fonts and all(fonts.values()) and any('TimesNewRoman' in f for f in fonts)
+    assert links>=4
+    proofchecks=[
+        ['endpoint_round3/check_face.py'],
+        ['endpoint_round3/check_dm.py','higher_entropy_round3/dm_single_farkas.json'],
+        ['verify_scheme.py','constructions/cyclic_5_7_8_5.json'],
+        ['-m','unittest','discover','-s','tests','-v']]
+    import sys
+    logs=[]
+    for args in proofchecks:
+        result=subprocess.run([sys.executable]+args,cwd=ROOT,text=True,encoding='utf-8',capture_output=True,check=True)
+        logs.append({'command':'python '+' '.join(args),'exit_code':result.returncode,'output':result.stdout+result.stderr})
+    audit={'pages':12,'page_size':'US Letter','body_font':'Times New Roman 10 pt','math_symbol_fallback':'Cambria Math, four glyphs absent from Times New Roman',
+        'embedded_fonts':fonts,'external_reference_links':links,'missing_glyph_or_replacement_characters':False,'characters_outside_body_column':0,
+        'visual_review':'All twelve rendered pages reviewed; three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.',
+        'proof_checks':logs,'research_base_commit':'fc25cebd891538909a988a343dbf5bb417685696'}
+    (HERE/'production_checks.json').write_text(json.dumps(audit,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+    tracked=subprocess.check_output(['git','ls-files'],cwd=ROOT,text=True).splitlines()
+    files={ROOT/p for p in tracked if (ROOT/p).is_file() and not p.startswith('output/')}
+    files.update(p for p in HERE.rglob('*') if p.is_file() and '__pycache__' not in p.parts)
+    files.add(PDF)
+    files={p for p in files if p.name!='MANIFEST.json'}
+    manifest={'research_base_commit':audit['research_base_commit'],'files':{p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(files)}}
+    manifest_path=HERE/'MANIFEST.json';manifest_path.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8');files.add(manifest_path)
+    target=OUT/'cyclic_secret_sharing_source.zip'
+    with zipfile.ZipFile(target,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+        for p in sorted(files):z.write(p,p.relative_to(ROOT))
+    with zipfile.ZipFile(target) as z:
+        assert z.testzip() is None
+        for name,digest in manifest['files'].items():assert hashlib.sha256(z.read(name)).hexdigest()==digest
+    print(json.dumps({'pdf':str(PDF),'source_package':str(target),'included_files':len(files),'package_bytes':target.stat().st_size,'proof_checks':'passed','layout_checks':'passed'},indent=2))
+
+if __name__=='__main__':main()

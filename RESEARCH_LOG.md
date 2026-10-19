@@ -172,3 +172,19 @@ its almost-entropic status remains open.
 Usage checkpoint: the five-hour reset is 2026-10-19 19:20:55 Europe/Copenhagen.
 The resumption heartbeat is scheduled for 19:22 and records the new
 nonattainment theorem, the unchanged infimum bounds, and retired searches.
+
+## Illustrated manuscript and authorized GitHub delivery
+
+At the author's request, the verified results were written as a 12-page paper
+matching the supplied earlier paper's Times New Roman typography and single-column
+formatting. Three vector figures explain the access structure and bounds,
+fourteen-atom construction, and cyclic entropy contradiction. The manuscript
+contains complete arguments, exact-certificate details, references and an explicit
+AI assistance disclosure. Two separate AI-assisted mathematical reviews and
+visual page checks were completed; no human peer review is claimed.
+
+Editable sources, figure sources, proof programs and certificates accompany
+the PDF and ZIP snapshot in output/pdf/. The author explicitly authorized
+creating a GitHub repository and uploading the finished paper. This supersedes
+the earlier no-push restriction for this delivery; it does not authorize
+automatic pushing of subsequent research. The repository is private by default.

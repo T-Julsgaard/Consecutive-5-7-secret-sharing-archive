@@ -1,0 +1,39 @@
+{
+  "pages": 12,
+  "page_size": "US Letter",
+  "body_font": "Times New Roman 10 pt",
+  "math_symbol_fallback": "Cambria Math, four glyphs absent from Times New Roman",
+  "embedded_fonts": {
+    "/AAAAAA+TimesNewRomanPSMT": true,
+    "/AAAAAA+TimesNewRomanPS-BoldMT": true,
+    "/AAAAAA+TimesNewRomanPS-ItalicMT": true,
+    "/AAAAAA+CambriaMath-1": true
+  },
+  "external_reference_links": 4,
+  "missing_glyph_or_replacement_characters": false,
+  "characters_outside_body_column": 0,
+  "visual_review": "All twelve rendered pages reviewed; three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.",
+  "proof_checks": [
+    {
+      "command": "python endpoint_round3/check_face.py",
+      "exit_code": 0,
+      "output": "PASS: 34 exact unsymmetrized coordinate certificates; seven-dimensional endpoint face; all 30 vertices.\nThe face is a scaled fractional stable-set polytope of C7, not a realizability certificate.\n"
+    },
+    {
+      "command": "python endpoint_round3/check_dm.py higher_entropy_round3/dm_single_farkas.json",
+      "exit_code": 0,
+      "output": "PASS: 6 exact source terms give nonnegative left side <= -1.\nThis excludes finite attainment at 3/2, subject to the stated endpoint and Double-Markov premises; it does not separate the infimum.\nPASS: no symmetry or joint auxiliary assumptions: seven separate rotated identities sum nonnegative CMIs to -7.\n"
+    },
+    {
+      "command": "python verify_scheme.py constructions/cyclic_5_7_8_5.json",
+      "exit_code": 0,
+      "output": "{\"name\": \"Cyclic(5,7), explicit8/5 over F17 via component lift and code duality\", \"valid\": true, \"field\": 17, \"secret_dim\": 5, \"random_dim\": 38, \"share_lengths\": [8, 8, 8, 8, 8, 8, 8], \"share_ranks\": [8, 8, 8, 8, 8, 8, 8], \"ratio\": \"8/5\", \"coalitions_checked\": 128, \"failures\": []}\n"
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.004s\n\nOK\n"
+    }
+  ],
+  "research_base_commit": "fc25cebd891538909a988a343dbf5bb417685696"
+}

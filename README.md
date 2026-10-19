@@ -1,5 +1,12 @@
 # Cyclic-consecutive secret sharing: verified 8/5 upper bound
 
+**[Read the illustrated paper](output/pdf/cyclic_secret_sharing_paper.pdf)**
+or **[download the reproducibility package](output/pdf/cyclic_secret_sharing_source.zip)**.
+The manuscript has 12 pages, three vector figures, complete arguments and
+an AI assistance disclosure. [Editable text](paper/manuscript.md),
+[production instructions](paper/README.md), matrices and exact certificates
+are included in this repository.
+
 There are seven participants 0,...,6 modulo 7. A coalition is authorized iff it
 contains five cyclically consecutive participants. Equivalently its minimal
 authorized coalitions are the complements of adjacent pairs. The objective
@@ -10,7 +17,10 @@ No finite perfect scheme attains 3/2; the unrestricted infimum remains open.
 The main scheme over F_17 has secret dimension 5, randomness 38, and eight field
 elements per participant. REPORT.md leads with the result and its limitations;
 SOURCES.md and the track notes contain proofs, prior art and unsuccessful work.
-No remote publication is authorized.
+This repository is shared privately on GitHub at the author's request.
+The manuscript is for author review and has not undergone independent human
+peer review or journal submission. Earlier research notes record their status
+at the time they were written.
 
 ## Reproduce the main result
 
@@ -61,7 +71,8 @@ constructions/cyclic_5_7_13_8.json. NumPy/SciPy are needed only for exploratory
 searches and large scans, not the main construction or its exact verification.
 Search scopes and commands are documented in notes/entropy.md,
 notes/entropy_round2.md, notes/graph.md and notes/higher_entropy.md. The complete
-original objective is preserved in OBJECTIVE.md. All commits remain local.
+original objective is preserved in OBJECTIVE.md. The author authorized the
+initial GitHub upload of the paper and its supporting research package.
 
 The nonattainment check uses the prior Double Markov lemma, not a generic
 common-information assumption. Its six exact source terms imply an impossible
