@@ -1,0 +1,34 @@
+{
+  "description": "Exact full one-step AK compliance of the fixed3/2 polymatroid via all flat pairs",
+  "flat_reduction_source": "Bamiloshin--Farras2025 Theorem4.1,doi:10.1007/s10801-025-01462-y",
+  "flats": 220,
+  "ordered_flat_pairs": 48400,
+  "classification": {
+    "modular": 19000,
+    "singleton_left_nonmodular": 273,
+    "disjoint_nonmodular": 3171,
+    "overlapping_nonmodular": 25956
+  },
+  "old_disjoint_orbits": 435,
+  "new_overlapping_orbits": 1937,
+  "base": [
+    "3/2",
+    "3",
+    "3",
+    "9/2",
+    "3",
+    "9/2",
+    "6",
+    "9/2",
+    "9/2",
+    "6",
+    "6",
+    "15/2",
+    "23/4",
+    "7",
+    "7",
+    "8",
+    "8"
+  ],
+  "exact": true
+}

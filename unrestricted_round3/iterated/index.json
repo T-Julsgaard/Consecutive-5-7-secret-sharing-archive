@@ -1,0 +1,1686 @@
+{
+  "description": "Targeted two-stage AK designs involving the first auxiliary, bounded search.",
+  "records": [
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          257,
+          43
+        ]
+      ],
+      "file": "case_000.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          257,
+          84
+        ]
+      ],
+      "file": "case_001.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          257,
+          128
+        ]
+      ],
+      "file": "case_002.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          257,
+          171
+        ]
+      ],
+      "file": "case_003.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          257,
+          212
+        ]
+      ],
+      "file": "case_004.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          259,
+          43
+        ]
+      ],
+      "file": "case_005.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          259,
+          84
+        ]
+      ],
+      "file": "case_006.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          259,
+          128
+        ]
+      ],
+      "file": "case_007.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          259,
+          171
+        ]
+      ],
+      "file": "case_008.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          259,
+          212
+        ]
+      ],
+      "file": "case_009.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          261,
+          43
+        ]
+      ],
+      "file": "case_010.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          261,
+          84
+        ]
+      ],
+      "file": "case_011.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          261,
+          128
+        ]
+      ],
+      "file": "case_012.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          261,
+          171
+        ]
+      ],
+      "file": "case_013.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          261,
+          212
+        ]
+      ],
+      "file": "case_014.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          265,
+          43
+        ]
+      ],
+      "file": "case_015.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          265,
+          84
+        ]
+      ],
+      "file": "case_016.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          265,
+          128
+        ]
+      ],
+      "file": "case_017.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          265,
+          171
+        ]
+      ],
+      "file": "case_018.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          265,
+          212
+        ]
+      ],
+      "file": "case_019.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          267,
+          43
+        ]
+      ],
+      "file": "case_020.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          267,
+          84
+        ]
+      ],
+      "file": "case_021.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          267,
+          128
+        ]
+      ],
+      "file": "case_022.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          267,
+          171
+        ]
+      ],
+      "file": "case_023.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          267,
+          212
+        ]
+      ],
+      "file": "case_024.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          271,
+          43
+        ]
+      ],
+      "file": "case_025.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          271,
+          84
+        ]
+      ],
+      "file": "case_026.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          271,
+          128
+        ]
+      ],
+      "file": "case_027.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          271,
+          171
+        ]
+      ],
+      "file": "case_028.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          271,
+          212
+        ]
+      ],
+      "file": "case_029.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          277,
+          43
+        ]
+      ],
+      "file": "case_030.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          277,
+          84
+        ]
+      ],
+      "file": "case_031.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          277,
+          128
+        ]
+      ],
+      "file": "case_032.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          277,
+          171
+        ]
+      ],
+      "file": "case_033.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          277,
+          212
+        ]
+      ],
+      "file": "case_034.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          279,
+          43
+        ]
+      ],
+      "file": "case_035.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          279,
+          84
+        ]
+      ],
+      "file": "case_036.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          279,
+          128
+        ]
+      ],
+      "file": "case_037.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          279,
+          171
+        ]
+      ],
+      "file": "case_038.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          279,
+          212
+        ]
+      ],
+      "file": "case_039.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          283,
+          43
+        ]
+      ],
+      "file": "case_040.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          283,
+          84
+        ]
+      ],
+      "file": "case_041.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          283,
+          128
+        ]
+      ],
+      "file": "case_042.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          283,
+          171
+        ]
+      ],
+      "file": "case_043.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          283,
+          212
+        ]
+      ],
+      "file": "case_044.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          287,
+          43
+        ]
+      ],
+      "file": "case_045.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          287,
+          84
+        ]
+      ],
+      "file": "case_046.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          287,
+          128
+        ]
+      ],
+      "file": "case_047.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          287,
+          171
+        ]
+      ],
+      "file": "case_048.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          287,
+          212
+        ]
+      ],
+      "file": "case_049.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          299,
+          84
+        ]
+      ],
+      "file": "case_050.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          299,
+          128
+        ]
+      ],
+      "file": "case_051.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          299,
+          171
+        ]
+      ],
+      "file": "case_052.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          299,
+          212
+        ]
+      ],
+      "file": "case_053.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          303,
+          84
+        ]
+      ],
+      "file": "case_054.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          303,
+          128
+        ]
+      ],
+      "file": "case_055.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          303,
+          171
+        ]
+      ],
+      "file": "case_056.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          303,
+          212
+        ]
+      ],
+      "file": "case_057.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          311,
+          43
+        ]
+      ],
+      "file": "case_058.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          311,
+          84
+        ]
+      ],
+      "file": "case_059.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          311,
+          128
+        ]
+      ],
+      "file": "case_060.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          311,
+          171
+        ]
+      ],
+      "file": "case_061.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          311,
+          212
+        ]
+      ],
+      "file": "case_062.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          319,
+          84
+        ]
+      ],
+      "file": "case_063.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          319,
+          128
+        ]
+      ],
+      "file": "case_064.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          319,
+          171
+        ]
+      ],
+      "file": "case_065.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          319,
+          212
+        ]
+      ],
+      "file": "case_066.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          340,
+          43
+        ]
+      ],
+      "file": "case_067.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          340,
+          128
+        ]
+      ],
+      "file": "case_068.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          340,
+          171
+        ]
+      ],
+      "file": "case_069.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          340,
+          212
+        ]
+      ],
+      "file": "case_070.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          383,
+          128
+        ]
+      ],
+      "file": "case_071.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          383,
+          171
+        ]
+      ],
+      "file": "case_072.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          383,
+          212
+        ]
+      ],
+      "file": "case_073.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          384,
+          43
+        ]
+      ],
+      "file": "case_074.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          384,
+          84
+        ]
+      ],
+      "file": "case_075.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          384,
+          171
+        ]
+      ],
+      "file": "case_076.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          384,
+          212
+        ]
+      ],
+      "file": "case_077.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          427,
+          84
+        ]
+      ],
+      "file": "case_078.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          427,
+          212
+        ]
+      ],
+      "file": "case_079.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          468,
+          43
+        ]
+      ],
+      "file": "case_080.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          468,
+          171
+        ]
+      ],
+      "file": "case_081.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          43,
+          257
+        ]
+      ],
+      "file": "case_082.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          43,
+          259
+        ]
+      ],
+      "file": "case_083.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          43,
+          261
+        ]
+      ],
+      "file": "case_084.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          43,
+          265
+        ]
+      ],
+      "file": "case_085.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          43,
+          277
+        ]
+      ],
+      "file": "case_086.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          43,
+          340
+        ]
+      ],
+      "file": "case_087.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          43,
+          384
+        ]
+      ],
+      "file": "case_088.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          84,
+          257
+        ]
+      ],
+      "file": "case_089.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          84,
+          259
+        ]
+      ],
+      "file": "case_090.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          84,
+          261
+        ]
+      ],
+      "file": "case_091.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          84,
+          265
+        ]
+      ],
+      "file": "case_092.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          84,
+          277
+        ]
+      ],
+      "file": "case_093.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          84,
+          299
+        ]
+      ],
+      "file": "case_094.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          84,
+          384
+        ]
+      ],
+      "file": "case_095.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          171,
+          257
+        ]
+      ],
+      "file": "case_096.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          171,
+          259
+        ]
+      ],
+      "file": "case_097.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          171,
+          261
+        ]
+      ],
+      "file": "case_098.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          171,
+          265
+        ]
+      ],
+      "file": "case_099.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          171,
+          277
+        ]
+      ],
+      "file": "case_100.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          171,
+          299
+        ]
+      ],
+      "file": "case_101.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          171,
+          340
+        ]
+      ],
+      "file": "case_102.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          171,
+          384
+        ]
+      ],
+      "file": "case_103.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          212,
+          257
+        ]
+      ],
+      "file": "case_104.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          212,
+          259
+        ]
+      ],
+      "file": "case_105.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          212,
+          261
+        ]
+      ],
+      "file": "case_106.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          212,
+          265
+        ]
+      ],
+      "file": "case_107.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          212,
+          277
+        ]
+      ],
+      "file": "case_108.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          212,
+          299
+        ]
+      ],
+      "file": "case_109.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          212,
+          340
+        ]
+      ],
+      "file": "case_110.json",
+      "status": 0,
+      "exact": true
+    },
+    {
+      "pairs": [
+        [
+          43,
+          212
+        ],
+        [
+          212,
+          384
+        ]
+      ],
+      "file": "case_111.json",
+      "status": 0,
+      "exact": true
+    }
+  ],
+  "candidate_designs": 112
+}

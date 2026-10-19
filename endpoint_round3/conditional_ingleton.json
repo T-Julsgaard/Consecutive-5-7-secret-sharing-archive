@@ -1,0 +1,10 @@
+{
+  "description": "Bounded scan of endpoint-identically-zero Double-Markov premises.\n\nThese conditional Ingleton implications are valid for almost-entropic points;\nIngleton itself is NOT imposed on arbitrary schemes. The purpose is endpoint\nface refinement, not improving the known uniform 3/2 lower bound.\n",
+  "minimum_slack_at_t6": "0",
+  "witness": null,
+  "conditioned_AB_orbits": 15255,
+  "CD_tests": 276376329,
+  "tested_premises": "For either A or B, I(A;D|C,E)=I(A;C|D,E)=0 identically on the symmetric endpoint line",
+  "eligible_tests_in_negative_AB_blocks": 155930,
+  "seconds": 15.875
+}

@@ -1,0 +1,11 @@
+{
+  "singleton_representatives": [
+    1,
+    128
+  ],
+  "singleton_principal_extensions_checked": 512,
+  "flats": 220,
+  "ordered_modular_flat_pairs_checked": 19000,
+  "scale": 4,
+  "exact": true
+}
