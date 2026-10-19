@@ -1,190 +1,177 @@
-# Research checkpoint: 2026-10-19
+# Verified improved bound for cyclic-consecutive c(5,7)
 
-**The strongest verified finding is a barrier to lower-bound methods:** the
-explicit 3/2 polymatroid satisfies every universally valid homogeneous
-four-variable entropy inequality, with arbitrary overlapping groups and
-arbitrary common conditioning. The same point admits exact Shannon extensions
-for all 523 grouped single-copy cases modulo cycle symmetry. None of these
-witnesses is claimed to be a probability distribution.
+**An explicit finite perfect scheme proves**
 
-**A construction-method barrier is also proved:** the standard additive
-objective for fractional (lambda,omega) decompositions into perfect ideal blocks
-has optimum 13/8 for complement(C7), including asymmetric collections, nonlinear
-ideal blocks, and larger minimal authorized sets. It excludes partial leakage
-of a block secret, arbitrary correlated compositions, and custom compression.
-The classification lemma is classical; novelty of this application is unclaimed.
+    3/2 <= c(5,7) <= 8/5.
 
-The published interval **3/2 <= c(5,7) <= 13/8 is reproduced**. An explicit
-13/8 vector-linear construction for the original seven-participant structure
-passes exact reconstruction/privacy checks for all 128 coalitions. No improved
-unrestricted bound or exact solution is claimed at this checkpoint. Research
-is continuing. Separately, the prior linear interval is [8/5,13/8]. The 8/5
-lower bound follows from the induced graph complement(P6)=Gamma_93 and linear
-duality, and is independently reproduced by a 57-term rational common-information
-certificate. This does not improve the unrestricted interval.
+The upper bound improves the published 13/8 by 1/40. Moreover, **the optimal
+linear information ratio is exactly 8/5**, attained by the exhibited scheme.
+The unrestricted optimum remains open; no unrestricted 8/5 lower bound is claimed.
+
+The main construction is deterministic over F_17. For the original cyclic
+access structure its secret is in F_17^5, it uses 38 independent uniform random
+coordinates, and every share is in F_17^8. Both the graph scheme and its
+explicit original-structure dual pass all 128 exact coalition checks. A third
+checker independently implemented full-pivot elimination and defined the access
+structures directly, also passing every coalition. The working package has
+not been pushed or published. Historical novelty remains subject to a bounded
+literature audit; the mathematical upper-bound certificate is explicit.
 
 ## 1. Established prior results reproduced
 
-The definition uses finite alphabet cardinalities and an infimum over perfect
-schemes, as in Herranz--Saez, Definitions 2--7. With a uniform secret,
-H(S)=log|S| and H(X_i)<=log|S_i|; entropy lower bounds therefore apply to the
-requested cardinality ratio. The paper's Proposition 2 and Theorem 7 give
-the uniform lower bound 3/2. The upper endpoint 13/8 is stated after Theorem 9;
-the paper does not display its covering there. The reconstruction here supplies
-that certificate and explicit matrices.
+Herranz--Saez (2025), Definitions 2--7, use finite secret/share alphabets and the
+infimum of the maximum alphabet-log ratio. Their Proposition 2/Theorem 7 gives
+the unrestricted lower bound 3/2; the end of Section 4.3 reports upper 13/8.
+Both endpoints were independently reproduced here before this improvement.
+See SOURCES.md and notes/literature.md for precise locations and a direct
+entropy proof of the lower bound, using a uniform secret to pass from entropy
+to alphabet cardinalities.
 
-The dual is the graph access structure of complement(C7): its minimal sets are
-the 14 nonconsecutive pairs. This is checked independently for all 128 sets.
-Only linear complexity is transferred through duality (paper Lemma 3).
+The graph dual is complement(C7), with fourteen nonconsecutive pairs as its
+minimal authorized coalitions. Deleting one vertex gives complement(P6),
+isomorphic to the prior six-person graph Gamma_93 with linear complexity 8/5.
+Restriction plus **linear** duality gives a prior linear lower bound 8/5 for
+our problem. A separate 57-term exact common-information certificate reproduces
+it. These statements do not imply unrestricted nonlinear duality or an 8/5
+lower bound for arbitrary schemes.
 
-The graph construction over F_23 uses secret dimension 8, 21 independent random
-coordinates, and 13 coordinates per participant. It consists of seven rotated
-K_(2,3) blocks and fourteen rotated K_(1,1,2) blocks. Each edge recovers eight
-distinct Vandermonde encodings of the secret. Orthogonal-code duality produces
-the original structure with secret dimension 8, 62 independent random
-coordinates, and the same share lengths. See the two JSON matrices, the
-construction generator, and certificates/baseline_verification.json.
+## 2. Verified construction and proved results
 
-## 2. New verified work and structural results
+### Main finite scheme
 
-The exact symmetric Shannon optimum is 3/2. A 17-variable,74-inequality LP has
-a rational primal and matching 12-term dual. The independent checker rebuilds
-the inequalities and checks all 256 secret/share entropy sets. Thirty-four
-additional exact coordinate certificates determine the symmetric optimal face:
-all orbit values are fixed except h({0,1,3,5}) in [23/4,6], with H(S)=1.
-At an attained maximum entropy ratio 3/2, all triples of participant shares
-must be mutually independent: their averaged entropy saturates each triple's
-subadditivity upper bound, forcing saturation before averaging too. Alphabet
-equality additionally forces every share to be uniform. These conditions
-exclude neither attainment nor an approaching family.
+| Scheme | Field | Secret dimension | Independent randomness | Share dimensions | Exact coalitions checked |
+|---|---|---:|---:|---|---:|
+| complement(C7) graph | F_17 |5|13|8,8,8,8,8,8,8|128|
+| Original cyclic(5,7) | F_17 |5|38|8,8,8,8,8,8,8|128|
 
-The explicit point with h({0,1,3,5})=23/4 passes 276,376,329 exact integer
-conditioned Ingleton tests, covering 17^8 normalized raw group substitutions.
-The scan and its coverage were independently reimplemented. Every resulting
-four-variable projection is in the Shannon-plus-Ingleton cone, which the
-primary four-variable cone theorem places inside the closed entropic cone.
-Continuity therefore proves that every valid homogeneous four-variable
-entropy inequality passes, including infinite families and overlapping groups.
-Ingleton is used to locate the relaxation point in that inner cone; it is not
-assumed valid for arbitrary distributions. See notes/non_shannon_literature.md
-for the full proof, citations, closure audit, and the specified 2026 five-variable
-MEM-family consequence. Other five-variable inequalities remain open.
+The full matrices are constructions/graph_8_5_F17.json and
+constructions/cyclic_5_7_8_5.json. The certificate is
+certificates/eight_fifths_F17_verification.json. Independent F_101 constructions
+and checks are also preserved; the result does not depend on a lucky floating
+solver output or an unproved existence argument.
 
-For every nonempty disjoint original-variable group pair (C,K), one aggregate
-conditional copyZ has an exact 9-variable Shannon extension of the SAME point:
-h(Z,B)=h(C,B) for B subset K and I(Z;all originals | K)=0. The separate integer
-checker verifies all 523 dihedral orbits, every elemental inequality, all copy
-identities and complete coverage. See copy_extensions/fixed_point_results.json.
-This rules out those single-copy LPs and separate-extension conjunctions,
-not joint multi-copy constructions with cross-auxiliary entropies.
+### Deterministic construction in a small field
 
-All 435 disjoint ordered AK pair orbits with at least two original variables
-in the left group also admit exact extensions of that
-same point, with every subset equality in the strong pair AK formulation.
-The separate standard-library checker verifies all nine-variable elemental
-inequalities and complete orbit coverage. This excludes the recorded disjoint
-pair extensions, not overlapping, conditioned, or joint/iterated AK methods.
-The seeded two-copy search examined 154 cases in 180 seconds without a
-numerical obstruction. It has no exact feasibility certificate and supplies
-only bounded exploratory evidence.
+Use fourteen atoms: T_i={i,i+2,i+4} and E_i={i,i+3}, indices modulo 7. Let
+H={w in F_17^14: sum_a w_a=0}. Participant i uses W_i, the subspace vanishing
+on its five incident atoms. Then dim(W_i)=8. Adjacent intersections have
+dimension 3, nonadjacent intersections dimension 5, and the intersection of any
+three consecutive W spaces is zero.
 
-An exact cover-family barrier has been computed: fractional decompositions of
-complement(C7) into complete multipartite graph pieces have optimum 13/8.
-The dual edge-orbit prices are 3/4 for distance 2 and 7/8 for distance 3.
-Exhaustive enumeration checks every complete multipartite subgraph on these
-seven labeled vertices. This is an exact result about a restricted construction
-family, not a lower bound for arbitrary or all linear schemes. Its mathematical
-novelty has not been established. A separate enumeration checks all 4012 labeled
-multipartite pieces, including forbidden consecutive edges, and 127 singleton-OR
-pieces. Each obeys 6*(a2-a1)+7*(a3-a1)<=8*cost, where a_j counts pair authorization
-at distance j. An entropy lemma reduces every perfect ideal block's pair profile
-to such pieces without increasing cost. Summation proves the broader additive
-ideal (lambda,omega) decomposition optimum 13/8. See notes/graph.md and its separate
-adversarial review notes/ideal_barrier_review.md for the precise scope.
+Order atoms T_0,...,T_6,E_0,...,E_6. Set x_a=a+1. For each atom a, order the
+connected components of C7 minus its incident vertices by their least vertex,
+and give them labels c=0,1,(2). Set
 
-Exact certificates also obstruct two narrow compression operations on the
-particular baseline: proper local linear postprocessing alone, or a
-secret-injective source quotient alone retaining each full share image. The
-resumed research also rules out combining these operations on one baseline
-copy with the same secret subspace. New arrangements and general operations
-mixing vectorized copies remain outside the result.
+    gamma_(a,c)=c*(x_a,x_a^2,x_a^3,x_a^4,x_a^5) in F_17^5.
 
-## 3. Candidate arguments with gaps
+For participant i, the allowed atoms are those not incident to i. Let b be the
+largest allowed index. For each other allowed a, send the linear form with
+secret coefficient gamma_(a,c_i(a))-gamma_(b,c_i(b)) and randomness coefficient
+the first 13 coordinates of e_a-e_b. This specifies all eight share rows using
+only small integer formulas. The thirteen randomness coordinates and the
+five secret coordinates are mutually independent and uniform.
 
-The unrestricted optimum remains unresolved. No joint distribution realizes
-the displayed polymatroid here. The graph track's conjectural cyclic weighted
-pair-information rank inequality could prove linear complexity 13/8, but has
-no proof. Finite searches support it only within their recorded scopes. Larger
-common-information, AK and joint-copy experiments are recorded separately;
-none is promoted to a theorem without independent exact checking.
+Adjacent participants' secret maps agree on their common coefficient space,
+because they lie in the same allowed component of every common atom. Hence
+an adjacent pair has full rank and randomness rank both 13 and learns nothing.
+For each nonadjacent pair, the map difference on the five-dimensional common
+space is invertible. In lexicographic edge order, its determinants modulo 17 are
 
-## 4. Computational evidence and scope
+    02:14, 03:12, 04:9, 05:5, 13:8, 14:7, 15:15,
+    16:3, 24:11, 25:6, 26:4, 35:11, 36:5, 46:1.
 
-Core standard-library tests pass, including exhaustive tiny-distribution checks,
-known valid schemes, intentional privacy/reconstruction failures, vector partial
-leakage, and duality. Both baseline matrices pass all 128 exact rank checks.
-The Shannon, optimal-face, graph common-information 8/5 and 523 single-copy
-certificates all pass their independent exact checkers. Six specified published
-weighted blocks over F_101, with 720 embeddings each modulo rotation, cannot
-improve the dictionary objective. Seeded coordinate searches over F_2/F_3 include
-scalar and two-dimensional secrets; no improvement was found. Every saved
-best witness has an independent rank check. Exact field, dimension, rank cap,
-seed and restart scopes are recorded in notes/graph.md and graph/*search*.json.
-These are not exhaustive searches over schemes.
+Their product is 11 modulo 17. Thus every authorized pair recovers all five
+secret coordinates. These exact determinants are computed independently by
+fraction-free integer elimination and checked by a separate implementation.
+Every three participants contain a graph edge, so privacy of singles and
+adjacent pairs plus reconstruction by all graph edges proves the whole access
+structure. The separate matrix checker additionally checks all 128 coalitions.
 
-## 5. Failed approaches
+The original structure is obtained by an explicit orthogonal-code dual. Its
+matrix is checked directly against five-consecutive authorization, so its
+validity does not rest solely on a citation to duality. Each share has rank 8,
+so its alphabet size really is 17^8 and its ratio is exactly 8/5.
 
-Shannon plus all grouped/common-conditioned homogeneous four-variable entropy
-inequalities cannot improve 3/2. The specified single-copy family also cannot
-remove the displayed point. Ideal-block additive decompositions cannot improve
-13/8. These are method barriers, not a solution of the target problem.
+### Readable general explanation
 
-A first rational reconstruction of numerical copy output failed its exact
-check; tighter solves repaired the export. An initial guess that all authorized
-baseline pair ranks were 26 was false: distance 2 gives 25, distance 3 gives 26.
-The corrected rigidity proof uses only distance 3. Neither failed guess was
-used as a theorem.
+The coordinate quotient/flow proof in notes/eight_fifths.md explains why this
+lift exists. Compatible scalar forms agree on adjacent intersections. For
+any nonadjacent pair, their difference maps surject onto the dual of its
+five-dimensional intersection: a dual obstruction would be a flow constant
+on both cycle arcs, and both constants vanish in three consecutive W spaces.
+Five generic compatible forms therefore recover all graph edges simultaneously;
+a product of 14 determinant polynomials has degree 70, giving existence over
+fields larger than 70. An independent seeded F_101 construction and the
+smaller deterministic F_17 recipe both realize the result exactly.
 
-## 6. Next steps
+### Other verified structural progress
 
-Seek intrinsically higher-variable entropy obstructions and carefully chosen
-joint-copy/AK extensions; avoid further four-variable catalogues. For linear
-schemes, attack the conjectural cyclic rank inequality or partial block-secret
-profiles outside the ideal barrier. Expand construction searches deliberately
-in new fields, dimensions or structural families. Any improvement still needs
-an independently checked exact proof or all-coalition construction certificate.
+The Shannon relaxation still has exact optimum 3/2 and a one-dimensional
+symmetric optimal face. An explicit point survives every grouped,
+common-conditioned homogeneous four-variable entropy inequality, and all
+523 recorded single-copy and 435 disjoint AK pair extensions. The latter
+family has left-group cardinality at least two. All have independent exact
+checks. More joint-copy cases are recorded in higher_entropy/ with precise
+scope; feasible polymatroids are not claimed to be distributions.
 
+At the linear 8/5 graph endpoint, a separately certified unique symmetric
+entropy vector forces strong actual-scheme consequences: all shares have
+rank 8d/5, global rank 18d/5, adjacent-pair rank 13d/5, and nonadjacent-pair rank 16d/5.
+The endpoint requires 5 to divide the secret dimension d; our d=5 attains the
+smallest possible vector dimension in this sense. See notes/entropy_round2.md.
 
-## Final equality-rigidity and joint-copy checkpoint
+The additive ideal-block decomposition objective remains exactly 13/8, with
+unique normalized aggregate weights. This does not contradict the new 8/5
+construction, which is outside that restricted method. The old 13/8 baseline
+is also rigid under combined secret-injective source quotients and local
+compression of one copy. Those method barriers remain useful but do not
+bound arbitrary constructions.
 
-Independent review confirms a sharper ideal-decomposition result. Only the
-baseline's two block types have zero dual slack; all singleton-OR pieces have
-positive slack. At an optimum, omega=0 and every authorized-edge coverage is
-tight. An exact rational left inverse proves the edge equations uniquely force
-weight 1/4 for each K_(1,1,2) rotation and 1/8 for each K_(2,3) rotation, after
-normalizing lambda=1. The participant loads then equal 13/8. This uniqueness
-concerns aggregate pair-profile weights in the additive perfect-ideal model,
-not the underlying share matrices or all secret-sharing schemes. The separate
-review is notes/optimal_cover_review.md and the exact artifact is
-graph/optimal_cover_rigidity_certificate.json.
+## 3. Candidates and remaining gaps
 
-Jointly copying two separate original singleton variables was tested over all
-152 dihedral/swap orbits with disjoint nonempty conditioners, allowing the
-secret among the copied variables or conditioner. All were numerically feasible
-at 3/2 in 125.5 seconds. No exact extension witnesses were extracted; this is
-bounded exploratory evidence. The earlier 154-case sequential-copy experiment
-and this joint-copy experiment are distinct.
+The unrestricted lower endpoint remains 3/2. Common-information lower bounds
+apply to linear ranks and do not bridge the remaining gap. Passing many copy
+extensions does not make the 3/2 point entropic, almost entropic, or a scheme.
+No nonlinear scheme below 8/5 or stronger unrestricted lower bound is known
+from this investigation.
 
-## Resumed research: combined compression obstruction
+The former conjectural cyclic weighted rank inequality is **false**. For the
+new scheme, pair-information totals are (a1,a2,a3)=(0,35,35), total share cost 56,
+and secret dimension 5. Thus
 
-The previously open combination of a source quotient and local compression is
-now excluded for one copy of the explicit F_23 baseline, preserving its secret
-subspace. The new certificate verifies that the five adjacent-pair share sums
-avoiding any chosen participant have zero intersection. The prior linear 8/5
-bound and cyclic concatenation force the total output rank to be at least 90,
-whereas the original total is 91. A reduction would therefore affect exactly
-one participant. Privacy of the five untouched pairs forces the quotient
-kernel to zero, after which the existing local projection-span obstruction
-rules out the last one-coordinate reduction. The full proof and limitations
-are in notes/baseline_round2.md. An independent exact checker verifies all
-finite-field prerequisites; no improved c(5,7) bound follows.
+    6*a2+7*a3-13*a1-8*cost =455-448=7 >0.
+
+The new matrices are an exact counterexample. Earlier small-field searches
+were too restricted to find it and never justified a global nonexistence claim.
+
+## 4. Computational evidence with exact scope
+
+All main 8/5 checks use exact finite-field arithmetic. Construction-side RREF,
+the incremental-basis verifier, and a third full-pivot implementation agree.
+Independent checks also reconstruct the deterministic atom/component formula
+and all fourteen nonzero determinants. This is stronger than floating-point
+optimization or agreement between agents.
+
+Previous scalar/vector searches, SAT timeouts, entropy extensions, and tensor
+compression attempts are preserved with their seeds, dimensions, time limits
+and exclusions in the track notes and result files. The tensor sufficient
+family produced twelve source patterns, all pruned before any actual scheme
+candidate; it does not rule out general multiple-copy compression. SAT
+unknown/timeouts are not unsatisfiability proofs. No paid compute was used.
+
+## 5. Failed approaches and their implications
+
+Four-variable entropy catalogues cannot improve the displayed 3/2 relaxation.
+Ideal-block additive decompositions cannot beat 13/8. Both barriers now explain
+why those routes missed the 8/5 construction. The original weighted rank
+conjecture is retired with its explicit counterexample, rather than retained
+as a plausible lower-bound target. The new linear optimum rules out any
+further linear upper bound below 8/5.
+
+## 6. Productive next steps
+
+Focus on the genuinely unrestricted problem: either strengthen the lower bound
+using higher-variable entropy methods, or find a nonlinear scheme below 8/5.
+The linear part is solved. Any further claimed improvement needs a uniform
+exact certificate or an explicit construction with complete privacy and
+reconstruction checks. Do not repeat searches below 8/5 within linear schemes.

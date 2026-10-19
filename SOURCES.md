@@ -38,3 +38,14 @@ The following searches were run with primary sources used for substantive claims
 
 **No later primary result improving the unrestricted interval [3/2,13/8] was located in this bounded audit.** Both endpoints have now been independently reproduced in this package. The 8/5 linear lower bound derived from Γ93 is recorded separately; it does not improve the unrestricted lower endpoint. Primary sources for the four-variable entropy-cone barrier and recent higher-variable methods are documented precisely in notes/non_shannon_literature.md and notes/entropy.md.
 
+
+## Verified improvement produced in this package
+
+On 2026-10-19 the research produced explicit 8/5 linear schemes for
+complement(C7) and its cyclic(5,7) dual, including deterministic matrices over
+F_17. Thus this package improves the 2025 paper's stated 13/8 upper bound and
+matches the prior 8/5 linear lower bound. This is an exact construction claim,
+not a claim of an already published result or an exhaustive novelty search.
+See notes/eight_fifths.md and the independently recorded literature/proof audit
+in notes/eight_fifths_review.md. The unrestricted lower bound remains 3/2;
+unrestricted complexity-preserving duality is never assumed.

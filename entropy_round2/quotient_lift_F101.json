@@ -1,0 +1,195 @@
+{
+  "description": "Exact coordinate-atom quotient lift test (restricted model)",
+  "field": 101,
+  "quotient_dimension": 13,
+  "q_dimensions": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "w_dimensions": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "compatibility_constraint_rank": 21,
+  "compatible_functionals": 70,
+  "pairs": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "quotient_intersection": 3,
+      "max_difference_rank": 0
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        0,
+        4
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        0,
+        5
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        0,
+        6
+      ],
+      "quotient_intersection": 3,
+      "max_difference_rank": 0
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "quotient_intersection": 3,
+      "max_difference_rank": 0
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        1,
+        4
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        1,
+        5
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        1,
+        6
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "quotient_intersection": 3,
+      "max_difference_rank": 0
+    },
+    {
+      "pair": [
+        2,
+        4
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        2,
+        5
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        2,
+        6
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "quotient_intersection": 3,
+      "max_difference_rank": 0
+    },
+    {
+      "pair": [
+        3,
+        5
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        3,
+        6
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        4,
+        5
+      ],
+      "quotient_intersection": 3,
+      "max_difference_rank": 0
+    },
+    {
+      "pair": [
+        4,
+        6
+      ],
+      "quotient_intersection": 5,
+      "max_difference_rank": 5
+    },
+    {
+      "pair": [
+        5,
+        6
+      ],
+      "quotient_intersection": 3,
+      "max_difference_rank": 0
+    }
+  ]
+}

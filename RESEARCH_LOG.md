@@ -98,3 +98,27 @@ reduces any putative improvement to exactly one lost share coordinate, which
 privacy and the earlier local projection-span certificate then exclude.
 Generator, exact independent checker, and proof are in baseline_round2/ and
 notes/baseline_round2.md. Multiple-copy mixing and new arrangements remain open.
+
+## Improved upper bound and exact linear optimum
+
+The rigid 8/5 graph endpoint suggested quotienting fourteen atom generators by
+one full-support relation. The lifted annihilator spaces have dimensions 8,
+adjacent intersection 3 and nonadjacent intersection 5. Compatible local maps
+agree on adjacent intersections; a cycle-flow argument proves surjectivity
+of every nonadjacent difference map. Five generic lifts give a perfect 8/5
+scheme over F_101, and an independent deterministic component/Vandermonde
+formula gives one over F_17. Both graph schemes and their explicit original
+cyclic duals pass all 128 exact checks, including a third independently coded
+full-pivot verifier and independently defined access structures.
+
+Therefore the unrestricted upper bound improves 13/8 to 8/5 and the linear
+complexity is exactly 8/5. The original F_17 matrix has secret dimension 5,
+randomness 38 and share dimension 8. No unrestricted lower bound above 3/2 is
+claimed. Read REPORT.md and notes/eight_fifths.md before restarting searches.
+
+This construction refutes the former weighted rank conjecture with integer
+score +7: a1=0,a2=a3=35,cost 56. Its matrices are the preserved counterexample.
+The previous small-field searches were limited, not evidence of a theorem.
+The tensor compression sufficient-family experiment found twelve source
+patterns but no candidates: every pattern was pruned by a vanishing required
+evaluation. This is not a general multiple-copy impossibility result.
