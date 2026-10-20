@@ -1,0 +1,164 @@
+{
+  "base_commit": "47fb5611e13499be91c7867c42a878e3119e71f0",
+  "output": "output/pdf/cyclic_secret_sharing_paper_final.pdf",
+  "sha256": "27b81a1013543032de261134b63438863b8445f9d78c1d48b53a1da5b1e7aa77",
+  "pages": 16,
+  "original_files_checked": 945,
+  "all_original_files_byte_identical": true,
+  "source_comparison": "Removing the three explanatory insertions, reverting the equivalent tuple display and the final table-fragment name reproduces the prior source exactly.",
+  "formal_statements_and_numbered_equations": "Unchanged, checked by direct source comparison.",
+  "certificate_entries": "Unchanged; only table float placement differs.",
+  "new_local_coalition_checks": [
+    {
+      "blocks": "AX",
+      "union": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "omitted": [
+        0,
+        5
+      ],
+      "authorized": false
+    },
+    {
+      "blocks": "AY",
+      "union": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "omitted": [
+        2,
+        5
+      ],
+      "authorized": false
+    },
+    {
+      "blocks": "XY",
+      "union": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "omitted": [
+        1,
+        5
+      ],
+      "authorized": false
+    },
+    {
+      "blocks": "AXY",
+      "union": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "authorized": true
+    }
+  ],
+  "coefficient_checks": {
+    "extension_multiplier": "4/33",
+    "total_weight": 66,
+    "rotation_bound": "50/33"
+  },
+  "pdf_audit": {
+    "pages": 16,
+    "page_size": "US Letter",
+    "body_font": "Times New Roman 10 pt",
+    "math_fonts": "newtxmath, vector Type 1 mathematics",
+    "embedded_fonts": {
+      "/IHAIZV+TimesNewRomanPSMT": true,
+      "/BZIVMZ+TimesNewRomanPS-BoldMT": true,
+      "/AKHCZK+NewTXMI": true,
+      "/VDVGTR+txsys": true,
+      "/CAFSZL+CMR9": true,
+      "/DDIEWW+txmiaX": true,
+      "/FKPJSN+CMR10": true,
+      "/PVTTLK+txsyb": true,
+      "/NOMARO+CMR7": true,
+      "/KPXLOM+NewTXMI7": true,
+      "/UTACNV+txexs": true,
+      "/IXFAWU+TimesNewRomanPS-ItalicMT": true,
+      "/FZDNHS+CMR12": true,
+      "/JAGKKY+txsya": true,
+      "/DZGKAF+CMR5": true,
+      "/TQTHRL+LMSans9-Regular": true,
+      "/YEUUOC+LMSans10-Regular": true
+    },
+    "links": 85,
+    "characters_outside_body": 0,
+    "missing_glyph_or_replacement_characters": false
+  },
+  "research_checks_rerun": [
+    {
+      "command": "python family_bounds/check_six_minor.py",
+      "exit_code": 0,
+      "certificate_terms": 31,
+      "elemental_rows": 1800,
+      "rejected_mutations": 3
+    },
+    {
+      "command": "python family_bounds/check_embedding.py",
+      "exit_code": 0,
+      "parameter_pairs_checked": 152,
+      "coalitions_checked": 9728,
+      "excluded_boundary_controls": 19,
+      "conditioned_coalitions_positive_control": 64
+    }
+  ],
+  "scope": "The previous 63-command record is preserved. These two relevant checkers were rerun for the expository addition; the general almost-entropic proof remains a mathematical argument, not an exhaustive finite computation.",
+  "visual_review": {
+    "reviewer": "Codex, AI-assisted inspection",
+    "status": "passed",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "method": "Poppler renders at 1400 pixels, ordered contact sheets for all pages, and full-page inspection of Section 5 and the certificate appendix.",
+    "observations": [
+      "Introduction diagram and clickable author email retained.",
+      "Section 5 explanations and displays are legible.",
+      "Certificate table appears after its appendix heading.",
+      "No clipping, missing glyphs or overlapping labels observed."
+    ],
+    "render_hashes": {
+      "tmp/pdfs/paper-final-exposition-01.png": "a934ed1e5cd86444f3dbdcd0e41dfdccd3943cc5b32b395e200c2c837efee990",
+      "tmp/pdfs/paper-final-exposition-02.png": "f52e32e81b88f2ec069a6b37a8d3817d9e052ce5c9d826a051aeab950c0783ce",
+      "tmp/pdfs/paper-final-exposition-03.png": "810fd8be01bf09940d84096ddd1b9b5951df0446df7a05faef6cef44920fd35b",
+      "tmp/pdfs/paper-final-exposition-04.png": "dcaf62298c725c72fd2044ee7aa1131cae16bd53fb65e4c2cc65240103140007",
+      "tmp/pdfs/paper-final-exposition-05.png": "5e866e4f182592dbe8fb730f4788ca1ef12314938dc998e3e4fdfdb0db5e4154",
+      "tmp/pdfs/paper-final-exposition-06.png": "8382b42783485fb5a75cb7b3ede3ef8bf011c6ff2793dd62bc5e422e1085a7c9",
+      "tmp/pdfs/paper-final-exposition-07.png": "c09840378144a4d0f11572257f7e1389216b4457fea8e623096024dacb301f27",
+      "tmp/pdfs/paper-final-exposition-08.png": "e0d334543ac908082e2da0f78e77a198bfc353c2a922b2b7a3f451fa6a5ec03f",
+      "tmp/pdfs/paper-final-exposition-09.png": "6f6e7a096966f72b323596f593c20a140b552a90da43398e1655f48b59bd0cc7",
+      "tmp/pdfs/paper-final-exposition-10.png": "da1834b12782c1a00f5327047e7b4237008bbdca2a6285ffa079441bd603e736",
+      "tmp/pdfs/paper-final-exposition-11.png": "5388ac0b47479e5de85177e09fdbfe1c581b6f5bb845ed364199a5e7007ba0f5",
+      "tmp/pdfs/paper-final-exposition-12.png": "44930a98eb990383ba8888bb054c09266326d6ab133d4f16559c1d7f3138371b",
+      "tmp/pdfs/paper-final-exposition-13.png": "9c30a18c82a1c2643be6e4c8091008f389026eaa87094fecd29c0ca18fcc87f7",
+      "tmp/pdfs/paper-final-exposition-14.png": "c254a743fb36c0eb4e28cff4bc05ce6647b54707be8279e9acf157410849a752",
+      "tmp/pdfs/paper-final-exposition-15.png": "7e10846696bec3704413fb5ec6dabe58ea533b80135133ddf44a693daf34662a",
+      "tmp/pdfs/paper-final-exposition-16.png": "4f71a77c4ce97c5eccbb2e0d50e54be8e85150690ec743e8a343c81114df4637"
+    }
+  }
+}
