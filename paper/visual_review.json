@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-20",
+  "reviewer": "Codex, AI-assisted visual inspection; no human peer review",
+  "rendering": "Poppler pdftoppm, 1300-pixel page images",
+  "method": "Inspected all pages in ordered contact sheets; additionally inspected full-page dense displays, extension proofs, certificate tables, references and the revised two-line correlation definition.",
+  "observations": [
+    "Native fractions, delimiters, subscripts and mathematical operators are legible.",
+    "No clipped displays, collisions, missing glyphs, empty pages or detached equation numbers observed.",
+    "The conditional extension statement remains together at the top of page 7.",
+    "All references fit on the last page of each artifact; no nearly empty overflow reference page remains.",
+    "Retained diagrams are vector graphics; table and figure captions and automatic references are consistent."
+  ],
+  "artifacts": {
+    "cyclic_secret_sharing_paper_revised.pdf": {
+      "sha256": "fd6bcda3b909be7f15f25090b9c86c20fc00b86747eba1e53f85aced82c13531",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "status": "passed"
+    },
+    "cyclic_secret_sharing_supplement.pdf": {
+      "sha256": "f7888510c6122ffa8ffe08fa8ed51f46c59608af1a56e5cbd7a41f71c736da23",
+      "pages_reviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "status": "passed"
+    }
+  },
+  "rebuild_check": "All 24 final Poppler page images match the approved renders byte-for-byte after the final source-packaging cleanup."
+}

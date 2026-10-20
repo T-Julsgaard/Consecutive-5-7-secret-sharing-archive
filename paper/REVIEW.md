@@ -1,5 +1,34 @@
 # Manuscript review and production record
 
+## Scientific exposition and supplied-review revision
+
+The article is now a 14-page native LaTeX manuscript with a 10-page technical
+supplement. It foregrounds the Herranz–Sáez question, groups the completed
+results into a coherent proof sequence, and moves endpoint/local exploratory
+material out of that sequence without deleting its results.
+
+The mathematical/source audit accepted the Shannon-polymatroid duality
+correction and prior-prism consequence for c(6,10), stated the stronger
+average-share version, and repaired the old finite-nonattainment cross-reference.
+The conditional extension now explicitly states copy/tightening inputs and
+derives a simultaneous nested auxiliary construction. All context-averaging
+and exact-completion closure qualifications remain mathematically scoped.
+
+The five supplied scripts were read and rerun. Three exact programs are now
+wrapped by assertions on their printed output; two floating-point LP programs
+are recorded only as numerical cross-checks. Full dispositions, limitations,
+and primary-source retrieval details are in `../notes/revision_review_response.md`.
+
+Both PDFs are rendered with Poppler and inspected page by page, with full-page
+checks of dense displays, proof transitions, tables and references. The saved
+`visual_review.json` binds that inspection to the actual artifact hashes.
+Compilation rejects overfull boxes, missing glyphs and undefined references;
+packaging checks all embedded fonts, body bounds and archive hashes. The
+production record contains the actual 63 command results. No human review or
+publication is implied.
+
+## Earlier production records (historical)
+
 ## Consolidation revision, 20 October 2026
 
 The current manuscript has 32 explicitly planned pages. Original Sections

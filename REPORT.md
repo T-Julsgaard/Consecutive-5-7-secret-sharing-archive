@@ -1,5 +1,19 @@
 # Verified bounds for cyclic-consecutive c(5,7)
 
+## Current article revision after supplied review
+
+The main manuscript is now a 14-page LaTeX article with a 10-page technical
+supplement. [The review response](notes/revision_review_response.md) records
+each major/minor comment and the evidence behind its disposition. The ranked
+[research index](CONSOLIDATED_RESEARCH.md) remains the full inventory.
+
+The introduction identifies the Herranz–Sáez question resolved by the j=2
+family theorem. Related work now cites Shannon-polymatroid duality and
+credits c(6,10)=7/4 as a consequence of prior prism results and duality.
+All five exact values remain valid; they should not all be described as new
+numerical discoveries. The original unrestricted (5,7) interval remains
+[50/33,8/5]. The following report entries are historical.
+
 ## Current consolidated status: 20 October 2026
 
 The authoritative ranked inventory and research queue are now in

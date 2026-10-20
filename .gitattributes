@@ -1,2 +1,5 @@
 *.pdf binary
 *.zip binary
+
+# Preserve the supplied review bundle byte-for-byte, including line endings.
+verification/external_review_2026_10_20/* -text whitespace=trailing-space,space-before-tab,cr-at-eol

@@ -1114,3 +1114,26 @@ concurrent documentation edits were caught by the archive hash check, so the
 final archive is assembled again after source edits settle. General proof
 premises and exact-completion closure gaps remain explicit. All verification
 is AI-assisted. No publication, submission, push or external contact.
+
+## Narrative, mathematical exposition and external-review revision
+
+20 October 2026. Read the supplied four-page AI review and inspected all five
+scripts before execution. All reported script outputs matched; numerical LP
+solves are recorded as cross-checks, not exact certificates, and absent negative
+controls are not adopted. Added the unmodified supplied scripts, hashes and
+an output-validating standard-library wrapper under verification/.
+
+Rechecked primary source scope. Accepted Shannon-polymatroid duality and
+reclassified c(6,10)=7/4 as a prior prism-plus-duality consequence. The new
+introduction answers the specific Herranz–Saez circle-versus-line question
+for n=k+2,k>=5. The main paper is now 14 pages in native LaTeX; a 10-page
+supplement preserves endpoint and local structural arguments. All numerical
+results remain. The copy/tightening inputs and conditional proof are explicit.
+Corrected the old finite-nonattainment reference to the uniform theorem.
+
+The original PDF was locked by another process. The revised article is saved
+as output/pdf/cyclic_secret_sharing_paper_revised.pdf, with a separate supplement.
+The source archive and current links identify those files; historical JSON/text
+are preserved under paper/history. Exact review response and remaining closure,
+novelty and human-review limits are in notes/revision_review_response.md.
+No publication, public deposit, external contact or push.

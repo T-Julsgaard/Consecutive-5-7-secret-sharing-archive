@@ -1,5 +1,59 @@
 # Manuscript production
 
+## Current LaTeX revision after the supplied review
+
+The main paper is `../output/pdf/cyclic_secret_sharing_paper_revised.pdf`
+(14 pages); its technical supplement is
+`../output/pdf/cyclic_secret_sharing_supplement.pdf` (10 pages). Windows held
+the previous unsuffixed PDF open, so it remains the baseline copy. All current
+links identify the revised article. The numerical results are unchanged, with
+the prior origin of the (6,10) value now stated correctly.
+
+The canonical author-editable source is `latex/main.tex`, with shared
+`latex/preamble.tex`, `latex/references.tex`, and supporting fragments under
+`latex/sections/`. `latex/supplement.tex` preserves the finite endpoint and
+local structural proofs. `manuscript.md` and `supplement.md` are generated
+readable source companions; they retain LaTeX in mathematical displays and
+tables. Previous JSON/text sources are archived under `history/`.
+
+The main argument is organized around the Herranz–Sáez comparison question,
+restricted (5,7) optimality, the quantitative extension and family transfer,
+then Shannon bounds and matching constructions. The conditional extension has
+precisely stated source lemmas and a complete derivation. Fractions, operators,
+indices, theorem environments and cross-references are typeset natively in
+LaTeX using Times New Roman and newtx mathematics.
+
+Build from the repository root with Python and Tectonic (or compile the sources
+with XeLaTeX in a standard TeX installation). Times New Roman must be available:
+
+    python paper/build_paper.py --tectonic /path/to/tectonic
+
+The builder also accepts a `TECTONIC` environment variable, a compiler on PATH,
+or the task-local compiler under ignored `tmp/typesetting/`. It downloads only
+standard TeX resources into the package cache; after caching, `--offline`
+requires no network. The local compiler and cache are not redistributed.
+`prepare_latex.py` generates the printed six-participant table directly from
+the retained exact rational artifact, checking all 31 terms.
+
+After rendering both PDFs with Poppler, inspect all pages and record their
+current hashes in `visual_review.json`. Then run:
+
+    python paper/package_paper.py
+
+Packaging checks source/PDF hashes, embedded fonts, page bounds, unresolved
+references, required mathematical sections and the visual-review record. It
+runs 63 commands: the 61 retained exact checks, an additional chain-rule
+checker, and the wrapper validating all three supplied standard-library
+review scripts. The two external LP scripts were separately rerun and agree
+numerically; they are not exact optimality certificates. The full source
+archive contains both PDFs and all machine-readable matrices/certificates.
+
+The per-comment decisions and source limitations are in
+`../notes/revision_review_response.md`. No public DOI deposit, upload, push,
+submission or independent human review is claimed by this local revision.
+
+## Historical ReportLab production records
+
 ## Consolidated revision, 20 October 2026
 
 The current paper has **32 pages**. It retains the title, original Sections

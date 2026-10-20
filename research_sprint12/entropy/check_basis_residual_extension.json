@@ -9,6 +9,6 @@
   "original_profile_preserved": true,
   "all_authorized_five_residual_equalities": true,
   "all_seven_residuals_mutually_independent": true,
-  "elapsed_seconds": 0.766,
+  "elapsed_seconds": 0.718,
   "scope": "Polymatroid feasibility only. The auxiliary availability follows asymptotically from conditional source coding, but this particular truncated-direct-sum witness is not asserted entropic."
 }

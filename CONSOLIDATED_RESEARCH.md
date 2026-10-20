@@ -3,16 +3,15 @@
 Updated 20 October 2026. This is the current research index, consolidating both
 handoffs against research baseline `ddeada1` (manuscript baseline `68b0fd1`).
 It supersedes chronological status statements, not their proofs or artifacts.
-The original problem is still perfect cyclic (5,7) secret sharing. The paper
-retains its existing construction, proof sequence, family results and design;
-the consolidation adds structural supporting material, not a new optimum claim.
+The original problem is still perfect cyclic (5,7) secret sharing. The current paper retains the constructions and mathematical results while organizing them around the circle-versus-line question. The finite endpoint and local structural proofs now appear in a separate technical supplement. See [the review response](notes/revision_review_response.md) for attribution corrections, evidence scope and editorial decisions.
 
 **Current frontier:** `50/33 <= c(5,7) <= 8/5`. Linear and finite normal-subgroup
 homomorphic optima are exactly `8/5`. Five other unrestricted optima are attained.
 No Sprint 1–15 result improves the unrestricted (5,7) interval.
 
-- [Updated paper](output/pdf/cyclic_secret_sharing_paper.pdf)
-- [Editable manuscript](paper/manuscript.md) and [structured source](paper/manuscript.json)
+- [Updated paper](output/pdf/cyclic_secret_sharing_paper_revised.pdf)
+- [Technical supplement](output/pdf/cyclic_secret_sharing_supplement.pdf)
+- [Editable manuscript](paper/manuscript.md) and [canonical LaTeX source](paper/latex/main.tex)
 - [Verified source package](output/pdf/cyclic_secret_sharing_source.zip)
 - [Integration decisions and audit](notes/consolidation_audit.md)
 - [Production verification](paper/production_checks.json)
@@ -50,9 +49,11 @@ Evidence: [construction](notes/eight_fifths.md),
 [source audit](notes/robust_literature_round4.md),
 [matrix](constructions/cyclic_5_7_8_5.json),
 [certificate](robust_round4/entropy/sharpened_k_4.json).
-Paper: Sections 1–9, Appendices A–B.
+Paper: Sections 3–5; supplement Sections S5–S6.
 
 ### F2. Five exact unrestricted optima, with matching constructions
+
+Attribution correction after the supplied review: the (6,10) value follows from Csirmaz's prior prism theorem and Shannon/linear duality. The five values are valid; they are not five historically new numerical discoveries.
 
 | Cyclic instance | Exact c(k,n) | Field | Secret | Share | Randomness |
 |---|---:|---|---:|---:|---:|
@@ -79,7 +80,7 @@ Evidence: [ladder cases](notes/ladder_exact_cases.md),
 [(6,9)](notes/exact_six_of_nine.md),
 [cost-2 cases](notes/two_exact_optima.md),
 [matrices](constructions), [direct certificates](family_bounds).
-Paper: Section 13, Appendices E–F.
+Paper: Sections 6–7. The (6,10) value follows also from prior prism results and Shannon/linear duality; five exact values does not mean five historically new numbers.
 
 ### F3. Infinite family bounds and circle-versus-line comparisons
 
@@ -111,7 +112,7 @@ Evidence: [six-position proof](notes/family_lower_bound.md),
 [three-extra family](notes/three_gap_family.md),
 [nine-inequality proof](notes/ladder_exact_cases.md),
 [comparison](notes/progress_comparison.md).
-Paper: Sections 11–13, Appendices C–F.
+Paper: Sections 5–7 and Appendix A.
 
 ### F4. The finite local nonlinear problem has an exact weighted description
 
@@ -135,7 +136,7 @@ almost-entropic endpoint profile. A global extension is still required.
 Evidence: [normal form](notes/sprint13_rectangle_normal_form.md),
 [review](notes/sprint13_rectangle_review.md),
 [endpoint face](notes/sprint2_face_theory.md).
-Paper: Section 14, Appendix G.1.
+Supplement: Section S1.
 
 ### F5. Uniform connected components are a valid reduction only with costs
 
@@ -159,7 +160,7 @@ Evidence: [component proof](notes/sprint15_joint_compatibility.md),
 [counterexamples](notes/sprint15_component_analysis.md),
 [completion and closure](notes/sprint15_completion_scope.md),
 [independent audit](notes/sprint15_independent_review.md).
-Paper: Section 14, Appendices G.2–G.3.
+Supplement: Section S2.
 
 ### F6. Robust tension reduction, with a disproved intermediate shortcut
 
@@ -181,7 +182,7 @@ actual F17/F101 stationary tightened-source constructions.
 
 Evidence: [proof, controls and attribution](notes/sprint13_leakage.md),
 [review](notes/sprint13_rectangle_review.md).
-Paper: Section 14.2, Appendix G.3.
+Supplement: Section S3.
 
 ### F7. A quantitative stability bridge is valid but lacks an extraction theorem
 
@@ -198,7 +199,7 @@ and do not control a normalized infimum with growing secrets.
 Evidence: [bridge](notes/sprint7_entropy_bridge.md),
 [review](notes/sprint7_bridge_review.md),
 [global interpretation](notes/sprint8_global_completion.md).
-Paper: Appendix G.3 summary; full derivation supplementary.
+Supplement: Section S4.
 
 ### F8. Finite endpoint rigidity and global transport constrain constructions
 
@@ -221,7 +222,7 @@ Evidence: [rigidity](notes/sprint6_trade_structure.md),
 [transport](notes/sprint8_global_completion.md),
 [alignment control](notes/sprint8_secret_alignment.md),
 [operator control](notes/sprint7_global_mechanism.md).
-Paper: Section 14 context; details supplementary.
+Supplement: Sections S1 and S5–S6, with detailed supporting research notes.
 
 ### F9. Exact method limits and actual counterexamples prevent false proofs
 

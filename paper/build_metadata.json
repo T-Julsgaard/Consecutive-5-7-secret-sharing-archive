@@ -1,0 +1,46 @@
+{
+  "engine": "Tectonic 0.17.0+20260731",
+  "canonical_source": "paper/latex/main.tex",
+  "sources": {
+    "paper/build_paper.py": "565a93febd833b6d1b75d1a94e2a24f3394b6b4eeaf2130cc997c26528f213b6",
+    "paper/figures/access.pdf": "b60d470762191950c7f438581212cf847eb60b49604888cf246a398ec5b5422f",
+    "paper/figures/access.svg": "8cf956f6bbd42a9081ef493e52bc12f9ff2dc5c4874597c8ebefabb9e3d9fefe",
+    "paper/figures/atoms.pdf": "1272b66f9d25fa2d1023f12a7b1731b64b950e8df2624a574c5d70505bc0d21e",
+    "paper/figures/atoms.svg": "3cb0267e572e8c465b5d89c4149072d791d7cf06b1ece5b536c66d0ad5d51610",
+    "paper/figures/cycle.pdf": "995297653ec2b2f7e90e4fdf9d38d627c15bce98a83548ea35998f90373b2fd7",
+    "paper/figures/cycle.svg": "4da64f49739808e019f69f6a4be24d3aaf9e80a0e3cf729123fc684272e7e825",
+    "paper/latex/main.tex": "8fce36ac2c80c734fb8938937fc56700c75cf386bcdd10f7962caf963baf3590",
+    "paper/latex/preamble.tex": "48786da8289cd1243a118e9b58bec22e63a37fb9ec1010c654b12a13ce126353",
+    "paper/latex/references.tex": "7da67c4ece45122850ac2a4d74c89bb593d77b27e33c3863e92cc3073b234394",
+    "paper/latex/sections/endpoint_supplement.tex": "9a50f9706e608915b5b39fdc209083f6bf8ce6897b9c215df55be5926b763386",
+    "paper/latex/sections/extension.tex": "5236887aa220fc04daa1e33ecfb7c70ab9e2fdab3ad96c8642ecf68d922c1454",
+    "paper/latex/sections/related.tex": "718187c17d94a4c07f36ba385900f840c95cf12e5c50f4d241f4e5e26c7e1c72",
+    "paper/latex/sections/six_certificate.tex": "a848386130afe87a8a9f66ad5c193dec47d4c9777e38f5c57571d2398788c7fd",
+    "paper/latex/supplement.tex": "abe5d780ba6455f73ad1ba80528f3e34534332c4a66e05938d64445d77d3e3d4",
+    "paper/prepare_latex.py": "1804856622e1279e5d7492a7f14f8aedcaf719059c326f779adf940e7a155725"
+  },
+  "artifacts": {
+    "cyclic_secret_sharing_paper_revised.pdf": {
+      "sha256": "fd6bcda3b909be7f15f25090b9c86c20fc00b86747eba1e53f85aced82c13531",
+      "pages": 14
+    },
+    "cyclic_secret_sharing_supplement.pdf": {
+      "sha256": "f7888510c6122ffa8ffe08fa8ed51f46c59608af1a56e5cbd7a41f71c736da23",
+      "pages": 10
+    }
+  },
+  "compilation": {
+    "main": {
+      "engine_output": "note: \"version 2\" Tectonic command-line interface activated\nnote: using only cached resource files\nnote: Running TeX ...\nnote: Rerunning TeX because \"main.out\" changed ...\nnote: Rerunning TeX because \"main.aux\" changed ...\nnote: Running xdvipdfmx ...\nnote: Writing `C:\\Users\\thoma\\Documents\\Git\\Solved\\cyclic-secret-sharing\\tmp\\paper-build\\main\\main.aux` (14.521484375 KiB)\nnote: Writing `C:\\Users\\thoma\\Documents\\Git\\Solved\\cyclic-secret-sharing\\tmp\\paper-build\\main\\main.log` (29.958984375 KiB)\nnote: Writing `C:\\Users\\thoma\\Documents\\Git\\Solved\\cyclic-secret-sharing\\tmp\\paper-build\\main\\main.pdf` (282.5263671875 KiB)\nnote: Writing `C:\\Users\\thoma\\Documents\\Git\\Solved\\cyclic-secret-sharing\\tmp\\paper-build\\main\\main.out` (5.146484375 KiB)\nFontconfig error: Cannot load default config file: No such file: (null)\nwarning: accessing absolute path `C:/WINDOWS/fonts\\timesi.ttf`; build may not be reproducible in other environments\nwarning: accessing absolute path `C:/WINDOWS/fonts\\timesbd.ttf`; build may not be reproducible in other environments\nwarning: accessing absolute path `C:/WINDOWS/fonts\\times.ttf`; build may not be reproducible in other environments\nwarning: accessing absolute path `C:/WINDOWS/fonts\\timesbi.ttf`; build may not be reproducible in other environments\nwarning: references:13: Underfull \\hbox (badness 3078) in paragraph at lines 8--13\nwarning: references:16: Underfull \\hbox (badness 10000) in paragraph at lines 13--16\nwarning: references:13: Underfull \\hbox (badness 3078) in paragraph at lines 8--13\nwarning: references:16: Underfull \\hbox (badness 10000) in paragraph at lines 13--16\nwarning: references:13: Underfull \\hbox (badness 3078) in paragraph at lines 8--13\nwarning: references:16: Underfull \\hbox (badness 10000) in paragraph at lines 13--16\nwarning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.\n",
+      "overfull_boxes": 0,
+      "undefined_references": 0,
+      "missing_characters": 0
+    },
+    "supplement": {
+      "engine_output": "note: \"version 2\" Tectonic command-line interface activated\nnote: using only cached resource files\nnote: Running TeX ...\nnote: Rerunning TeX because \"supplement.out\" changed ...\nnote: Running xdvipdfmx ...\nnote: Writing `C:\\Users\\thoma\\Documents\\Git\\Solved\\cyclic-secret-sharing\\tmp\\paper-build\\supplement\\supplement.out` (2.2197265625 KiB)\nnote: Writing `C:\\Users\\thoma\\Documents\\Git\\Solved\\cyclic-secret-sharing\\tmp\\paper-build\\supplement\\supplement.log` (29.5400390625 KiB)\nnote: Writing `C:\\Users\\thoma\\Documents\\Git\\Solved\\cyclic-secret-sharing\\tmp\\paper-build\\supplement\\supplement.aux` (6.7919921875 KiB)\nnote: Writing `C:\\Users\\thoma\\Documents\\Git\\Solved\\cyclic-secret-sharing\\tmp\\paper-build\\supplement\\supplement.pdf` (287.763671875 KiB)\nFontconfig error: Cannot load default config file: No such file: (null)\nwarning: accessing absolute path `C:/WINDOWS/fonts\\timesi.ttf`; build may not be reproducible in other environments\nwarning: accessing absolute path `C:/WINDOWS/fonts\\timesbd.ttf`; build may not be reproducible in other environments\nwarning: accessing absolute path `C:/WINDOWS/fonts\\times.ttf`; build may not be reproducible in other environments\nwarning: accessing absolute path `C:/WINDOWS/fonts\\timesbi.ttf`; build may not be reproducible in other environments\nwarning: references:13: Underfull \\hbox (badness 3078) in paragraph at lines 8--13\nwarning: references:16: Underfull \\hbox (badness 10000) in paragraph at lines 13--16\nwarning: references:13: Underfull \\hbox (badness 3078) in paragraph at lines 8--13\nwarning: references:16: Underfull \\hbox (badness 10000) in paragraph at lines 13--16\nwarning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.\n",
+      "overfull_boxes": 0,
+      "undefined_references": 0,
+      "missing_characters": 0
+    }
+  }
+}

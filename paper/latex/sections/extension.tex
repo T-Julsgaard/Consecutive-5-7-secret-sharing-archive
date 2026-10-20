@@ -1,0 +1,141 @@
+We use two standard operations on almost-entropic profiles. The first adds
+conditionally independent copies while retaining every original coordinate;
+the second removes the private entropy of a coordinate. We state the forms
+needed below; see \cite[Lemmas~1 and~5]{csirmaz2026}.
+
+\begin{lemma}[Copy lemma]\label{lem:copy}
+Let an almost-entropic profile be given on a finite collection
+$\mathcal N$ containing a label $A$, and let $M$ be a subtuple of the
+remaining labels. There is an almost-entropic extension by $R$ such that
+\[
+ H(R,Q)=H(A,Q)\quad\text{for every subtuple }Q\subseteq M,
+ \qquad I(R;\mathcal N\mid M)=0.
+\]
+The restriction to $\mathcal N$ is unchanged.
+\end{lemma}
+
+For finite random variables, one samples $R$ from the conditional law of
+$A$ given $M$, independently of the original tuple given $M$. The
+almost-entropic statement follows by applying this construction to
+entropic approximants and taking a convergent subsequence: $H(R)=H(A)$
+bounds the added coordinates.
+
+\begin{lemma}[Coordinate tightening]\label{lem:tightening}
+Let $f$ be an almost-entropic profile on a finite label set $V$, let
+$r\in V$, and put $\alpha=f(V)-f(V\setminus\{r\})$. Then the function
+\[
+ f^{\downarrow r}(K)
+   =f(K)-\alpha\,\mathbf 1_{\{r\in K\}},
+ \qquad K\subseteq V,
+\]
+is almost entropic.
+\end{lemma}
+
+The following refinement retains a prescribed common part $E$. The
+quantity $J$ therefore measures the correlation remaining after that
+part is known.
+
+\begin{samepage}
+\begin{lemma}[Conditional quantitative extension]\label{lem:extension}
+Suppose an almost-entropic profile contains labels $A,X,Y,E$ and any
+additional original labels, with
+$H(E\mid X)=H(E\mid Y)=0$. Set
+\[
+ D=I(A;X\mid Y)+I(A;Y\mid X),
+ \qquad J=I(X;Y\mid E).
+\]
+For every integer $m\geq1$ and every $\theta\geq0$, the entire original
+profile has an almost-entropic extension by $W$ satisfying
+\[
+ H(W\mid X,Y)=H(E\mid W)=0.
+\]
+If $r=I(A;X,Y\mid W)$ and $e=H(W\mid X)+H(W\mid Y)$, then
+\begin{equation}\label{eq:conditional-extension}
+ r+\theta e
+ \leq \left(1+\frac{\theta(m-1)}2\right)D+\frac Jm.
+\end{equation}
+\end{lemma}
+\end{samepage}
+
+\begin{proof}
+Write $\mathcal N$ for the full original tuple and put
+$M=(X,Y,E)$ and $c=H(A\mid M)=H(A\mid X,Y)$. Add
+$R_1,\ldots,R_m$ as conditionally independent copies of $A$ over $M$,
+independent of $\mathcal N$ given $M$. Write $\mathcal I=\{1,\ldots,m\}$
+and denote the resulting profile by $f$. For each $j$,
+\[
+ H_f(R_j\mid\mathcal N,R_{\mathcal I\setminus\{j\}})=c.
+\]
+Tighten each $R_j$ using Lemma~\ref{lem:tightening}. A subtraction for
+another label appears in both terms defining the next conditional
+entropy and cancels. Thus each tightening subtracts $c$, and the final
+profile $g$ satisfies
+\begin{equation}\label{eq:individual-tightening}
+ H_g(Q,R_B)=H_f(Q,R_B)-|B|c
+ \quad(Q\subseteq\mathcal N,\ B\subseteq\mathcal I).
+\end{equation}
+All original entropies are preserved, and every tightened $R_j$ is
+determined by $M$, hence by $(X,Y)$.
+
+For completeness, the copied profile can be obtained for an
+almost-entropic input by first using finite entropic approximants. Always
+include $E$ in the copy base $M$; its functional dependencies need not
+hold exactly on the approximants. The finitely many added coordinates
+are bounded by the original entropies and $mH(A)$, so a subsequence
+converges. The copy identities and the finite sequence of tightening
+maps are continuous, giving the profile and identities above.
+
+In $g$, define $W_i=(E,R_1,\ldots,R_i)$ for $0\leq i\leq m$, with
+$W_0=E$. These tuples satisfy
+$H(W_i\mid X,Y)=H(E\mid W_i)=0$.
+Before tightening, the marginal profile on $(M,A,R_1,\ldots,R_m)$
+is invariant under permutations of $A,R_1,\ldots,R_m$. This follows from
+conditional exchangeability on each finite approximant. Applying
+\eqref{eq:individual-tightening} gives
+\[
+ H_g(Q,W_{i+1})=H_g(Q,A,W_i)-c
+ \quad\text{for }Q=\varnothing,X,Y,(X,Y).
+\]
+Consequently
+\begin{equation}\label{eq:conditional-copy-recurrence}
+ I_g(X;Y\mid W_{i+1})=I_g(X;Y\mid A,W_i).
+\end{equation}
+Conditional subadditivity before tightening also gives
+\begin{align*}
+ H_g(W_i\mid X)
+ &\leq H(E\mid X)+i\bigl(H(A\mid X,E)-c\bigr)
+   =iI(A;Y\mid X),\\
+ H_g(W_i\mid Y)
+ &\leq H(E\mid Y)+i\bigl(H(A\mid Y,E)-c\bigr)
+   =iI(A;X\mid Y).
+\end{align*}
+
+All subsequent quantities are evaluated in $g$. Set
+\begin{align*}
+ D_i&=I(A;X\mid Y,W_i)+I(A;Y\mid X,W_i),\\
+ q_i&=I(X;Y\mid W_i)-I(X;Y\mid W_{i+1}),\\
+ r_i&=I(A;X,Y\mid W_i),\qquad
+ e_i=H(W_i\mid X)+H(W_i\mid Y).
+\end{align*}
+Since $W_i$ is determined by $(X,Y)$, the chain rule and
+\eqref{eq:conditional-copy-recurrence} yield
+\[
+ D_i=D-I(A;W_i\mid X)-I(A;W_i\mid Y)\leq D,
+ \qquad r_i=D_i+q_i.
+\]
+Together with $e_i\leq iD$, these identities imply
+\begin{align*}
+ \sum_{i=0}^{m-1}(r_i+\theta e_i)
+ &\leq\left(m+\frac{\theta m(m-1)}2\right)D
+      +I(X;Y\mid E)-I(X;Y\mid W_m)\\
+ &\leq\left(m+\frac{\theta m(m-1)}2\right)D+J.
+\end{align*}
+Choose a summand at most the average and retain its $W_i$ as $W$.
+This proves \eqref{eq:conditional-extension}. The individual $q_i$ need
+not be nonnegative; only their telescoping sum is used.
+\end{proof}
+
+The conclusion concerns an almost-entropic extension. In particular, it
+does not assert that all the displayed properties can be realized by one
+finite auxiliary random variable. In the lower-bound argument this is
+sufficient: Shannon inequalities hold on the extended profile.

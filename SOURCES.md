@@ -1,5 +1,31 @@
 # Literature audit
 
+## Supplied-review attribution correction, 20 October 2026
+
+The revised article cites Martí-Farré–Padró, *On Secret Sharing Schemes,
+Matroids and Polymatroids*, J. Math. Cryptology 4 (2010), 95–120,
+DOI 10.1515/jmc.2010.004, author full-version Theorem 3.9:
+kappa(Gamma)=kappa(Gamma*). This is Shannon-polymatroid duality; it does not
+assert unrestricted complexity duality. Direct original-rule Shannon
+certificates remain explicit evidence, not a new workaround for missing
+Shannon duality.
+
+Csirmaz's prior pentagonal-prism bound is Shannon-type. Combining it with
+polymatroid and linear duality gives c(6,10)=7/4; the current article credits
+that consequence explicitly. The other four exact cyclic cases and the 8/5
+construction retain their bounded priority qualifications in the research
+record. Li–Song–Li's full 2014 table remains inaccessible; no exhaustive
+novelty certification is claimed. Precise retrieval limits and primary links
+are in [the revision audit](notes/revision_review_response.md).
+
+The supplied AI review's LP scripts agree numerically with our exact
+certificates but do not themselves produce exact primal/dual certificates.
+They also do not prove an all-k Shannon optimum of 3/2 for c(k,k+2).
+That barrier is asserted only for the verified (5,7) instance. The exact
+common-part citation in Matveev–Romashchenko v2 is Lemma 1 (credited there
+to Studený) and Corollary G. Earlier entries below retain their historical
+scope and attribution wording where superseded.
+
 ## Consolidation scope audit, 20 October 2026
 
 Both handoffs are now reconciled in [the ranked research index](CONSOLIDATED_RESEARCH.md).

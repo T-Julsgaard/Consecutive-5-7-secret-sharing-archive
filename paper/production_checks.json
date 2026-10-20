@@ -1,18 +1,62 @@
 {
-  "pages": 32,
-  "page_size": "US Letter",
-  "body_font": "Times New Roman 10 pt",
-  "math_symbol_fallback": "Cambria Math, five glyphs absent from Times New Roman",
-  "embedded_fonts": {
-    "/AAAAAA+TimesNewRomanPSMT": true,
-    "/AAAAAA+TimesNewRomanPS-BoldMT": true,
-    "/AAAAAA+TimesNewRomanPS-ItalicMT": true,
-    "/AAAAAA+CambriaMath-1": true
+  "research_base_commit": "4e4b31d",
+  "artifacts": {
+    "cyclic_secret_sharing_paper_revised.pdf": {
+      "pages": 14,
+      "page_size": "US Letter",
+      "body_font": "Times New Roman 10 pt",
+      "math_fonts": "newtxmath, vector Type 1 mathematics",
+      "embedded_fonts": {
+        "/IHAIZV+TimesNewRomanPSMT": true,
+        "/BZIVMZ+TimesNewRomanPS-BoldMT": true,
+        "/AKHCZK+NewTXMI": true,
+        "/VDVGTR+txsys": true,
+        "/CAFSZL+CMR9": true,
+        "/DDIEWW+txmiaX": true,
+        "/FKPJSN+CMR10": true,
+        "/PVTTLK+txsyb": true,
+        "/NOMARO+CMR7": true,
+        "/KPXLOM+NewTXMI7": true,
+        "/UTACNV+txexs": true,
+        "/IXFAWU+TimesNewRomanPS-ItalicMT": true,
+        "/FZDNHS+CMR12": true,
+        "/JAGKKY+txsya": true,
+        "/DZGKAF+CMR5": true,
+        "/TQTHRL+LMSans10-Regular": true,
+        "/YEUUOC+LMSans9-Regular": true
+      },
+      "links": 81,
+      "characters_outside_body": 0,
+      "missing_glyph_or_replacement_characters": false
+    },
+    "cyclic_secret_sharing_supplement.pdf": {
+      "pages": 10,
+      "page_size": "US Letter",
+      "body_font": "Times New Roman 10 pt",
+      "math_fonts": "newtxmath, vector Type 1 mathematics",
+      "embedded_fonts": {
+        "/IHAIZV+TimesNewRomanPSMT": true,
+        "/YEUUOC+txsys": true,
+        "/AKHCZK+CMR10": true,
+        "/VDVGTR+NewTXMI": true,
+        "/BZIVMZ+TimesNewRomanPS-BoldMT": true,
+        "/CAFSZL+txmiaX": true,
+        "/DDIEWW+CMR7": true,
+        "/IXFAWU+TimesNewRomanPS-ItalicMT": true,
+        "/FKPJSN+NewTXMI7": true,
+        "/PVTTLK+txexs": true,
+        "/JAGKKY+NewTXMI5": true,
+        "/KPXLOM+txsya": true,
+        "/NOMARO+txsyb": true,
+        "/TQTHRL+LMSans10-Regular": true,
+        "/UTACNV+CMR9": true
+      },
+      "links": 44,
+      "characters_outside_body": 0,
+      "missing_glyph_or_replacement_characters": false
+    }
   },
-  "external_reference_links": 13,
-  "missing_glyph_or_replacement_characters": false,
-  "characters_outside_body_column": 0,
-  "visual_review": "All 32 Poppler-rendered pages reviewed in contact sheets. New local-structure pages, Appendix G, future priorities, discussion and the reference page also inspected at full resolution. Existing typography and three vector figures retained; no clipping or overlaps observed.",
+  "typesetting": "Tectonic 0.17.0+20260731",
   "proof_checks": [
     {
       "command": "python family_bounds/check_ladder_identity.py",
@@ -102,7 +146,7 @@
     {
       "command": "python -m unittest discover -s tests -v",
       "exit_code": 0,
-      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.003s\n\nOK\n"
+      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.007s\n\nOK\n"
     },
     {
       "command": "python research_sprint1/audit/check_exchangeable.py research_sprint1/exchangeable_8_joint_matus5.json",
@@ -152,7 +196,7 @@
     {
       "command": "python research_sprint5/audit/check_all_mixed_zy.py research_sprint5/adaptive_s3_4_2_cuts_exact.json",
       "exit_code": 0,
-      "output": "{\n  \"source\": \"research_sprint5/adaptive_s3_4_2_cuts_exact.json\",\n  \"all_distinct_atomic_mixed_ZY_exact\": true,\n  \"ordered_type_rows_with_duplicates\": 475648,\n  \"minimum_slack\": \"0\",\n  \"common_denominator\": \"58989212521094492736\",\n  \"seconds\": 1.922000000020489,\n  \"scope\": \"Both families represented among four distinct atoms; every disjoint original/count conditioner\"\n}\n"
+      "output": "{\n  \"source\": \"research_sprint5/adaptive_s3_4_2_cuts_exact.json\",\n  \"all_distinct_atomic_mixed_ZY_exact\": true,\n  \"ordered_type_rows_with_duplicates\": 475648,\n  \"minimum_slack\": \"0\",\n  \"common_denominator\": \"58989212521094492736\",\n  \"seconds\": 2.0,\n  \"scope\": \"Both families represented among four distinct atoms; every disjoint original/count conditioner\"\n}\n"
     },
     {
       "command": "python research_sprint5/nonlinear/check_weighted_trade.py",
@@ -207,7 +251,7 @@
     {
       "command": "python research_sprint9/spectral/check_private_spectrum.py",
       "exit_code": 0,
-      "output": "{\n  \"verified\": true,\n  \"field\": 17,\n  \"input_dimension\": 43,\n  \"private_masks\": [\n    122,\n    118,\n    110,\n    94,\n    117,\n    109,\n    93,\n    61,\n    107,\n    91,\n    59,\n    87,\n    55,\n    47\n  ],\n  \"kernel_dimensions\": [\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5\n  ],\n  \"rank_tests\": [\n    {\n      \"included_bases\": 14,\n      \"subsets_checked\": 1,\n      \"all_spans_full\": true\n    },\n    {\n      \"included_bases\": 13,\n      \"subsets_checked\": 14,\n      \"all_spans_full\": true\n    },\n    {\n      \"included_bases\": 12,\n      \"subsets_checked\": 4,\n      \"all_spans_full\": false\n    }\n  ],\n  \"maximum_preserved_private_bases\": 12,\n  \"second_eigenvalue\": \"12/14\",\n  \"spectral_gap\": \"2/14\",\n  \"tensor_power_statement\": \"Every positive tensor power has the same maximum nontrivial eigenvalue: preserving a block tuple requires preserving each block character.\",\n  \"seconds\": 0.15599999998812564,\n  \"scope\": \"Actual verified 8/5 F17 scheme and tensor powers; not the 50/33 numerical endpoint, no unrestricted lower bound.\"\n}\n"
+      "output": "{\n  \"verified\": true,\n  \"field\": 17,\n  \"input_dimension\": 43,\n  \"private_masks\": [\n    122,\n    118,\n    110,\n    94,\n    117,\n    109,\n    93,\n    61,\n    107,\n    91,\n    59,\n    87,\n    55,\n    47\n  ],\n  \"kernel_dimensions\": [\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5,\n    5\n  ],\n  \"rank_tests\": [\n    {\n      \"included_bases\": 14,\n      \"subsets_checked\": 1,\n      \"all_spans_full\": true\n    },\n    {\n      \"included_bases\": 13,\n      \"subsets_checked\": 14,\n      \"all_spans_full\": true\n    },\n    {\n      \"included_bases\": 12,\n      \"subsets_checked\": 4,\n      \"all_spans_full\": false\n    }\n  ],\n  \"maximum_preserved_private_bases\": 12,\n  \"second_eigenvalue\": \"12/14\",\n  \"spectral_gap\": \"2/14\",\n  \"tensor_power_statement\": \"Every positive tensor power has the same maximum nontrivial eigenvalue: preserving a block tuple requires preserving each block character.\",\n  \"seconds\": 0.1879999999946449,\n  \"scope\": \"Actual verified 8/5 F17 scheme and tensor powers; not the 50/33 numerical endpoint, no unrestricted lower bound.\"\n}\n"
     },
     {
       "command": "python research_sprint10/candidates/check_nonlinear_core_review.py",
@@ -237,7 +281,7 @@
     {
       "command": "python research_sprint12/entropy/check_basis_residual_extension.py",
       "exit_code": 0,
-      "output": "{\n  \"verified\": true,\n  \"original_labels\": 8,\n  \"auxiliary_labels\": 7,\n  \"integer_scale\": 33,\n  \"formula\": \"h_extension(A,J)=min(h_original(A)+17*|J|,267)\",\n  \"elemental_Shannon_rows\": 860175,\n  \"minimum_slack\": 0,\n  \"original_profile_preserved\": true,\n  \"all_authorized_five_residual_equalities\": true,\n  \"all_seven_residuals_mutually_independent\": true,\n  \"elapsed_seconds\": 0.766,\n  \"scope\": \"Polymatroid feasibility only. The auxiliary availability follows asymptotically from conditional source coding, but this particular truncated-direct-sum witness is not asserted entropic.\"\n}\n"
+      "output": "{\n  \"verified\": true,\n  \"original_labels\": 8,\n  \"auxiliary_labels\": 7,\n  \"integer_scale\": 33,\n  \"formula\": \"h_extension(A,J)=min(h_original(A)+17*|J|,267)\",\n  \"elemental_Shannon_rows\": 860175,\n  \"minimum_slack\": 0,\n  \"original_profile_preserved\": true,\n  \"all_authorized_five_residual_equalities\": true,\n  \"all_seven_residuals_mutually_independent\": true,\n  \"elapsed_seconds\": 0.718,\n  \"scope\": \"Polymatroid feasibility only. The auxiliary availability follows asymptotically from conditional source coding, but this particular truncated-direct-sum witness is not asserted entropic.\"\n}\n"
     },
     {
       "command": "python research_sprint12/audit/check_leakage_identity.py",
@@ -287,7 +331,7 @@
     {
       "command": "python research_sprint14/review/check_W_first_review.py",
       "exit_code": 0,
-      "output": "{\n  \"verified\": true,\n  \"method\": \"Independent complete Latin patterns; direct developed UT decoder cells and all eighteen ST probability cells.\",\n  \"stages\": {\n    \"T_pattern_pairs\": 720,\n    \"U_candidates\": 864,\n    \"V_candidates\": 864,\n    \"separately_filtered_joins\": 3888,\n    \"SUV_completion_failure\": 3888\n  },\n  \"ST_distinct_pair_count_types\": {\n    \"((2, 18),)\": 2592,\n    \"((2, 6), (4, 12))\": 1296\n  },\n  \"conditional_U_V_mutual_information_bits\": {\n    \"1\": 2592,\n    \"1/3\": 1296\n  },\n  \"elapsed_seconds\": 2.0780000000086147,\n  \"scope\": \"One specified C6 additive development with increasing T palettes; not all W-first mechanisms or arbitrary nonlinear schemes.\"\n}\n"
+      "output": "{\n  \"verified\": true,\n  \"method\": \"Independent complete Latin patterns; direct developed UT decoder cells and all eighteen ST probability cells.\",\n  \"stages\": {\n    \"T_pattern_pairs\": 720,\n    \"U_candidates\": 864,\n    \"V_candidates\": 864,\n    \"separately_filtered_joins\": 3888,\n    \"SUV_completion_failure\": 3888\n  },\n  \"ST_distinct_pair_count_types\": {\n    \"((2, 18),)\": 2592,\n    \"((2, 6), (4, 12))\": 1296\n  },\n  \"conditional_U_V_mutual_information_bits\": {\n    \"1\": 2592,\n    \"1/3\": 1296\n  },\n  \"elapsed_seconds\": 2.2809999999881256,\n  \"scope\": \"One specified C6 additive development with increasing T palettes; not all W-first mechanisms or arbitrary nonlinear schemes.\"\n}\n"
     },
     {
       "command": "python research_sprint15/components/check_conditioning_counterexamples.py",
@@ -318,8 +362,69 @@
       "command": "python research_sprint15/review/check_completion_errors_review.py",
       "exit_code": 0,
       "output": "{\n  \"verified\": true,\n  \"access_equalities_generated\": 16,\n  \"independent_access_equality_rank\": 15,\n  \"formal_parameter_checks\": [\n    \"0\",\n    \"1\",\n    \"3\",\n    \"1/2\"\n  ],\n  \"method\": \"Exact rational reduction modulo the full perfect-access equality span; independent bitmask entropy representation.\",\n  \"independent_control\": \"Uniform four-bit linear source with S=[1],U=[2,4],V=[2,8],T=[3],W=[15].\",\n  \"completion_errors_bits\": {\n    \"UV\": 0,\n    \"UW\": 0,\n    \"VW\": 0,\n    \"TW\": 1\n  },\n  \"Delta\": 0,\n  \"L\": 0,\n  \"D\": 0,\n  \"conclusion\": \"Weighted entropy form equals original target only after the displayed completion corrections. The weighted form alone fails on this perfect-law control.\",\n  \"limitation\": \"The original Q/L3 targets are not refuted and no robust theorem is proved.\"\n}\n"
+    },
+    {
+      "command": "python robust_round4/literature/check_chain_rules.py",
+      "exit_code": 0,
+      "output": "PASS: exact entropy-coordinate identities and refined averaging coefficient for k=1,...,100.\nGiven source Construction 2, the combined coefficient is 1+lambda*(k-1)/2; no floating arithmetic used.\n"
+    },
+    {
+      "command": "python verification/external_review_2026_10_20/run_exact.py",
+      "exit_code": 0,
+      "output": "{\n  \"status\": \"passed\",\n  \"checks\": [\n    {\n      \"script\": \"verify_85.py\",\n      \"exit_code\": 0,\n      \"validated\": true,\n      \"conclusion\": \"Two 128-coalition checks, fourteen determinants, and dimensions match\"\n    },\n    {\n      \"script\": \"verify_covers.py\",\n      \"exit_code\": 0,\n      \"validated\": true,\n      \"conclusion\": \"Twelve sufficient extremal-coalition checks pass across six constructions\"\n    },\n    {\n      \"script\": \"verify_entropy.py\",\n      \"exit_code\": 0,\n      \"validated\": true,\n      \"conclusion\": \"Endpoint samples and control, eight finite-j identities, and four B/C expansions match\"\n    }\n  ],\n  \"source_hashes\": {\n    \"README.txt\": \"5b956bc0b4216fca1e38c29b17f7f03a83a08df0d9086bd2cbf117b921e9a4cc\",\n    \"verify_85.py\": \"2abc063bf5a7e6946c5006d2b52e8dc1623f822567650df37b42ff50b2ad3dca\",\n    \"verify_covers.py\": \"320bb9870cfa71634fb5a78bc78ebc324c79853187f0377c904915521331f912\",\n    \"verify_entropy.py\": \"3baed541dad40766a8ca91dfb08fe6279f85870463567204627a3a3d909c0e9f\",\n    \"verify_lp.py\": \"b1731d18fd60650c4ac9c5194a13c878ffd6014028cc8036c347bec6b2f47f22\",\n    \"verify_lp2.py\": \"da60888d6301f4a8c018f2b723c57dda6aeeaf510093cd8df59c783dbb1e483c\"\n  },\n  \"scope\": \"Three supplied exact-arithmetic programs with explicit output validation; numerical LP programs excluded\",\n  \"provenance\": \"External AI-assisted review, not independent human peer review\"\n}\n"
     }
   ],
-  "research_base_commit": "ddeada1",
-  "verification_scope": "18 existing principal checks plus 43 selected exact consolidation checks spanning all 15 sprints. Historical checkpoint notes retain additional checks not rerun here. No numerical discovery or new optimum is claimed."
+  "visual_review": {
+    "date": "2026-10-20",
+    "reviewer": "Codex, AI-assisted visual inspection; no human peer review",
+    "rendering": "Poppler pdftoppm, 1300-pixel page images",
+    "method": "Inspected all pages in ordered contact sheets; additionally inspected full-page dense displays, extension proofs, certificate tables, references and the revised two-line correlation definition.",
+    "observations": [
+      "Native fractions, delimiters, subscripts and mathematical operators are legible.",
+      "No clipped displays, collisions, missing glyphs, empty pages or detached equation numbers observed.",
+      "The conditional extension statement remains together at the top of page 7.",
+      "All references fit on the last page of each artifact; no nearly empty overflow reference page remains.",
+      "Retained diagrams are vector graphics; table and figure captions and automatic references are consistent."
+    ],
+    "artifacts": {
+      "cyclic_secret_sharing_paper_revised.pdf": {
+        "sha256": "fd6bcda3b909be7f15f25090b9c86c20fc00b86747eba1e53f85aced82c13531",
+        "pages_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "status": "passed"
+      },
+      "cyclic_secret_sharing_supplement.pdf": {
+        "sha256": "f7888510c6122ffa8ffe08fa8ed51f46c59608af1a56e5cbd7a41f71c736da23",
+        "pages_reviewed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "status": "passed"
+      }
+    },
+    "rebuild_check": "All 24 final Poppler page images match the approved renders byte-for-byte after the final source-packaging cleanup."
+  },
+  "verification_scope": "63 recorded commands: 61 retained checks, chain-rule identities, and an output-validating wrapper for three supplied exact scripts. The two supplied LP scripts are separate numerical cross-checks; they are not exact LP certificates."
 }

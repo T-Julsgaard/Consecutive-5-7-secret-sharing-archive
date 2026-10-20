@@ -1,4 +1,21 @@
-# Cyclic-consecutive secret sharing: verified 8/5 upper bound
+# Cyclic secret sharing: entropy bounds and exact optima
+
+**Current article:** [14-page revised paper](output/pdf/cyclic_secret_sharing_paper_revised.pdf),
+[10-page technical supplement](output/pdf/cyclic_secret_sharing_supplement.pdf),
+and [complete source archive](output/pdf/cyclic_secret_sharing_source.zip).
+The article now starts from Herranz–Sáez's circle-versus-line question and
+separates the completed results from the remaining nonlinear problem.
+The [review response](notes/revision_review_response.md) records the mathematical,
+attribution and exposition changes. In particular, the (6,10) value is a
+consequence of prior prism results plus Shannon/linear duality, not a claim
+of a historically new number.
+
+The canonical editable sources are [main.tex](paper/latex/main.tex) and
+[supplement.tex](paper/latex/supplement.tex). The former JSON manuscript is
+preserved under `paper/history/`. The older unsuffixed PDF remains the baseline
+copy because Windows held it open during revision; use the revised file above.
+
+## Earlier result summary
 
 **Current research index:** [Consolidated findings and ranked open questions](CONSOLIDATED_RESEARCH.md).
 Both research streams are reconciled in the updated paper; the
@@ -38,9 +55,9 @@ python family_bounds/check_six_minor.py
 python family_bounds/check_embedding.py
 ```
 
-**[Read the illustrated paper](output/pdf/cyclic_secret_sharing_paper.pdf)**
+**[Read the illustrated paper](output/pdf/cyclic_secret_sharing_paper_revised.pdf)**
 or **[download the reproducibility package](output/pdf/cyclic_secret_sharing_source.zip)**.
-The 32-page manuscript includes three vector figures, complete arguments and
+The article and supplement include vector figures, complete arguments and
 an AI assistance disclosure. [Editable text](paper/manuscript.md),
 [production instructions](paper/README.md), matrices and exact certificates
 are included in this repository.

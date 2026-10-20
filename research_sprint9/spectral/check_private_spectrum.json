@@ -3297,6 +3297,6 @@
     "annihilated_kernel_span_rank": 42
   },
   "tensor_power_statement": "Every positive tensor power has the same maximum nontrivial eigenvalue: preserving a block tuple requires preserving each block character.",
-  "seconds": 0.15599999998812564,
+  "seconds": 0.1879999999946449,
   "scope": "Actual verified 8/5 F17 scheme and tensor powers; not the 50/33 numerical endpoint, no unrestricted lower bound."
 }

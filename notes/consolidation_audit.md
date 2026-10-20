@@ -1,5 +1,10 @@
 # Consolidation and integration audit
 
+**Subsequent revision:** the supplied AI review led to a 14-page LaTeX article
+and a 10-page supplement, corrected Shannon-duality/prism attribution, and a
+fuller conditional-extension proof. This file records the earlier 32-page
+consolidation. See [the current review response](revision_review_response.md).
+
 20 October 2026. Research baseline: `ddeada1`; existing manuscript baseline:
 `68b0fd1`. The checkout was clean before consolidation. The earlier stable
 snapshot `8871149` was not restored. Both handoffs and all fifteen sprint

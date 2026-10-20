@@ -1,36 +1,79 @@
-"""Audit the final PDF and assemble the local reproducibility package."""
+"""Verify the current LaTeX article, supplement, and local source archive."""
 from pathlib import Path
-import hashlib,json,subprocess,zipfile
+import hashlib
+import json
+import subprocess
+import sys
+import zipfile
+
 import pdfplumber
 from pypdf import PdfReader
 
-ROOT=Path(__file__).resolve().parents[1];HERE=Path(__file__).parent
-OUT=ROOT/'output/pdf';PDF=OUT/'cyclic_secret_sharing_paper.pdf'
+ROOT=Path(__file__).resolve().parents[1]
+HERE=Path(__file__).parent
+OUT=ROOT/'output/pdf'
+
+def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def audit_pdf(path, expected):
+    with pdfplumber.open(path) as document:
+        assert len(document.pages)==expected
+        texts=[p.extract_text(x_tolerance=1) or '' for p in document.pages]
+        assert all(t and '\x00' not in t and '\ufffd' not in t for t in texts)
+        outside=[]
+        for i,p in enumerate(document.pages):
+            assert (p.width,p.height)==(612,792)
+            outside.extend((i+1,c['text']) for c in p.chars if
+                           c['x0']<88 or c['x1']>524 or c['top']<44 or c['bottom']>765)
+        assert not outside,outside[:30]
+    fonts={};links=0
+    for page in PdfReader(path).pages:
+        for ref in page['/Resources'].get('/Font',{}).values():
+            font=ref.get_object()
+            children=font.get('/DescendantFonts') or [font]
+            for item in children:
+                f=item.get_object() if hasattr(item,'get_object') else item
+                desc=f.get('/FontDescriptor')
+                name=str(f.get('/BaseFont',font.get('/BaseFont')))
+                if desc:
+                    desc=desc.get_object()
+                    fonts[name]=any(k in desc for k in ('/FontFile','/FontFile2','/FontFile3'))
+                else:
+                    fonts[name]=False
+        links+=sum(a.get_object().get('/Subtype')=='/Link' for a in page.get('/Annots',[]))
+    assert fonts and all(fonts.values()),fonts
+    assert any('TimesNewRoman' in n for n in fonts),fonts
+    compact=''.join(''.join(texts).split())
+    assert '??' not in compact
+    assert links>=4
+    return {'pages':expected,'page_size':'US Letter','body_font':'Times New Roman 10 pt',
+            'math_fonts':'newtxmath, vector Type 1 mathematics',
+            'embedded_fonts':fonts,'links':links,'characters_outside_body':0,
+            'missing_glyph_or_replacement_characters':False},compact
 
 def main():
-    pages=pdfplumber.open(PDF);texts=[p.extract_text() or '' for p in pages.pages]
-    expected_pages=len(json.loads((HERE/'manuscript.json').read_text(encoding='utf-8'))['pages'])+1
-    assert len(pages.pages)==expected_pages
-    assert all(text and '\x00' not in text and '\ufffd' not in text for text in texts)
-    outside=[]
-    for i,p in enumerate(pages.pages):
-        assert (p.width,p.height)==(612,792)
-        outside += [(i+1,c['text']) for c in p.chars if c['x0']<107 or c['x1']>505 or c['top']<60 or c['bottom']>762]
-    assert not outside,outside
-    joined='\n'.join(texts)
-    for s in ('Figure 1.','Figure 2.','Figure 3.','Table 1.','Table 2.','Table 3.','Table 4.','Table 5.','Table 6.','Table 7.','Theorem 1.','Theorem 2.','Theorem 7.','Theorem 9.','Theorem 10.','Appendix C.','Appendix D.','Appendix E.','Appendix F.','Appendix G.','Lemma 11.','Proposition 12','Proposition 13','AI assistance and manuscript status','References'):
-        assert s in joined,s
-    assert 'do not constitute independent human peer review' in ' '.join(joined.split())
-    reader=PdfReader(PDF);fonts={};links=0
-    for page in reader.pages:
-        for font in page['/Resources'].get('/Font',{}).values():
-            f=font.get_object();name=str(f.get('/BaseFont'))
-            if '/FontDescriptor' in f:
-                desc=f['/FontDescriptor'].get_object();fonts[name]=any(k in desc for k in ('/FontFile','/FontFile2','/FontFile3'))
-        links+=sum(a.get_object().get('/Subtype')=='/Link' for a in page.get('/Annots',[]))
-    assert fonts and all(fonts.values()) and any('TimesNewRoman' in f for f in fonts)
-    assert links>=4
-    proofchecks=[
+    metadata=json.loads((HERE/'build_metadata.json').read_text(encoding='utf-8'))
+    for name,expected in metadata['sources'].items(): assert sha(ROOT/name)==expected,name
+    artifacts={};contents={}
+    for name,record in metadata['artifacts'].items():
+        assert sha(OUT/name)==record['sha256'],name
+        artifacts[name],contents[name]=audit_pdf(OUT/name,record['pages'])
+    main_text=contents['cyclic_secret_sharing_paper_revised.pdf']
+    supp_text=contents['cyclic_secret_sharing_supplement.pdf']
+    for marker in ('Introduction','Frameworkandpriorresults','Conditionalquantitativeextension',
+                   'Weighted six-participant bound','Cyclic family bound',
+                   'Matchingconstructionsandexactvalues','Theremainingnonlineargap',
+                   'Exactcertificateforthesix-participantobstruction','AIassistance'):
+        assert ''.join(marker.split()) in main_text,marker
+    for marker in ('Weighteddecoderdescription','Componentreduction',
+                   'Astochasticcorrelationreduction','TheShannonendpointandfinitenonattainment',
+                   'Thedirectseven-participant','stabilityestimate'):
+        assert marker in supp_text,marker
+    assert 'independenthumanpeerreview' in main_text
+    assert 'sprint' not in main_text.lower()
+    assert 'privateGitHub' not in main_text
+    assert 12<=metadata['artifacts']['cyclic_secret_sharing_paper_revised.pdf']['pages']<=20
+    checks=[
         ['family_bounds/check_ladder_identity.py'],
         ['family_bounds/ladder_cover.py'],
         ['family_bounds/check_diagonal.py'],
@@ -49,33 +92,55 @@ def main():
         ['endpoint_round3/check_dm.py','higher_entropy_round3/dm_single_farkas.json'],
         ['verify_scheme.py','constructions/cyclic_5_7_8_5.json'],
         ['-m','unittest','discover','-s','tests','-v']]
-    proofchecks.extend(json.loads((HERE/'consolidation_checks.json').read_text(encoding='utf-8')))
-    import sys
+    checks.extend(json.loads((HERE/'consolidation_checks.json').read_text(encoding='utf-8')))
+    checks.extend([
+        ['robust_round4/literature/check_chain_rules.py'],
+        ['verification/external_review_2026_10_20/run_exact.py']])
     logs=[]
-    for args in proofchecks:
+    for args in checks:
         print('Checking: '+' '.join(args),flush=True)
-        result=subprocess.run([sys.executable]+args,cwd=ROOT,text=True,encoding='utf-8',capture_output=True,check=True)
-        logs.append({'command':'python '+' '.join(args),'exit_code':result.returncode,'output':result.stdout+result.stderr})
-    audit={'pages':expected_pages,'page_size':'US Letter','body_font':'Times New Roman 10 pt','math_symbol_fallback':'Cambria Math, five glyphs absent from Times New Roman',
-        'embedded_fonts':fonts,'external_reference_links':links,'missing_glyph_or_replacement_characters':False,'characters_outside_body_column':0,
-        'visual_review':'All 32 Poppler-rendered pages reviewed in contact sheets. New local-structure pages, Appendix G, future priorities, discussion and the reference page also inspected at full resolution. Existing typography and three vector figures retained; no clipping or overlaps observed.',
-        'proof_checks':logs,'research_base_commit':'ddeada1',
-        'verification_scope':'18 existing principal checks plus 43 selected exact consolidation checks spanning all 15 sprints. Historical checkpoint notes retain additional checks not rerun here. No numerical discovery or new optimum is claimed.'}
+        result=subprocess.run([sys.executable]+args,cwd=ROOT,text=True,
+                              encoding='utf-8',capture_output=True)
+        if result.returncode:
+            print(result.stdout+result.stderr)
+            raise SystemExit(result.returncode)
+        logs.append({'command':'python '+' '.join(args),'exit_code':0,
+                     'output':result.stdout+result.stderr})
+    review=json.loads((HERE/'visual_review.json').read_text(encoding='utf-8'))
+    assert set(review['artifacts'])==set(metadata['artifacts'])
+    for name,record in review['artifacts'].items():
+        assert sha(OUT/name)==record['sha256'],name
+        assert record['status']=='passed',name
+        assert record['pages_reviewed']==list(range(1,metadata['artifacts'][name]['pages']+1)),name
+    audit={'research_base_commit':'4e4b31d','artifacts':artifacts,
+           'typesetting':metadata['engine'],'proof_checks':logs,
+           'visual_review':review,
+           'verification_scope':'63 recorded commands: 61 retained checks, chain-rule identities, '
+                                'and an output-validating wrapper for three supplied exact scripts. '
+                                'The two supplied LP scripts are separate numerical cross-checks; '
+                                'they are not exact LP certificates.'}
     (HERE/'production_checks.json').write_text(json.dumps(audit,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
     tracked=subprocess.check_output(['git','ls-files'],cwd=ROOT,text=True).splitlines()
     files={ROOT/p for p in tracked if (ROOT/p).is_file() and not p.startswith('output/')}
-    files.update(p for p in HERE.rglob('*') if p.is_file() and '__pycache__' not in p.parts)
-    files.update(ROOT/p for p in ('CONSOLIDATED_RESEARCH.md','notes/consolidation_audit.md'))
-    files.add(PDF)
+    for directory in [HERE,ROOT/'verification']:
+        files.update(p for p in directory.rglob('*') if p.is_file() and '__pycache__' not in p.parts)
+    files.update(ROOT/p for p in ['notes/revision_review_response.md','notes/external_review_checks.md'])
+    files.update(OUT/name for name in metadata['artifacts'])
     files={p for p in files if p.name!='MANIFEST.json'}
-    manifest={'research_base_commit':audit['research_base_commit'],'files':{p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(files)}}
-    manifest_path=HERE/'MANIFEST.json';manifest_path.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8');files.add(manifest_path)
+    manifest={'research_base_commit':'4e4b31d',
+              'files':{p.relative_to(ROOT).as_posix():sha(p) for p in sorted(files)}}
+    manifest_path=HERE/'MANIFEST.json'
+    manifest_path.write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
+    files.add(manifest_path)
     target=OUT/'cyclic_secret_sharing_source.zip'
-    with zipfile.ZipFile(target,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
-        for p in sorted(files):z.write(p,p.relative_to(ROOT))
-    with zipfile.ZipFile(target) as z:
-        assert z.testzip() is None
-        for name,digest in manifest['files'].items():assert hashlib.sha256(z.read(name)).hexdigest()==digest
-    print(json.dumps({'pdf':str(PDF),'source_package':str(target),'included_files':len(files),'package_bytes':target.stat().st_size,'proof_checks':'passed','layout_checks':'passed'},indent=2))
+    with zipfile.ZipFile(target,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as archive:
+        for p in sorted(files):archive.write(p,p.relative_to(ROOT))
+    with zipfile.ZipFile(target) as archive:
+        assert archive.testzip() is None
+        for name,digest in manifest['files'].items():
+            assert hashlib.sha256(archive.read(name)).hexdigest()==digest,name
+    print(json.dumps({'artifacts':list(artifacts),'source_package':str(target),
+                      'files':len(files),'proof_commands':len(logs),
+                      'layout_checks':'passed','archive_hashes':'passed'},indent=2))
 
 if __name__=='__main__':main()

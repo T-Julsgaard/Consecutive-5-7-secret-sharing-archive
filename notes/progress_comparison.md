@@ -1,5 +1,12 @@
 # Progress compared with the start of this chat
 
+**Attribution correction after the supplied review:** c(6,10)=7/4 follows
+from Csirmaz's prior prism bound together with Shannon-polymatroid and linear
+duality. The five exact values below remain valid, but they are not five
+independently new numerical discoveries. This comparison preserves its
+historical baseline; current wording is in the revised paper and
+`revision_review_response.md`.
+
 Baseline: commit a30c5f1, before the work in this chat. This comparison
 does not credit the chat with results already present in that commit.
 
