@@ -1,5 +1,42 @@
 # Research log
 
+## Second-chat result: a family theorem, 20 October 2026
+
+Oriented from the recent conversation in "#1 Cyclic secret sharing", current
+REPORT, manuscript, and pieces 10--15. The prior substantial results are the
+8/5 construction, linear/homomorphic optima, and 50/33 universal lower bound.
+Recent nonlinear sprints did not improve either endpoint. Selected a change
+in scope with a concrete success criterion: extend a main theorem to a family.
+
+A cyclic atom/MDS quotient LP reproduced, rather than improved, the 13/8
+upper bound for n=9. Plain Shannon models stayed at 3/2 for n=5,...,11.
+The conditional extension on moving source tuples gave 50/33 for n=8,...,12.
+This was treated as a lead, not an all-size proof.
+
+The decisive reduction is to the six-participant structure with minimal
+sets R minus {i,i+1}, 0<=i<5. A new exact 31-term certificate proves
+25(H0+H5)+8(H2+H3)>=100H(S). Reflection averaging is on the AE entropy
+profile; auxiliary labels retain the entire original tuple. The certificate
+uses the same source-valid quantitative extension as the existing paper.
+Separate standard-library checking verifies its full rational identity,
+all 1,800 elemental witness rows, and three rejected mutations.
+
+For every j>=2,k>=2j+1, conditioning outside positions
+0,1,j,j+1,2j,2j+1 gives exactly this six-participant structure. The gap proof
+is uniform in both parameters. Applying the weighted lemma conditionally
+and averaging avoids falsely interchanging a maximum and an expectation.
+This proves c(k,k+j)>=50/33. Its useful new ranges include every (k,k+2)
+with k>=5 and every (k,k+3) with k>=7. The former strictly exceeds the
+prior line value 3/2 throughout the family, resolving that qualitative
+question from the 2025 paper. Higher j already have stronger prior bounds.
+
+Independent access checks cover 152 parameter pairs and 9,728 coalitions,
+detect all 19 excluded-boundary controls, and check 64 conditioned coalitions
+in the actual F17 scheme (weighted entropy sides 528>=500). Eight core
+regressions also pass. No numerical improvement for c(5,7), no nonlinear
+construction, and no exact unrestricted optimum are claimed. Proof, source
+comparison, failed construction attempt, and commands: notes/family_lower_bound.md.
+
 ## 2026-10-19: problem audit and explicit baseline
 
 Hypothesis: the dual of the original access structure is complement(C7).

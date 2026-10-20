@@ -1,5 +1,25 @@
 # Verified bounds for cyclic-consecutive c(5,7)
 
+**20 October 2026: the lower bound now extends to an infinite family.**
+For every j>=2 and k>=2j+1, c(k,k+j)>=50/33. In particular
+c(k,k+2)>=50/33 for every k>=5, proving that the circle is strictly more
+expensive than the line throughout that family, since the prior line value
+is 3/2. The numerical interval for c(5,7) remains [50/33,8/5].
+
+The proof conditions down to one fixed six-participant access structure,
+where a new 31-term exact certificate proves
+25[H(X0)+H(X5)]+8[H(X2)+H(X3)]>=100H(S). It uses the previously derived
+conditional extension lemma, with no unrestricted duality premise. A
+separate standard-library implementation verifies the identity, all 1,800
+elemental rows of its relaxation witness, and rejects three corruptions.
+An independent literal-access checker covers 9,728 contracted coalitions,
+19 excluded-boundary controls, and an actual F17 conditional-law control.
+The all-size claim follows from a gap proof, not bounded enumeration.
+See notes/family_lower_bound.md and family_bounds/.
+
+This is new scope and a reusable obstruction, not an improved c(5,7)
+number. External human review and a broader priority audit remain pending.
+
 Latest research checkpoint: focused piece 15, 20 October 2026,
 notes/unrestricted_sprint_piece15.md. A valid robust reduction replaces a
 false uniform-component shortcut. Exact counterexamples and completion-error

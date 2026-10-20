@@ -1,5 +1,24 @@
 # Literature audit
 
+## Family-bound follow-up, 20 October 2026
+
+The [Herranz--Saez publisher full text](https://link.springer.com/article/10.1007/s10623-025-01651-7)
+was rechecked for Theorem 6 (ell(k,k+2)=3/2 for k>=3), Theorem 10
+(the existing numerical circle bounds), and Sections 5.1 and 6 (the open
+strict line-versus-circle comparison for k>=5). Our new six-participant
+certificate and contraction argument prove c(k,k+2)>=50/33 for all k>=5,
+and c(k,k+3)>=50/33 for all k>=7. The general embedding applies to
+j>=2,k>=2j+1; for j>=4 its numerical bound is weaker than prior Theorem 10.
+
+The source construction remains Csirmaz's
+[arXiv:2607.16773v1](https://arxiv.org/html/2607.16773v1), Construction 1,
+Lemma 6, and Construction 2, used through the already derived conditional
+quantitative refinement. The finite contraction argument does not invoke
+unrestricted secret-sharing duality. Bounded searches for the cyclic family,
+50/33, and the dual of Gamma93/complement(P6) found no matching statement;
+this is not an exhaustive priority claim. The exact new result and its scope
+are in notes/family_lower_bound.md.
+
 Audit date: **2026-10-19**, Europe/Copenhagen. This is a bounded primary-source search, not a claim that no unpublished or unindexed improvement exists.
 
 ## Starting paper and exact locations

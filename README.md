@@ -1,5 +1,16 @@
 # Cyclic-consecutive secret sharing: verified 8/5 upper bound
 
+**New family theorem, 20 October 2026:** c(k,k+2)>=50/33 for every k>=5.
+Thus the circle is strictly more expensive than the line throughout this
+family, whose prior line value is 3/2. More generally, c(k,k+j)>=50/33 for
+j>=2, k>=2j+1. The c(5,7) interval itself remains [50/33,8/5].
+See [the proof](notes/family_lower_bound.md). Exact checks:
+
+```
+python family_bounds/check_six_minor.py
+python family_bounds/check_embedding.py
+```
+
 **[Read the illustrated paper](output/pdf/cyclic_secret_sharing_paper.pdf)**
 or **[download the reproducibility package](output/pdf/cyclic_secret_sharing_source.zip)**.
 The 17-page manuscript includes three vector figures, complete arguments and
