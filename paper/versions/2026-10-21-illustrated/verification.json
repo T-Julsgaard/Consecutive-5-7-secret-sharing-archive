@@ -1,0 +1,94 @@
+{
+  "edition": "Separate illustrated edition, 21 October 2026",
+  "base_commit": "2e3b9d56665262c9726f24dacfd98f645ac388f3",
+  "output": "output/pdf/cyclic_secret_sharing_paper_illustrated.pdf",
+  "sha256": "463013b5ada0f78f3ca56c489bf6af27afe40b722ea6e713af50a0d6fd6392da",
+  "automated_pdf_checks": {
+    "pages": 15,
+    "page_size": "US Letter",
+    "body_font": "Times New Roman 10 pt",
+    "math_fonts": "newtxmath, vector Type 1 mathematics",
+    "embedded_fonts": {
+      "/IHAIZV+TimesNewRomanPSMT": true,
+      "/BZIVMZ+TimesNewRomanPS-BoldMT": true,
+      "/AKHCZK+NewTXMI": true,
+      "/VDVGTR+txsys": true,
+      "/CAFSZL+CMR9": true,
+      "/DDIEWW+txmiaX": true,
+      "/FKPJSN+CMR10": true,
+      "/PVTTLK+txsyb": true,
+      "/NOMARO+CMR7": true,
+      "/KPXLOM+NewTXMI7": true,
+      "/UTACNV+txexs": true,
+      "/IXFAWU+TimesNewRomanPS-ItalicMT": true,
+      "/FZDNHS+CMR12": true,
+      "/JAGKKY+txsya": true,
+      "/DZGKAF+CMR5": true,
+      "/TQTHRL+LMSans10-Regular": true,
+      "/YEUUOC+LMSans9-Regular": true
+    },
+    "links": 83,
+    "characters_outside_body": 0,
+    "missing_glyph_or_replacement_characters": false
+  },
+  "original_files_preserved": {
+    "tracked_files_checked": 920,
+    "all_byte_identical": true,
+    "existing_artifact_hashes": {
+      "output/pdf/cyclic_secret_sharing_paper.pdf": "6ce33e1b3818cd1a0dcc22079c8b1ed734ddb378b602aefa8d02665c9ae1b654",
+      "output/pdf/cyclic_secret_sharing_paper_revised.pdf": "fd6bcda3b909be7f15f25090b9c86c20fc00b86747eba1e53f85aced82c13531",
+      "output/pdf/cyclic_secret_sharing_source.zip": "a0726e142127cfc528f451725fa4f9b7d6f4ca73c03d2f864ed9d9567ebf2c9d",
+      "output/pdf/cyclic_secret_sharing_supplement.pdf": "f7888510c6122ffa8ffe08fa8ed51f46c59608af1a56e5cbd7a41f71c736da23"
+    }
+  },
+  "source_comparison": {
+    "main_changes_only": "Restored introductory Figure 1 and entropy-obstruction paragraph; updated edition date.",
+    "all_other_main_text_unchanged": true,
+    "all_included_TeX_and_figures_byte_identical": true
+  },
+  "visual_review": {
+    "reviewer": "Codex, AI-assisted inspection",
+    "status": "passed",
+    "method": "All 15 pages rendered with Poppler at 1400 pixels and inspected in ordered contact sheets; the complete restored figure, caption and explanatory paragraph additionally inspected at full-page resolution.",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "observations": [
+      "Restored figure, caption and explanatory paragraph fit together on page 2.",
+      "No clipped text, missing glyphs, overlapping labels or detached equation numbers observed.",
+      "Theorem, equation and section numbering preserved; figure numbering updated automatically."
+    ],
+    "render_hashes": {
+      "tmp/pdfs/illustrated-01.png": "db9bd8b811bf754b2134391c69dcc26dac753d467c17a0723f89ecf0cf6b4de9",
+      "tmp/pdfs/illustrated-02.png": "f52e32e81b88f2ec069a6b37a8d3817d9e052ce5c9d826a051aeab950c0783ce",
+      "tmp/pdfs/illustrated-03.png": "810fd8be01bf09940d84096ddd1b9b5951df0446df7a05faef6cef44920fd35b",
+      "tmp/pdfs/illustrated-04.png": "dcaf62298c725c72fd2044ee7aa1131cae16bd53fb65e4c2cc65240103140007",
+      "tmp/pdfs/illustrated-05.png": "5e866e4f182592dbe8fb730f4788ca1ef12314938dc998e3e4fdfdb0db5e4154",
+      "tmp/pdfs/illustrated-06.png": "8382b42783485fb5a75cb7b3ede3ef8bf011c6ff2793dd62bc5e422e1085a7c9",
+      "tmp/pdfs/illustrated-07.png": "c09840378144a4d0f11572257f7e1389216b4457fea8e623096024dacb301f27",
+      "tmp/pdfs/illustrated-08.png": "e0d334543ac908082e2da0f78e77a198bfc353c2a922b2b7a3f451fa6a5ec03f",
+      "tmp/pdfs/illustrated-09.png": "6fd865b7081df6d8e28ab3b04e41adfdf9043ffcb961ddc75b19d7d4b6b4040f",
+      "tmp/pdfs/illustrated-10.png": "004ed61247a2b4e52320338aa5c8f15072bd74dd57ef7008d36b3f8648015639",
+      "tmp/pdfs/illustrated-11.png": "c2659a37cce0f148ad6a9df5001f93a283986fd4baeb0fe4cc2d0057e7a450d1",
+      "tmp/pdfs/illustrated-12.png": "a7a3c68a64de049dd61a3ff2a46a380a1981f3f1d2a6a2daf68564bf8fa2a889",
+      "tmp/pdfs/illustrated-13.png": "0a5ec13b9e86ea99b644ae7ca9a21953005b127dd34e35fdfe3458fa74118621",
+      "tmp/pdfs/illustrated-14.png": "9d6104de54a82895dbb49523d703d8451f6dc18d675a7d0e582ffc810a4f519c",
+      "tmp/pdfs/illustrated-15.png": "c79d842a936a02d8d4f07dbd7c4ab1a71c405ac042c6c07613df9dc61f6fd2bf"
+    }
+  },
+  "research_checks": "The prior 63-command record is preserved and applies to unchanged mathematics. No new mathematical result is asserted and those commands were not rerun for this expository addition."
+}
