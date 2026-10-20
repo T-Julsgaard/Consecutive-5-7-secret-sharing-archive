@@ -1,5 +1,19 @@
 # Verified bounds for cyclic-consecutive c(5,7)
 
+**Further family improvement, 20 October 2026:**
+c(k,k+3)>=7/4 for every k>=5, and c(k,k+3)>=37/20 for every k>=7.
+Additionally c(9,12)>=89/48. These use only Shannon inequalities and a
+ten-participant conditioning argument; they do not depend on the 50/33
+extension theorem. They substantially improve the prior 3/2 lower bound
+reported for this family and the earlier package's 50/33 result for k>=7.
+
+Since the prior line value is 5/3, the direction of comparison is now
+determined for the entire k>=3 three-extra-participant family: the circle
+is cheaper at k=3,4 and more expensive at every k>=5. The c(5,7) interval
+remains [50/33,8/5]. Six exact certificates, 299,842 exact witness rows,
+19,456 transfer-coalition checks and actual linear controls are verified.
+See notes/three_gap_family.md and family_bounds/check_shannon_family.py.
+
 **20 October 2026: the lower bound now extends to an infinite family.**
 For every j>=2 and k>=2j+1, c(k,k+j)>=50/33. In particular
 c(k,k+2)>=50/33 for every k>=5, proving that the circle is strictly more

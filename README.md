@@ -1,5 +1,15 @@
 # Cyclic-consecutive secret sharing: verified 8/5 upper bound
 
+**Stronger second family:** c(k,k+3)>=7/4 for all k>=5, and >=37/20 for
+all k>=7. Also c(9,12)>=89/48. This determines when the circle-versus-line
+comparison changes direction in that entire family. See
+[the proof and exact scope](notes/three_gap_family.md).
+
+```
+python family_bounds/check_shannon_family.py
+python family_bounds/check_three_gap_transfer.py
+```
+
 **New family theorem, 20 October 2026:** c(k,k+2)>=50/33 for every k>=5.
 Thus the circle is strictly more expensive than the line throughout this
 family, whose prior line value is 3/2. More generally, c(k,k+j)>=50/33 for

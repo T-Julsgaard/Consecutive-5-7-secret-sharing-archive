@@ -1,5 +1,24 @@
 # Literature audit
 
+## Stronger three-extra-participant family, 20 October 2026
+
+Rechecked the [2025 primary source](https://link.springer.com/article/10.1007/s10623-025-01651-7)
+at Theorem 6 (ell(k,k+3)=5/3), Section 4.2 and Proposition 3
+(c(4,7)=c(3,6)=3/2), and Theorem 10 (reported lower bound 3/2 for
+c(k,k+3), k>=5). The new exact Shannon certificates and conditioning
+argument give 7/4 for all k>=5, 37/20 for all k>=7, and 89/48 at (9,12).
+Hence the comparison with the line switches direction exactly at k=5,
+for the k>=3 three-extra-participant family.
+
+Bounded searches included exact 37/20 and 89/48 secret-sharing bounds,
+seven-fourths consecutive sharing, complements of squared paths, and the
+eight-participant graph formulation. No matching family theorem was found.
+This supports the qualified comparison with the bounds reported in the
+2025 paper, not an exhaustive historical-priority assertion. Ordinary
+Shannon inequalities suffice here; no new general information inequality
+or unrestricted-duality theorem is claimed. Full proof and scope:
+notes/three_gap_family.md.
+
 ## Family-bound follow-up, 20 October 2026
 
 The [Herranz--Saez publisher full text](https://link.springer.com/article/10.1007/s10623-025-01651-7)

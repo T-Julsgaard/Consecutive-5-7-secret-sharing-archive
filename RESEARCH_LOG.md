@@ -1,5 +1,37 @@
 # Research log
 
+## Family expansion: stronger j=3 bounds, 20 October 2026
+
+The six-person extension coefficient scan and 90 reflection-distinct source
+contexts remained at 50/33. Changed the access family to j=3 and checked its
+literal recovery rule. Plain Shannon models already give much stronger
+bounds. Six exact primal/dual certificates and a separately implemented
+standard-library verifier now establish c(k,k+3)>=7/4 for k>=5,
+>=37/20 for k>=7, and c(9,12)>=89/48.
+
+The all-size argument conditions outside ten consecutive participants.
+An exact weighted inequality with coefficients (7,1,6,2,4,4,2,6,1,7)
+has right side 74H(S), and the coefficient sum is 40. The external gap
+n-9>=3 ensures the same contracted access rule at every n>=12. Four small
+cyclic certificates cover n=8,...,11; an additional n=12 certificate gives
+the slightly stronger individual value. All 299,842 elemental witness
+rows and six corruption controls pass. Literal transfer checks cover
+19,456 coalitions and reject the two invalid boundary sizes.
+
+Standard F17 star-cover/code-dual controls independently reproduce the prior
+values c(4,7)=3/2 and c(5,8)<=2, checking every coalition. Together with the
+prior ell(k,k+3)=5/3, the new theorem determines the comparison's direction
+for all k>=3: circle cheaper at k=3,4, more expensive from k=5 onward.
+
+Larger path LPs at eleven and twelve positions returned the same numerical
+37/20 constant and are not used as exact evidence. The exploratory run
+was interrupted without a completed thirteen-position result. Publication
+regeneration is capped at twelve participants and sixty solver seconds;
+it exports only after the separate exact checker passes. No paid or external
+compute. The raw approximate-error expansion is left exploratory and is
+not promoted to a theorem. Details: notes/three_gap_family.md. Main c(5,7)
+bounds unchanged; no exact new cyclic optimum or nonlinear construction.
+
 ## Second-chat result: a family theorem, 20 October 2026
 
 Oriented from the recent conversation in "#1 Cyclic secret sharing", current
