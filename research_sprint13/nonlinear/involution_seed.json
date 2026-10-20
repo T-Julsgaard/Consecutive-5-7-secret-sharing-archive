@@ -1,0 +1,499 @@
+{
+  "description": "S4 nonidentity involutions, fivefold product applied to 0",
+  "enumerated_words": 4782969,
+  "alphabet": [
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      0,
+      2,
+      1,
+      3
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "candidate_counts": [
+    2187,
+    408,
+    408,
+    408
+  ],
+  "private_coalitions": [
+    [
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3,
+      5,
+      6
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    [
+      0,
+      2,
+      4,
+      5,
+      6
+    ],
+    [
+      0,
+      2,
+      3,
+      5,
+      6
+    ],
+    [
+      0,
+      2,
+      3,
+      4,
+      6
+    ],
+    [
+      0,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      3,
+      5,
+      6
+    ],
+    [
+      0,
+      1,
+      3,
+      4,
+      6
+    ],
+    [
+      0,
+      1,
+      3,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      6
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      5
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      5
+    ]
+  ],
+  "rounds": [
+    {
+      "before": [
+        2187,
+        408,
+        408,
+        408
+      ],
+      "projections": [
+        {
+          "coalition": [
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          "support_counts": [
+            243,
+            298,
+            298,
+            298
+          ],
+          "common_count": 0,
+          "removed": [
+            2187,
+            408,
+            408,
+            408
+          ]
+        },
+        {
+          "coalition": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            0,
+            2,
+            4,
+            5,
+            6
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            0,
+            2,
+            3,
+            5,
+            6
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            0,
+            2,
+            3,
+            4,
+            6
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            0,
+            1,
+            3,
+            5,
+            6
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            0,
+            1,
+            3,
+            4,
+            6
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "coalition": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "support_counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "common_count": 0,
+          "removed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "surviving_counts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "claim": "support necessary condition only; not rational weight feasibility"
+}

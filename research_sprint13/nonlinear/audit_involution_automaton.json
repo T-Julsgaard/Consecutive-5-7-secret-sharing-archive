@@ -1,0 +1,53 @@
+{
+  "moving_involutions": [
+    [
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      3,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "vertices": 1296,
+  "edges": 1920,
+  "cyclic_components": [
+    {
+      "vertices": 480,
+      "period": 5
+    },
+    {
+      "vertices": 480,
+      "period": 5
+    }
+  ],
+  "length_seven_closed_walks": 0
+}

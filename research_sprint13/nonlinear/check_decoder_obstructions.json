@@ -1,0 +1,54 @@
+{
+  "fixed_fifth_power_implies_fixed_tests": 96,
+  "coprimality_conditions": true,
+  "five_state_negative_control": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "five_position_negative_control": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "S4_cycle_types": [
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      4
+    ]
+  ],
+  "class_parities": [
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "four_color_class_partition_tests": 10,
+  "seven_position_parity_word_tests": 128,
+  "all_checks_passed": true
+}
