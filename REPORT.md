@@ -1,8 +1,8 @@
 # Verified bounds for cyclic-consecutive c(5,7)
 
-Latest research checkpoint: focused piece 12, 20 October 2026,
-notes/unrestricted_sprint_piece12.md. Global scalar and residual-only
-relaxation barriers are exactly certified; the main bounds below are unchanged.
+Latest research checkpoint: focused piece 13, 20 October 2026,
+notes/unrestricted_sprint_piece13.md. A robust necessary correlation condition
+and decoder privacy obstructions are verified; the main bounds are unchanged.
 
 **The unrestricted bounds are now 50/33 <= c(5,7) <= 8/5.**
 The new universal lower bound is approximately 1.5151515 and improves 3/2
@@ -791,3 +791,37 @@ Any future exclusion must cover approaching schemes before improving the
 infimum. Full checkpoint and creative assessment:
 `notes/unrestricted_sprint_piece12.md` and
 `notes/sprint12_creative_independent.md`. The stable paper is unchanged.
+
+## Focused piece 13: robust correlation condition and nonlinear decoder test
+
+20 October 2026. Both recommended directions were initiated. An exact
+stochastic-auxiliary argument proves Delta<=C1(U;V)+G, where C1 is the
+established minimum tension sum and G explicitly measures the three relevant
+independence/privacy defects. The conditional version gives a necessary
+liminf C1(U;V|E)/H(S)>=7/33 for profiles approaching the forced endpoint.
+Growing alphabets cause no continuity assumption: the finite inequality is
+applied before taking limits. Original unsymmetrized contexts require
+fourteen-context averaging or balancing first. No contradiction or stronger
+bound follows without additional global information on this source quantity.
+
+Two shortcuts fail actual-law checks. Leakage coefficient one is sharp
+in genuine stationary tightened source chains of F17/F101, all fourteen
+contexts per field. A proposed standalone C1<=3L cap is false for the
+existing quaternary nonlinear completion with L=0 and C1>0. The intended
+Delta<=3L conjecture remains unresolved. A valid product-block UV criterion
+does establish Q with otherwise nonlinear variables, without asserting
+that arbitrary sources have this structure.
+
+A concrete four-secret/nine-symbol permutation-product decoder was tested.
+A general monodromy proof excludes its entire four-state anchored-action
+mechanism, for arbitrary alphabets and weights. A conjugacy-class alternative
+also violates singleton privacy by parity. Neither theorem excludes general
+nonlinear schemes or improves the main bounds. Independent exact checks
+and negative assumption controls pass.
+
+A complete finite weighted rectangle-and-label characterization now expresses
+the full local premises as conditions on actual laws, with independent
+nonuniform controls. It is not a global or almost-entropic classification.
+The next decisive object is a new compatible labeling or a new inequality
+using that compatibility, beyond the excluded mechanisms. Full scope and
+reproduction: `notes/unrestricted_sprint_piece13.md`. Stable paper unchanged.

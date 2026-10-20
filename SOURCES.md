@@ -525,3 +525,31 @@ extension from notes/universal_gap.md. It saturates at 50/33, gives no new
 bound, and is not presented as a new general information inequality.
 The weaker L3 target is conjectural. This focused source check is not an
 exhaustive priority audit or an assertion of a new published frontier.
+
+## Thirteenth focused piece: tension reduction and decoder obstructions
+
+20 October 2026. P.K. Banerjee and V. Griffith, *Synergy, Redundancy and
+Common Information*, arXiv:1509.03706v1 (2015),
+[primary PDF](https://arxiv.org/pdf/1509.03706), Section II-D, equation (11),
+defines C^1 as the minimum of three conditional mutual informations over a
+STOCHASTIC auxiliary and gives |A|<=|U||V|+2. Remark 2 discusses saturable
+sources and their common-function/product-block characterization. These
+notions are prior work. The source's cardinality bound also justifies
+compact attainment in the actual old-core counterexample to C1<=3L.
+
+The present piece proves its local application Delta<=C1+G using a
+self-contained seven-term identity and interaction decomposition. Its
+conditional-E version and robust necessary endpoint condition are derived
+explicitly; neither yields a new c(5,7) bound. No claim is made that the
+definition of C^1, tension regions, or the general common-information
+method originates here. The primary paper does not itself resolve this
+cyclic access structure. Earlier tension-region attribution remains in
+the piece-12 source audit.
+
+The weighted decoder characterization is an elementary conditional-probability
+argument. The monodromy and parity exclusions are self-contained finite
+permutation proofs with independent checks. No historical novelty or
+exhaustive priority claim is made for these structural observations. The
+same source-coding/conditional-extension literature credited in earlier
+pieces underlies the stationary-source control; no extra unproved
+availability theorem is used. Full scope: notes/unrestricted_sprint_piece13.md.

@@ -906,3 +906,41 @@ All five bounded standard-library checks pass. Bounds remain 50/33 to 8/5.
 Full scopes, reproduction, failed derivation and next-piece stop criteria:
 notes/unrestricted_sprint_piece12.md. Paper/output match stable 8871149;
 local research commits only, no push. Stop after this focused piece.
+
+## Focused proof/construction piece 13: 20 October 2026
+
+Initiated both piece-12 recommendations. Derived the exact seven-CMI
+stochastic leakage identity and ten-CMI certificate for
+Delta<=C1(U;V)+G. C1 is prior Banerjee--Griffith equation (11), not our new
+quantity. Conditional auxiliaries may depend on E. For normalized profiles
+approaching the symmetric face, liminf C1(U;V|E)/H(S)>=7/33 follows directly
+without continuity or bounded alphabets. Unsymmetrized original schemes
+need context averaging or balanced products. This is a necessary condition,
+not an improved bound. Independent exact symbolic audit passes.
+
+Actual F17/F101 witnesses in all 28 contexts show generic leakage coefficient
+one remains sharp even in legitimate stationary conditional-copy/tightened
+sources. Canonical contexts independently verified by another elimination
+implementation. Derived a valid product-block UV criterion for Q with
+nonlinear remaining variables. Every endpoint exact common UV label must
+have conditional entropy at most 9/33 of the secret entropy.
+
+Critically rejected C1<=3L as a possible universal local intermediate:
+the actual old quaternary completion has L=Delta=0, connected UV with one
+bit of mutual information, and C1 strictly positive by compact attainment
+and the zero-tension Markov contradiction. This does not refute L3.
+
+Constructed an actual nine-symbol S4 involution decoder seed. Exact scan
+of 9^7 words (~7 seconds) gives supports 2187,408,408,408; private support
+pruning removes all rows. General monodromy proof then excludes ALL four-state anchored
+fivefold permutation-product decoders on seven participants with arbitrary
+weights/alphabet sizes. Independent automaton and assumption controls pass.
+The four-color conjugacy-class alternative also fails by singleton parity.
+No further group variants searched after the mechanism-level obstruction.
+
+Proved a full finite uniform-secret weighted rectangle/label description
+for the local premises; independent rational implementations reconstruct
+actual uniform/nonuniform laws and reject mutations. This supplies an
+actual-law design interface, not a scheme or AE realization. All checks
+pass. Bounds unchanged, paper/output match stable 8871149. Full checkpoint:
+notes/unrestricted_sprint_piece13.md. All work local; stop after this piece.
