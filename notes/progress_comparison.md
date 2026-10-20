@@ -13,9 +13,9 @@ does not credit the chat with results already present in that commit.
 | Stronger lower bounds, n=k+3 | General 3/2 bound | 7/4 for k>=5; 37/20 for k>=7; 89/48 at k=9 | Substantially stronger universal bounds, still not exact costs |
 | (7,11) unrestricted optimum | Reported interval [5/3,5/2] | Exactly 2, attained linearly | A complete optimization result, including nonlinear schemes |
 | (8,13) unrestricted optimum | Reported interval [7/4,5/2] | Exactly 2, attained linearly | A second complete optimization result |
-| (6,9) | Reported interval [3/2,5/2] | [7/4,2] | Both ends improve; interval width shrinks from 1 to 1/4 |
+| (6,9) | Reported interval [3/2,5/2] | Exactly 7/4, attained linearly | A third complete optimization result |
 
-The first two exact unrestricted cases are the clearest new individual
+The three exact unrestricted cases are the clearest new individual
 results: before this chat the highlighted exact optimum was restricted to
 linear/homomorphic schemes for (5,7). The family theorems add greater
 breadth and answer a direction-of-comparison question identified in the
@@ -23,21 +23,22 @@ breadth and answer a direction-of-comparison question identified in the
 "paper improvement percentage" would be misleading.
 
 For scale, relative to the reported bounds, the new constructions reduce
-the upper guarantee from 5/2 to 2, a 20% reduction, at all three new
-construction instances. The lower guarantee rises from 5/3 to 2 at
+the upper guarantee from 5/2 to 2, a 20% reduction, at (7,11) and (8,13). At (6,9) the upper guarantee falls from 5/2
+to 7/4, a 30% reduction. The lower guarantee rises from 5/3 to 2 at
 (7,11), and from 7/4 to 2 at (8,13); these close both uncertainty intervals.
 For the earlier family work, 7/4 and 37/20 are respectively 16.7% and
 23.3% larger lower guarantees than 3/2. These percentages compare proven
 bounds, not measured increases in the true optimal sharing cost.
 
-My assessment: the paper has gained substantial breadth and two decisive
+My assessment: the paper has gained substantial breadth and three decisive
 finite results. It still has not solved its original unrestricted (5,7)
 problem. The 8/5 construction and the 50/33 almost-entropic argument
 remain its methodological core; the new exact cases are useful additions,
 not evidence that the original gap is close to being resolved.
 
 Evidence and scope: `notes/family_lower_bound.md`,
-`notes/three_gap_family.md`, `notes/two_exact_optima.md`; exact checkers
+`notes/three_gap_family.md`, `notes/two_exact_optima.md`,
+`notes/exact_six_of_nine.md`; exact checkers
 and matrices under `family_bounds/` and `constructions/`.
 The reported comparison bounds are from Herranz--Sáez (2025), Theorems
 9 and 10: https://link.springer.com/article/10.1007/s10623-025-01651-7.

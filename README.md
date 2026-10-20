@@ -332,12 +332,13 @@ python research_sprint9/spectral/check_private_spectrum.py
 python research_sprint9/spectral/check_mds_padding.py
 python research_sprint9/spectral/check_numerical_face.py
 ```
-# Two exact unrestricted cyclic optima (20 October 2026)
+# Three exact unrestricted cyclic optima (20 October 2026)
 
-We now have c(7,11)=c(8,13)=2 for arbitrary perfect schemes. Direct
+We now have c(6,9)=7/4 and c(7,11)=c(8,13)=2 for arbitrary perfect schemes. Direct
 Shannon certificates give the lower bounds; a standard complete-bipartite
 cover and linear code duality give explicit matching F17 constructions.
-The construction also sharpens c(6,9) to the interval [7/4,2].
+A refined K23-and-triangle cover matches the earlier 7/4 lower bound
+for (6,9); see `notes/exact_six_of_nine.md`.
 It does not extend to c(j+3,2j+3) for j>=6; explicit boundary controls
 exhibit the extra authorized dual triples. The c(5,7) interval is unchanged.
 Proof and scope: `notes/two_exact_optima.md`. Comparison with the state
@@ -346,4 +347,5 @@ before this chat: `notes/progress_comparison.md`.
 ```
 python family_bounds/check_diagonal.py
 python family_bounds/circulant_c4.py
+python family_bounds/nine_vertex_cover.py
 ```

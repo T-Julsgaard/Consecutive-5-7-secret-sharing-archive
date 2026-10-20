@@ -2,6 +2,10 @@
 
 20 October 2026. This extends the family results from the present chat.
 
+Follow-up: `notes/exact_six_of_nine.md` improves the (6,9) construction
+to 7/4 and determines that third unrestricted optimum exactly. The
+cost-2 construction below remains valid but is superseded for (6,9).
+
 ## Result and comparison
 
 For arbitrary finite perfect secret-sharing schemes,
