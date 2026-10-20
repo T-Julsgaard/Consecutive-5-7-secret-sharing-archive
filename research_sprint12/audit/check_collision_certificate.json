@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "inverse_polynomial_identities": 512,
+  "cross_secret_and_variation_identities": 256,
+  "nonnegative_polynomials": 768,
+  "distinct_polynomials": 49,
+  "sign_proof": "Independent exact Horner substitution b=t+2, all coefficients nonnegative.",
+  "symbolic_normalizations_verified": true,
+  "mutation_rejected": true,
+  "extra_ansatz": "Uniform exceptional-four marginals, not forced by the entropy theorem.",
+  "scope": "Specified scalar two-row relaxation only; no code, joint law, or complete multirow feasibility."
+}

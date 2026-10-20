@@ -1,0 +1,14 @@
+{
+  "verified": true,
+  "original_labels": 8,
+  "auxiliary_labels": 7,
+  "integer_scale": 33,
+  "formula": "h_extension(A,J)=min(h_original(A)+17*|J|,267)",
+  "elemental_Shannon_rows": 860175,
+  "minimum_slack": 0,
+  "original_profile_preserved": true,
+  "all_authorized_five_residual_equalities": true,
+  "all_seven_residuals_mutually_independent": true,
+  "elapsed_seconds": 0.968,
+  "scope": "Polymatroid feasibility only. The auxiliary availability follows asymptotically from conditional source coding, but this particular truncated-direct-sum witness is not asserted entropic."
+}

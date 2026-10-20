@@ -1,0 +1,848 @@
+{
+  "verified": true,
+  "actual_scheme_controls": [
+    {
+      "field": 17,
+      "contexts": [
+        {
+          "E": 104,
+          "U": 1,
+          "V": 4,
+          "T": 16,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 1,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 4,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 22,
+          "U": 1,
+          "V": 32,
+          "T": 8,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 1,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 32,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 81,
+          "U": 2,
+          "V": 8,
+          "T": 32,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 2,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 8,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 44,
+          "U": 2,
+          "V": 64,
+          "T": 16,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 2,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 64,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 35,
+          "U": 4,
+          "V": 16,
+          "T": 64,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 4,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 16,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 88,
+          "U": 4,
+          "V": 1,
+          "T": 32,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 4,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 1,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 70,
+          "U": 8,
+          "V": 32,
+          "T": 1,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 8,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 32,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 49,
+          "U": 8,
+          "V": 2,
+          "T": 64,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 8,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 2,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 13,
+          "U": 16,
+          "V": 64,
+          "T": 2,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 16,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 64,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 98,
+          "U": 16,
+          "V": 4,
+          "T": 1,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 16,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 4,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 26,
+          "U": 32,
+          "V": 1,
+          "T": 4,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 32,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 1,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 69,
+          "U": 32,
+          "V": 8,
+          "T": 2,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 32,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 8,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 52,
+          "U": 64,
+          "V": 2,
+          "T": 8,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 64,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 2,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 11,
+          "U": 64,
+          "V": 16,
+          "T": 4,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 64,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 16,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        }
+      ],
+      "scope": "Actual 8/5 scheme only; all 14 contexts have a 5-unit statistic and a nonzero linear common part disproving the proposed strong ribbon there."
+    },
+    {
+      "field": 101,
+      "contexts": [
+        {
+          "E": 104,
+          "U": 1,
+          "V": 4,
+          "T": 16,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 1,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 4,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 22,
+          "U": 1,
+          "V": 32,
+          "T": 8,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 1,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 32,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 81,
+          "U": 2,
+          "V": 8,
+          "T": 32,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 2,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 8,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 44,
+          "U": 2,
+          "V": 64,
+          "T": 16,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 2,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 64,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 35,
+          "U": 4,
+          "V": 16,
+          "T": 64,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 4,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 16,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 88,
+          "U": 4,
+          "V": 1,
+          "T": 32,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 4,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 1,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 70,
+          "U": 8,
+          "V": 32,
+          "T": 1,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 8,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 32,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 49,
+          "U": 8,
+          "V": 2,
+          "T": 64,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 8,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 2,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 13,
+          "U": 16,
+          "V": 64,
+          "T": 2,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 16,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 64,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 98,
+          "U": 16,
+          "V": 4,
+          "T": 1,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 16,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 4,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 26,
+          "U": 32,
+          "V": 1,
+          "T": 4,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 32,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 1,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 69,
+          "U": 32,
+          "V": 8,
+          "T": 2,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 32,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 8,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 52,
+          "U": 64,
+          "V": 2,
+          "T": 8,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 64,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 2,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        },
+        {
+          "E": 11,
+          "U": 64,
+          "V": 16,
+          "T": 4,
+          "conditional_linear_common_dimension": 2,
+          "I_U_V_given_S_E_T": 0,
+          "statistics": [
+            {
+              "input_mask": 64,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            },
+            {
+              "input_mask": 16,
+              "H_A_given_E": 5,
+              "H_secret_given_E_T_A": 0,
+              "I_U_V_given_E_A": 0
+            }
+          ],
+          "ribbon_counterexample": {
+            "I_K_UV": 2,
+            "I_K_U": 2,
+            "I_K_V": 2,
+            "proposed_RHS": "7/3",
+            "violates": true
+          }
+        }
+      ],
+      "scope": "Actual 8/5 scheme only; all 14 contexts have a 5-unit statistic and a nonzero linear common part disproving the proposed strong ribbon there."
+    }
+  ],
+  "endpoint_coordinate_budgets": {
+    "coordinate_auxiliaries_checked": 256,
+    "minimum_budget": "16/33",
+    "minimizing_masks": [
+      0,
+      2,
+      4,
+      6,
+      16,
+      18,
+      20,
+      22
+    ],
+    "endpoint_interaction_information": "7/33",
+    "literal_U_functions": 16,
+    "literal_decoding_U_functions": 8,
+    "their_entropy": "50/33",
+    "scope": "All auxiliaries consisting of literal groups of the eight original variables only; does not exclude non-coordinate functions, randomized auxiliaries, or a global theorem producing them."
+  }
+}
