@@ -7,8 +7,8 @@ Thomas Julsgaard | IT University of Copenhagen | 20 October 2026
 ## Abstract
 
 Seven participants are arranged on a circle. A group may recover the secret precisely when it contains five consecutive participants; every other group must learn nothing. We give an explicit perfect linear scheme over the field of seventeen elements with a five-coordinate secret and eight coordinates per share. The construction improves the upper bound 13/8 reported by Herranz and Sáez to 8/5. Combined with a prior lower bound obtained from a six-participant graph access structure, it determines the optimal linear information ratio exactly. A direct common-information certificate extends the same optimum to every finite homomorphic scheme, including nonabelian normal-subgroup schemes.
-We prove a uniform lower bound for arbitrary perfect schemes, including nonlinear ones: 50/33 ≤ c(5,7) ≤ 8/5. More generally, c(k,k+j) ≥ 50/33 whenever j≥2 and k≥2j+1. In particular the same lower bound holds for every c(k,k+2) with k≥5, whereas the corresponding line value is 3/2. Thus circles are strictly more expensive than lines throughout this family. The uniform bound excludes sequences approaching 3/2.
-The lower-bound proof refines a recent almost-entropic extension construction while retaining the secret and every share. A weighted six-participant obstruction and a conditioning argument give the family theorem. We provide explicit finite-field matrices, reconstruction determinants, exact rational certificates and separately implemented checkers. The unrestricted optimum remains open; optimality at 8/5 is established for linear schemes.
+We prove a uniform lower bound for arbitrary perfect schemes: 50/33 ≤ c(5,7) ≤ 8/5. The lower bound extends to c(k,k+2) for every k≥5. For the neighboring family we prove c(k,k+3)≥7/4 for k≥5 and c(k,k+3)≥37/20 for k≥7. These families both require larger shares on a circle than on a line. In the three-extra-participant family, the direction of comparison switches exactly at k=5.
+The 50/33 argument refines a recent almost-entropic extension construction while retaining the secret and every share. The stronger three-extra-participant bounds use only Shannon inequalities. Weighted six- and ten-participant obstructions transfer to larger structures by conditioning. We provide explicit finite-field matrices, exact rational certificates and separately implemented checkers. The unrestricted value of c(5,7) remains open; its linear optimum is 8/5.
 
 ## 1 Introduction and principal results
 
@@ -25,7 +25,7 @@ Herranz and Sáez [1] report 3/2 ≤ c(5,7) ≤ 13/8. We improve both bounds: an
 
 <b>Theorem 2.</b> Every finite perfect scheme has maximum entropy ratio at least 50/33. Consequently 50/33 ≤ c(5,7) ≤ 8/5 and c(5,7)&gt;3/2. The lower bound is uniform over all finite alphabets and includes nonlinear schemes.
 
-Section 11 extends the uniform lower bound to all c(k,k+2) with k≥5, and more generally to c(k,k+j) with j≥2 and k≥2j+1. A weighted six-participant obstruction proves that circles require strictly larger shares than lines throughout the first family.
+Section 11 extends 50/33 to all c(k,k+2) with k≥5. Section 12 proves c(k,k+3)≥7/4 for k≥5 and ≥37/20 for k≥7. Weighted small-participant obstructions and conditioning show that circles require strictly larger shares than lines throughout both families.
 
 
 ## 2 Definitions, prior results and proof strategy
@@ -346,6 +346,32 @@ By the prior line result [1, Theorem 6], ℓ(k,k+2)=3/2. Therefore ℓ(k,k+2)&lt
 The all-size proof is the gap argument above. Separate checks additionally cover all 64 contracted coalitions on 152 parameter pairs and reject 19 excluded-boundary controls. An actual F17 conditional-law control gives weighted sides 528≥500. The family theorem does not improve the c(5,7) interval or determine any new exact unrestricted value.
 
 
+## 12 Stronger bounds with three extra participants
+
+The neighboring family admits substantially stronger lower bounds using only Shannon inequalities. This argument is independent of the almost-entropic extension lemma in Section 8.
+
+<b>Theorem 9.</b> Every finite perfect cyclic scheme satisfies c(k,k+3)≥7/4 for k≥5 and c(k,k+3)≥37/20 for k≥7. Also c(9,12)≥89/48. Each bound holds for normalized average share entropy and hence for the maximum alphabet-log ratio.
+
+
+| Range of k | Circle c(k,k+3) | Line ℓ(k,k+3) | Comparison |
+| --- | --- | --- | --- |
+| 3, 4 | = 3/2 | = 5/3 | Circle smaller |
+| 5, 6 | ≥ 7/4 | = 5/3 | Circle larger |
+| ≥ 7 | ≥ 37/20 | = 5/3 | Circle larger |
+
+<b>Table 3.</b> The comparison changes direction exactly at k=5. The exact values in the first row and all line values are prior results [1, Section 4.2, Proposition 3 and Theorem 6]. The new lower bounds do not determine the exact circle ratios from k=5 onward. The individual k=9 bound improves 37/20 to 89/48.
+
+For the all-size argument, let Π on R={0,...,9} have minimal authorized sets R\{i,i+1,i+2}, 0≤i≤7. Appendix D verifies a positive combination of elemental Shannon inequalities proving, with h<sub>i</sub>=H(X<sub>i</sub>),
+
+7(h<sub>0</sub>+h<sub>9</sub>)+(h<sub>1</sub>+h<sub>8</sub>)+6(h<sub>2</sub>+h<sub>7</sub>)<br/>+2(h<sub>3</sub>+h<sub>6</sub>)+4(h<sub>4</sub>+h<sub>5</sub>) ≥ 74H(S).                  (25)
+
+For n=k+3≥12 retain participants 0,...,9 and reveal the other shares X<sub>B</sub>. The outer gap between retained positions 9 and 0 is n−9≥3. Missing retained positions fit into three cyclic positions exactly when they fit into an internal triple of this path. Thus the conditional access rule is Π, and B is private. Apply (25) to each conditional law and average over X<sub>B</sub>. Removing conditioning increases the share entropies. The coefficients sum to 40, so the maximum entropy ratio is at least 74/40=37/20. Rotation and summation give the same average-share bound.
+
+This covers every k≥9. Separate exact cyclic certificates give 37/20 at k=7,8 and 7/4 at k=5,6; the n=12 certificate supplies 89/48. A uniform secret transfers all bounds to alphabet sizes and the infimum. The result improves the 3/2 lower bound reported in [1, Theorem 10] on this family.
+
+Since 7/4&gt;5/3, Table 3 determines the comparison for every k≥3. The prior standard upper construction for c(5,8) was also regenerated and checked, giving 7/4≤c(5,8)≤2. These results leave the c(5,7) interval unchanged.
+
+
 ## Appendix A. Exact certificates and reproduction
 
 For clarity, the finite-dimensional certificate format is specified here. After applying (9), let x have one coordinate for each nonempty participant set. Every source constraint is written A<sub>k</sub>x≤b<sub>k</sub>. Sources are H(Y<sub>i</sub> | remaining variables)≥0, I(Y<sub>i</sub>;Y<sub>j</sub> | Y<sub>K</sub>)≥0 on the eight variables S,X<sub>0</sub>,...,X<sub>6</sub>, and the seven caps H(X<sub>i</sub>)≤3/2. Nonnegative entropy coordinates are included.
@@ -443,9 +469,39 @@ For original labels, substitute H(S,X<sub>A</sub>)=H(X<sub>A</sub>)+1 when A is 
 The standalone checker family_bounds/check_six_minor.py verifies the rational identity, all 1,800 elemental rows of an exact relaxation witness, and three rejected corruptions. The witness is not claimed entropic. The conditioning/access checks are in family_bounds/check_embedding.py. These checks are separately implemented and AI-assisted, not independent human review.
 
 
-## 12 Discussion and conclusion
+## Appendix D. Shannon certificates for Section 12
 
-The fourteen-atom construction closes the linear problem at 8/5; the direct CI certificate extends this optimum to finite homomorphic schemes. The uniform lower bound 50/33 includes every nonlinear perfect scheme and excludes approaching the former 3/2 endpoint. The unrestricted optimum is still undetermined. The six-participant obstruction extends the uniform lower bound to all c(k,k+2) with k≥5 and proves a strict line-versus-circle separation throughout that family.
+The six certificate files in family_bounds/shannon_certificates/ contain all positive rational weights and exact relaxation witnesses. No non-Shannon premise, linear-rank inequality or complexity-preserving duality is used.
+
+
+| Instance | Bound | Shannon terms | Elemental rows |
+| --- | --- | --- | --- |
+| Cyclic n=8, j=3 | 7/4 | 24 | 4,617 |
+| Cyclic n=9, j=3 | 7/4 | 28 | 11,530 |
+| Cyclic n=10, j=3 | 37/20 | 54 | 28,171 |
+| Cyclic n=11, j=3 | 37/20 | 81 | 67,596 |
+| Cyclic n=12, j=3 | 89/48 | 130 | 159,757 |
+| Ten-position path | 37/20 | 198 | 28,171 |
+
+For a cyclic instance, normalize H(S)=1 and average the original entropy profile under rotations and reflections. Let T denote its singleton share entropy. Expanding the indicated positive Shannon combination, after perfectness substitutions, gives exactly T minus the tabulated bound. For the path instance, average only under i↦9−i and put q<sub>i</sub>=[H(X<sub>i</sub>)+H(X<sub>9−i</sub>)]/2. The exact identity is
+
+Σ weight(N)N = (7/20)q<sub>0</sub>+(1/20)q<sub>1</sub>+(3/10)q<sub>2</sub><br/>+(1/10)q<sub>3</sub>+(1/5)q<sub>4</sub>−37/20.                                 (26)
+
+Multiplying (26) by 40 proves (25). The path source file includes five cap rows solely to record its maximum-share optimization. Removing those rows yields the 198-term weighted identity (26); their coefficients are 7/20, 1/20, 3/10, 1/10 and 1/5. Each cyclic file similarly has one unit cap row, removed to obtain T minus the bound.
+
+
+### Certificate format and independent checking
+
+The n participant labels are 0,...,n−1 and the secret is label n. A label H(i) means H(i|all other labels); I(i;j|m) is conditional mutual information given the subset encoded by binary mask m. A cap label contributes T−H(X<sub>i</sub>). All weights are positive fractions. Participant-only entropy coordinates are represented by symmetry orbits. For any original A, perfectness gives H(S,X<sub>A</sub>)=H(X<sub>A</sub>)+1 if A is private and H(X<sub>A</sub>) otherwise. These rules completely specify every row and the exact identity.
+
+The standalone checker derives authorization by literal consecutive recovery windows rather than importing the discovery builder. It verifies symmetry invariance, the exact dual identity, nonnegative share weights summing to one, and all 299,842 elemental rows of the six primal witnesses. Six corrupted-certificate controls are rejected. The witnesses establish exact optima only for these Shannon relaxations and are not asserted entropic or realizable.
+
+Commands: python family_bounds/check_shannon_family.py and python family_bounds/check_three_gap_transfer.py. The transfer checker evaluates 19,456 coalitions, rejects two invalid boundary controls and verifies actual F17 star-cover/code-dual schemes for the prior c(4,7)=3/2 and c(5,8)≤2 results. The all-size proof is the outer-gap argument in Section 12, not a conclusion from finite enumeration.
+
+
+## 13 Discussion and conclusion
+
+The fourteen-atom construction closes the linear problem at 8/5; the direct CI certificate extends this optimum to finite homomorphic schemes. The uniform lower bound 50/33 includes every nonlinear perfect scheme and excludes approaching the former 3/2 endpoint. The unrestricted optimum is still undetermined. The six-participant obstruction extends the uniform lower bound to all c(k,k+2) with k≥5 and proves a strict line-versus-circle separation throughout that family. The stronger Shannon bounds determine the direction of the line-versus-circle comparison for every k≥3 in the three-extra-participant family, with the switch at k=5.
 
 The remaining question is whether the interval [50/33,8/5] can be closed. A nonlinear construction below 8/5 would disprove universal optimality of the linear scheme. A stronger closure-valid entropy argument might instead raise the lower bound. Relaxation witnesses, failed finite searches and linear rank inequalities alone cannot decide this question.
 

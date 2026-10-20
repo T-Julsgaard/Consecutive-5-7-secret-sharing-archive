@@ -18,7 +18,7 @@ def main():
         outside += [(i+1,c['text']) for c in p.chars if c['x0']<107 or c['x1']>505 or c['top']<60 or c['bottom']>762]
     assert not outside,outside
     joined='\n'.join(texts)
-    for s in ('Figure 1.','Figure 2.','Figure 3.','Table 1.','Table 2.','Theorem 1.','Theorem 2.','Theorem 7.','Appendix C.','AI assistance and manuscript status','References'):
+    for s in ('Figure 1.','Figure 2.','Figure 3.','Table 1.','Table 2.','Table 3.','Theorem 1.','Theorem 2.','Theorem 7.','Theorem 9.','Appendix C.','Appendix D.','AI assistance and manuscript status','References'):
         assert s in joined,s
     assert 'do not constitute independent human peer review' in ' '.join(joined.split())
     reader=PdfReader(PDF);fonts={};links=0
@@ -31,6 +31,8 @@ def main():
     assert fonts and all(fonts.values()) and any('TimesNewRoman' in f for f in fonts)
     assert links>=4
     proofchecks=[
+        ['family_bounds/check_shannon_family.py'],
+        ['family_bounds/check_three_gap_transfer.py'],
         ['family_bounds/check_six_minor.py'],
         ['family_bounds/check_embedding.py'],
         ['entropy/check_extensions.py','--ci','robust_round4/nonlinear/original_ci_8_5.json'],
@@ -49,8 +51,8 @@ def main():
         logs.append({'command':'python '+' '.join(args),'exit_code':result.returncode,'output':result.stdout+result.stderr})
     audit={'pages':expected_pages,'page_size':'US Letter','body_font':'Times New Roman 10 pt','math_symbol_fallback':'Cambria Math, four glyphs absent from Times New Roman',
         'embedded_fonts':fonts,'external_reference_links':links,'missing_glyph_or_replacement_characters':False,'characters_outside_body_column':0,
-        'visual_review':'All nineteen rendered pages reviewed; the new family theorem, complete six-participant certificate, three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.',
-        'proof_checks':logs,'research_base_commit':'37baca3'}
+        'visual_review':'All twenty-one rendered pages reviewed; the stronger three-extra-participant theorem, comparison table, certificate appendix, earlier family proof, three vector figures and title/reference/disclosure layouts inspected. No clipping or overlaps observed.',
+        'proof_checks':logs,'research_base_commit':'10345de'}
     (HERE/'production_checks.json').write_text(json.dumps(audit,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
     tracked=subprocess.check_output(['git','ls-files'],cwd=ROOT,text=True).splitlines()
     files={ROOT/p for p in tracked if (ROOT/p).is_file() and not p.startswith('output/')}

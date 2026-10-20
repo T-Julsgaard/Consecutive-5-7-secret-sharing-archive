@@ -128,10 +128,11 @@ def build():
         story.append(PageBreak())
         for item in page:
             kind=item[0]
-            if kind in ('head','sub','body','eq','small','ref'):story.append(P(item[1],kind))
+            if kind in ('head','sub','body','eq','small','ref','caption'):story.append(P(item[1],kind))
             elif kind=='figure':story.extend([Spacer(1,5),FIGURES[item[1]](),P(item[2],'caption')])
             elif kind=='table':story.extend([table(item[1],item[2],item[3]),Spacer(1,7)])
             elif kind=='space':story.append(Spacer(1,item[1]))
+            else:raise ValueError(f'Unsupported manuscript block: {kind}')
     doc.build(story)
     # Preserve vector figures separately for reuse and journal production.
     from reportlab.graphics import renderPDF,renderSVG

@@ -1,5 +1,5 @@
 {
-  "pages": 19,
+  "pages": 21,
   "page_size": "US Letter",
   "body_font": "Times New Roman 10 pt",
   "math_symbol_fallback": "Cambria Math, four glyphs absent from Times New Roman",
@@ -12,8 +12,18 @@
   "external_reference_links": 10,
   "missing_glyph_or_replacement_characters": false,
   "characters_outside_body_column": 0,
-  "visual_review": "All nineteen rendered pages reviewed; the new family theorem, complete six-participant certificate, three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.",
+  "visual_review": "All twenty-one rendered pages reviewed; the stronger three-extra-participant theorem, comparison table, certificate appendix, earlier family proof, three vector figures and title/reference/disclosure layouts inspected. No clipping or overlaps observed.",
   "proof_checks": [
+    {
+      "command": "python family_bounds/check_shannon_family.py",
+      "exit_code": 0,
+      "output": "{\n  \"certificates\": [\n    {\n      \"n\": 10,\n      \"j\": 3,\n      \"cycle\": true,\n      \"bound\": \"37/20\",\n      \"positive_dual_terms\": 55,\n      \"elemental_rows\": 28171,\n      \"share_weights\": {\n        \"0\": \"1/10\",\n        \"1\": \"1/10\",\n        \"2\": \"1/10\",\n        \"3\": \"1/10\",\n        \"4\": \"1/10\",\n        \"5\": \"1/10\",\n        \"6\": \"1/10\",\n        \"7\": \"1/10\",\n        \"8\": \"1/10\",\n        \"9\": \"1/10\"\n      }\n    },\n    {\n      \"n\": 11,\n      \"j\": 3,\n      \"cycle\": true,\n      \"bound\": \"37/20\",\n      \"positive_dual_terms\": 82,\n      \"elemental_rows\": 67596,\n      \"share_weights\": {\n        \"0\": \"1/11\",\n        \"1\": \"1/11\",\n        \"2\": \"1/11\",\n        \"3\": \"1/11\",\n        \"4\": \"1/11\",\n        \"5\": \"1/11\",\n        \"6\": \"1/11\",\n        \"7\": \"1/11\",\n        \"8\": \"1/11\",\n        \"9\": \"1/11\",\n        \"10\": \"1/11\"\n      }\n    },\n    {\n      \"n\": 12,\n      \"j\": 3,\n      \"cycle\": true,\n      \"bound\": \"89/48\",\n      \"positive_dual_terms\": 131,\n      \"elemental_rows\": 159757,\n      \"share_weights\": {\n        \"0\": \"1/12\",\n        \"1\": \"1/12\",\n        \"2\": \"1/12\",\n        \"3\": \"1/12\",\n        \"4\": \"1/12\",\n        \"5\": \"1/12\",\n        \"6\": \"1/12\",\n        \"7\": \"1/12\",\n        \"8\": \"1/12\",\n        \"9\": \"1/12\",\n        \"10\": \"1/12\",\n        \"11\": \"1/12\"\n      }\n    },\n    {\n      \"n\": 8,\n      \"j\": 3,\n      \"cycle\": true,\n      \"bound\": \"7/4\",\n      \"positive_dual_terms\": 25,\n      \"elemental_rows\": 4617,\n      \"share_weights\": {\n        \"0\": \"1/8\",\n        \"1\": \"1/8\",\n        \"2\": \"1/8\",\n        \"3\": \"1/8\",\n        \"4\": \"1/8\",\n        \"5\": \"1/8\",\n        \"6\": \"1/8\",\n        \"7\": \"1/8\"\n      }\n    },\n    {\n      \"n\": 9,\n      \"j\": 3,\n      \"cycle\": true,\n      \"bound\": \"7/4\",\n      \"positive_dual_terms\": 29,\n      \"elemental_rows\": 11530,\n      \"share_weights\": {\n        \"0\": \"1/9\",\n        \"1\": \"1/9\",\n        \"2\": \"1/9\",\n        \"3\": \"1/9\",\n        \"4\": \"1/9\",\n        \"5\": \"1/9\",\n        \"6\": \"1/9\",\n        \"7\": \"1/9\",\n        \"8\": \"1/9\"\n      }\n    },\n    {\n      \"n\": 10,\n      \"j\": 3,\n      \"cycle\": false,\n      \"bound\": \"37/20\",\n      \"positive_dual_terms\": 203,\n      \"elemental_rows\": 28171,\n      \"share_weights\": {\n        \"0\": \"7/40\",\n        \"1\": \"1/40\",\n        \"2\": \"3/20\",\n        \"3\": \"1/20\",\n        \"4\": \"1/10\",\n        \"5\": \"1/10\",\n        \"6\": \"1/20\",\n        \"7\": \"3/20\",\n        \"8\": \"1/40\",\n        \"9\": \"7/40\"\n      }\n    }\n  ],\n  \"rejected_mutations\": 6\n}\n"
+    },
+    {
+      "command": "python family_bounds/check_three_gap_transfer.py",
+      "exit_code": 0,
+      "output": "{\n  \"transfer_sizes\": [\n    12,\n    13,\n    14,\n    15,\n    16,\n    17,\n    18,\n    19,\n    20,\n    21,\n    22,\n    23,\n    24,\n    25,\n    26,\n    27,\n    28,\n    29,\n    30\n  ],\n  \"coalitions_checked\": 19456,\n  \"excluded_boundary_controls\": 2,\n  \"all_size_proof\": \"external gap n-9 >= 3\",\n  \"actual_linear_controls\": [\n    {\n      \"k\": 4,\n      \"n\": 7,\n      \"field\": 17,\n      \"ratio\": \"3/2\",\n      \"coalitions_checked\": 128,\n      \"status\": \"standard prior upper bound reproduced; not a new construction\"\n    },\n    {\n      \"k\": 5,\n      \"n\": 8,\n      \"field\": 17,\n      \"ratio\": \"2\",\n      \"coalitions_checked\": 256,\n      \"status\": \"standard prior upper bound reproduced; not a new construction\"\n    }\n  ]\n}\n"
+    },
     {
       "command": "python family_bounds/check_six_minor.py",
       "exit_code": 0,
@@ -67,8 +77,8 @@
     {
       "command": "python -m unittest discover -s tests -v",
       "exit_code": 0,
-      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.007s\n\nOK\n"
+      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.005s\n\nOK\n"
     }
   ],
-  "research_base_commit": "37baca3"
+  "research_base_commit": "10345de"
 }

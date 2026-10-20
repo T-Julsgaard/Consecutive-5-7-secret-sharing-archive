@@ -1,5 +1,28 @@
 # Manuscript review and production record
 
+## Stronger three-extra-participant revision, 20 October 2026
+
+The current manuscript has 21 pages. Section 12 gives the 7/4 and 37/20
+family bounds, the individual 89/48 result, and the line-versus-circle
+comparison threshold. Appendix D specifies the six complete exact source
+certificates and explains their interpretation. The abstract, introduction,
+discussion and comparison table identify the stronger new scope.
+
+Separate standard-library checks verify every rational dual identity and
+299,842 elemental witness rows, reject six corrupted-certificate controls,
+check 19,456 transfer coalitions with invalid-boundary controls, and reproduce
+the prior c(4,7)=3/2 and c(5,8)<=2 constructions over F17. No extension or
+linear-rank premise enters the new lower-bound proof. The source archive
+includes every machine-readable weight; witnesses are explicitly identified
+as relaxation points, not actual schemes.
+
+All 21 Poppler renders were reviewed in contact sheets. The revised abstract,
+new theorem, table and Appendix D were inspected at full page resolution.
+Caption support was added to the builder after visual inspection caught a
+missing new table caption; unknown manuscript blocks now raise an error.
+Final text bounds, embedded fonts, all 13 principal proof checks and archive
+hash verification pass. These are AI-assisted checks, not human peer review.
+
 ## Family theorem revision, 20 October 2026
 
 The current manuscript has 19 pages. The new Section 11 gives the all-size

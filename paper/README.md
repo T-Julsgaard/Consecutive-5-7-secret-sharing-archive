@@ -1,5 +1,12 @@
 # Manuscript production
 
+The further 20 October revision has 21 pages. Section 12 proves the stronger
+three-extra-participant bounds 7/4 and 37/20, with the comparison threshold
+at k=5 and the individual c(9,12)>=89/48 refinement. Appendix D specifies
+the six exact Shannon certificates and weighted ten-participant identity.
+All 13 principal proof-check commands run during packaging. The c(5,7)
+interval remains unchanged.
+
 The 20 October 2026 revision has 19 pages. Section 11 proves the family
 theorem c(k,k+j)>=50/33 for j>=2,k>=2j+1, and Appendix C prints the full
 31-term weighted six-participant certificate. In particular the circle
