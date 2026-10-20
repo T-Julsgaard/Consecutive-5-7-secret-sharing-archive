@@ -1,0 +1,16 @@
+{
+  "mechanism": "W-first C6 shifts on U,V,T and C3 shift on S",
+  "normalized_patterns": 48,
+  "all_T_palettes": 15,
+  "injections_per_side": 360,
+  "stages": {
+    "T_pattern_pairs": 720,
+    "U_candidates": 864,
+    "V_candidates": 864,
+    "separately_filtered_joins": 3888
+  },
+  "elapsed_seconds": 1.25,
+  "capped": false,
+  "candidate": null,
+  "scope": "one cyclic development mechanism, not all W-first constructions"
+}

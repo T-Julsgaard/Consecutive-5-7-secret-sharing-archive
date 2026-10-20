@@ -1,0 +1,19 @@
+{
+  "core": "build_rectangle_core.json",
+  "initial_target_palette_size": 4,
+  "candidate_palettes": 0,
+  "matching_palette_key_counts": [
+    709,
+    709,
+    709
+  ],
+  "common_palette_keys": 9,
+  "exact_cover_nodes": 1,
+  "candidate_palettes_by_size": {
+    "4": 0,
+    "5": 0,
+    "6": 0
+  },
+  "elapsed_seconds": 2.265999999974156,
+  "solution": null
+}

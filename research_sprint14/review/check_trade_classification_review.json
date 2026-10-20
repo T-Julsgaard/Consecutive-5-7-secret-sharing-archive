@@ -1,0 +1,13 @@
+{
+  "verified": true,
+  "normalized_complete_Latin_squares": 24,
+  "normalized_three_secret_fibers": 48,
+  "four_secret_extensions": 12,
+  "commuting_normalized_rows": 48,
+  "coordinate_relabeling_orbit_sizes": [
+    12,
+    36
+  ],
+  "method": "Complete Latin-square generation, truncation, paired orthogonality, and explicit coordinate relabelings.",
+  "scope": "Conditional three-secret four-symbol trade classification only; no simultaneous decoder rectangles or cyclic scheme asserted."
+}

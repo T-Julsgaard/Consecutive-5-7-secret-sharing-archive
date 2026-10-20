@@ -1,0 +1,56 @@
+{
+  "verified": true,
+  "uniform_source_rows": 72,
+  "secret_values": 3,
+  "U_V_T_values": 6,
+  "all_three_share_premises": true,
+  "UV_graph": "K6,6 minus a 12-cycle",
+  "contains_K3_3": false,
+  "method": "Decoder-compatible T-to-U and T-to-V bijections; no source-row subset enumeration.",
+  "fiber_reports": [
+    {
+      "palette_size": 1,
+      "common_palette_triples": 0,
+      "matching_triples_tested": 0,
+      "maximum_distinct_UV_edges": 0,
+      "admissible_W_fibers": 0
+    },
+    {
+      "palette_size": 2,
+      "common_palette_triples": 0,
+      "matching_triples_tested": 0,
+      "maximum_distinct_UV_edges": 0,
+      "admissible_W_fibers": 0
+    },
+    {
+      "palette_size": 3,
+      "common_palette_triples": 8,
+      "matching_triples_tested": 8,
+      "maximum_distinct_UV_edges": 3,
+      "admissible_W_fibers": 0
+    },
+    {
+      "palette_size": 4,
+      "common_palette_triples": 9,
+      "matching_triples_tested": 9,
+      "maximum_distinct_UV_edges": 8,
+      "admissible_W_fibers": 0
+    },
+    {
+      "palette_size": 5,
+      "common_palette_triples": 216,
+      "matching_triples_tested": 216,
+      "maximum_distinct_UV_edges": 13,
+      "admissible_W_fibers": 0
+    },
+    {
+      "palette_size": 6,
+      "common_palette_triples": 1,
+      "matching_triples_tested": 64,
+      "maximum_distinct_UV_edges": 15,
+      "admissible_W_fibers": 0
+    }
+  ],
+  "admissible_W_fibers": 0,
+  "scope": "One fixed uniform three-share core. No admissible W even before exact-cover assembly; not a cyclic scheme or universal bound."
+}
