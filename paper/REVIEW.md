@@ -1,5 +1,27 @@
 # Manuscript review and production record
 
+## Family theorem revision, 20 October 2026
+
+The current manuscript has 19 pages. The new Section 11 gives the all-size
+conditioning proof; Appendix C includes all 31 exact certificate weights.
+The abstract, introduction, discussion, date and subtitle reflect this
+extension, with the c(5,7) numerical interval explicitly unchanged.
+
+The standalone checker verifies the weighted six-law identity, all 1,800
+elemental rows of its exact relaxation witness, and three rejected mutations.
+A separately implemented literal-access check covers 9,728 coalitions,
+19 invalid-boundary controls and 64 actual F17 conditional coalitions.
+These are AI-assisted computations and derivations, not human peer review.
+The extension lemma is unchanged from the existing proof and retains its
+credited source construction and conditional refinement.
+
+All 19 pages were rendered with Poppler and inspected in page contact sheets;
+the revised abstract, family theorem and certificate were also inspected at
+full page resolution. Certificate definitions were spaced onto their own
+lines after visual review. No clipping, overlap or column overflow remains.
+The package records all 11 proof-check commands and current artifact hashes.
+No publication, upload or push is authorized by this revision.
+
 Prepared 19 October 2026 for Thomas Julsgaard.
 
 ## Scope and typography

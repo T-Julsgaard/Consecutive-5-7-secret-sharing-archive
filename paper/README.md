@@ -1,5 +1,15 @@
 # Manuscript production
 
+The 20 October 2026 revision has 19 pages. Section 11 proves the family
+theorem c(k,k+j)>=50/33 for j>=2,k>=2j+1, and Appendix C prints the full
+31-term weighted six-participant certificate. In particular the circle
+strictly exceeds the line value for every c(k,k+2) with k>=5. The interval
+for c(5,7) itself remains [50/33,8/5]. The source, exact checks, and scope
+are documented in ../notes/family_lower_bound.md and ../family_bounds/.
+The package audit now runs both new standard-library checkers and all
+previous principal proof checks. Its page-count expectation follows the
+manuscript's explicit page plan and detects accidental overflow.
+
 The final manuscript is `../output/pdf/cyclic_secret_sharing_paper.pdf`.
 The author-editable text is `manuscript.json`; `build_paper.py` controls layout
 and creates all three figures as vector PDF and SVG assets.

@@ -20,7 +20,7 @@ See notes/family_lower_bound.md and family_bounds/.
 This is new scope and a reusable obstruction, not an improved c(5,7)
 number. External human review and a broader priority audit remain pending.
 
-Latest research checkpoint: focused piece 15, 20 October 2026,
+Earlier research checkpoint: focused piece 15, 20 October 2026,
 notes/unrestricted_sprint_piece15.md. A valid robust reduction replaces a
 false uniform-component shortcut. Exact counterexamples and completion-error
 identities are independently checked; the main bounds are unchanged. The

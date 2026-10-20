@@ -1,14 +1,14 @@
 # Optimal linear sharing for five consecutive participants
 
-An explicit 8/5 construction and a uniform lower bound of 50/33
+An explicit 8/5 construction and uniform lower bounds for cyclic families
 
-Thomas Julsgaard | IT University of Copenhagen | 19 October 2026
+Thomas Julsgaard | IT University of Copenhagen | 20 October 2026
 
 ## Abstract
 
 Seven participants are arranged on a circle. A group may recover the secret precisely when it contains five consecutive participants; every other group must learn nothing. We give an explicit perfect linear scheme over the field of seventeen elements with a five-coordinate secret and eight coordinates per share. The construction improves the upper bound 13/8 reported by Herranz and Sáez to 8/5. Combined with a prior lower bound obtained from a six-participant graph access structure, it determines the optimal linear information ratio exactly. A direct common-information certificate extends the same optimum to every finite homomorphic scheme, including nonabelian normal-subgroup schemes.
-We also prove a uniform lower bound for arbitrary perfect schemes, including nonlinear ones: 50/33 ≤ c(5,7) ≤ 8/5. The lower bound improves 3/2 by 1/66 and rules out even a sequence of schemes approaching the former endpoint. It strengthens a finite-nonattainment argument based on the exact endpoint entropy face and the Double Markov property.
-The new lower-bound proof uses a conditional refinement of a recent almost-entropic extension construction. A sharper chain-rule estimate controls approximate common information while retaining the secret and every share. An exact rational combination of this extension bound and 23 Shannon inequalities proves the result. We provide explicit finite-field matrices, reconstruction determinants, readable arguments and separately implemented certificate checkers. The unrestricted optimum remains open; optimality at 8/5 is established for linear schemes.
+We prove a uniform lower bound for arbitrary perfect schemes, including nonlinear ones: 50/33 ≤ c(5,7) ≤ 8/5. More generally, c(k,k+j) ≥ 50/33 whenever j≥2 and k≥2j+1. In particular the same lower bound holds for every c(k,k+2) with k≥5, whereas the corresponding line value is 3/2. Thus circles are strictly more expensive than lines throughout this family. The uniform bound excludes sequences approaching 3/2.
+The lower-bound proof refines a recent almost-entropic extension construction while retaining the secret and every share. A weighted six-participant obstruction and a conditioning argument give the family theorem. We provide explicit finite-field matrices, reconstruction determinants, exact rational certificates and separately implemented checkers. The unrestricted optimum remains open; optimality at 8/5 is established for linear schemes.
 
 ## 1 Introduction and principal results
 
@@ -24,6 +24,8 @@ Herranz and Sáez [1] report 3/2 ≤ c(5,7) ≤ 13/8. We improve both bounds: an
 <b>Theorem 1.</b> There is a perfect linear scheme for the original access structure over <i>F</i><sub>17</sub> with secret dimension 5, independent randomness dimension 38, and share dimension 8 at each participant. Its ratio is 8/5. The optimal linear ratio is exactly 8/5.
 
 <b>Theorem 2.</b> Every finite perfect scheme has maximum entropy ratio at least 50/33. Consequently 50/33 ≤ c(5,7) ≤ 8/5 and c(5,7)&gt;3/2. The lower bound is uniform over all finite alphabets and includes nonlinear schemes.
+
+Section 11 extends the uniform lower bound to all c(k,k+2) with k≥5, and more generally to c(k,k+j) with j≥2 and k≥2j+1. A weighted six-participant obstruction proves that circles require strictly larger shares than lines throughout the first family.
 
 
 ## 2 Definitions, prior results and proof strategy
@@ -325,6 +327,25 @@ The face checker reads exact rational primal points and nonnegative dual multipl
 Other investigations are retained separately, with their limits: ideal-block decompositions stop at 13/8; a fixed 3/2 polymatroid passes all recorded four-variable inequalities and full one-step Ahlswede-Koerner extensions. Such relaxation feasibility does not make the point entropic. Those negative results explain the change of method. They do not establish almost-entropic feasibility: the new full-tuple extension argument excludes the endpoint.
 
 
+## 11 A uniform lower bound for cyclic families
+
+The numerical lower bound for c(5,7) extends to an infinite family. The transfer uses a fixed six-participant access structure and conditioning on private shares; it requires no unrestricted complexity-preserving duality.
+
+<b>Theorem 7.</b> If j≥2 and k≥2j+1 are integers, then every finite perfect cyclic (k,k+j) scheme has maximum entropy ratio at least 50/33. Consequently c(k,k+j)≥50/33. In particular, c(k,k+2)≥50/33 for every k≥5 and c(k,k+3)≥50/33 for every k≥7.
+
+Let Λ be the access structure on R={0,1,2,3,4,5} with minimal authorized sets R\{i,i+1}, 0≤i&lt;5. Appendix C proves the following weighted inequality for every finite perfect Λ law:
+
+25[H(X<sub>0</sub>)+H(X<sub>5</sub>)]+8[H(X<sub>2</sub>)+H(X<sub>3</sub>)] ≥ 100H(S).       (23)
+
+Put n=k+j and select r=(0,1,j,j+1,2j,2j+1). Reveal the shares X<sub>B</sub> at all other positions. The five internal gaps between selected positions are 1,j−1,1,j−1,1; each two consecutive gaps sum to j. The outer gap is k−j−1≥j. A coalition is authorized precisely when its missing positions fit in a cyclic interval of j positions, whose span is j−1. Such an interval contains at most two selected positions, necessarily consecutive in the displayed path. Conversely every consecutive pair fits. Thus B∪A is authorized exactly when A has access rule Λ, and B itself is private.
+
+For each positive-probability value of X<sub>B</sub>, the conditional secret retains its original distribution, and the six conditional shares perfectly realize Λ. Apply (23) to each conditional law and average. This gives the same inequality with H(X<sub>r_i</sub>|X<sub>B</sub>) in place of H(X<sub>i</sub>). Removing the conditioning can only increase these entropies. Since the coefficients sum to 66, the maximum entropy ratio is at least 100/66=50/33. A uniform secret transfers the result to alphabet ratios and their infimum. Rotating and summing also bounds the average share entropy by the same constant.
+
+By the prior line result [1, Theorem 6], ℓ(k,k+2)=3/2. Therefore ℓ(k,k+2)&lt;c(k,k+2) for every k≥5, answering the qualitative question posed in [1, Sections 5.1 and 6] throughout this family. For j≥4, [1, Theorem 10] already gives a stronger numerical bound; our claim of improvement concerns the j=2 and j=3 ranges above.
+
+The all-size proof is the gap argument above. Separate checks additionally cover all 64 contracted coalitions on 152 parameter pairs and reject 19 excluded-boundary controls. An actual F17 conditional-law control gives weighted sides 528≥500. The family theorem does not improve the c(5,7) interval or determine any new exact unrestricted value.
+
+
 ## Appendix A. Exact certificates and reproduction
 
 For clarity, the finite-dimensional certificate format is specified here. After applying (9), let x have one coordinate for each nonempty participant set. Every source constraint is written A<sub>k</sub>x≤b<sub>k</sub>. Sources are H(Y<sub>i</sub> | remaining variables)≥0, I(Y<sub>i</sub>;Y<sub>j</sub> | Y<sub>K</sub>)≥0 on the eight variables S,X<sub>0</sub>,...,X<sub>6</sub>, and the seven caps H(X<sub>i</sub>)≤3/2. Nonnegative entropy coordinates are included.
@@ -383,9 +404,48 @@ Expanding the 24 weighted terms cancels every auxiliary and every original coord
 Verification command, with the argument on the same command line:<br/>python robust_round4/entropy/check_finite_k.py<br/>    robust_round4/entropy/sharpened_k_4.json
 
 
-## 11 Discussion and conclusion
+## Appendix C. The six-participant certificate
 
-The fourteen-atom construction closes the linear problem at 8/5; the direct CI certificate extends this optimum to finite homomorphic schemes. The uniform lower bound 50/33 includes every nonlinear perfect scheme and excludes approaching the former 3/2 endpoint. The unrestricted optimum is still undetermined.
+<b>Lemma 8.</b> Every finite perfect Λ law satisfies (23). Normalize H(S)=1 and average its entropy profile with the path reflection i↦5−i. Convexity of the almost-entropic cone preserves this profile and all perfectness equations. In the averaged profile, h<sub>0</sub>=[H(X<sub>0</sub>)+H(X<sub>5</sub>)]/2 and h<sub>2</sub>=[H(X<sub>2</sub>)+H(X<sub>3</sub>)]/2.
+
+Use Lemma 4 with E=(X<sub>3</sub>,X<sub>4</sub>), x=(X<sub>2</sub>,X<sub>3</sub>,X<sub>4</sub>), y=(X<sub>0</sub>,X<sub>3</sub>,X<sub>4</sub>), a=(X<sub>1</sub>,X<sub>3</sub>,X<sub>4</sub>), chain length 4 and λ=1. It retains the secret and six shares and supplies W with H(E|W)=H(W|x,y)=0. Define
+
+D=I(a;x|y)+I(a;y|x),  J=I(x;y|E),<br/>r=I(a;x,y|W),  e=H(W|x)+H(W|y).
+
+The non-Shannon term in the certificate is L=(5/2)D+(1/4)J−r−e≥0.
+
+The labels are X<sub>0</sub>,...,X<sub>5</sub>, S (label 6), and W (label 7). Masks index these eight labels. All entries except L are elemental Shannon inequalities. The exact positive combination is:
+
+
+| Term N | Weight | Term N | Weight |
+| --- | --- | --- | --- |
+| H(0|rest) | 1/3 | I(0;5|24) | 5/33 |
+| H(5|rest) | 14/33 | I(0;7|110) | 5/11 |
+| I(0;1|80) | 2/33 | I(1;2|64) | 2/33 |
+| I(0;1|64) | 5/11 | I(1;3|113) | 2/33 |
+| I(0;1|48) | 2/33 | I(1;3|64) | 2/11 |
+| I(0;2|248) | 4/33 | I(1;6|184) | 4/33 |
+| I(0;2|120) | 1/3 | I(2;3|82) | 2/33 |
+| I(0;2|66) | 2/33 | I(2;3|80) | 2/11 |
+| I(0;2|10) | 1/3 | I(2;5|152) | 2/33 |
+| I(0;3|118) | 2/33 | I(2;7|122) | 4/33 |
+| I(0;3|66) | 13/33 | I(3;7|118) | 8/33 |
+| I(0;3|48) | 8/33 | I(5;7|26) | 4/33 |
+| I(0;4|96) | 10/33 | I(5;7|20) | 2/33 |
+| I(0;5|152) | 2/33 | I(5;7|17) | 2/33 |
+| I(0;5|94) | 8/33 | L | 4/33 |
+| I(0;5|64) | 10/33 |  |  |
+
+Σ<sub>table</sub> weight(N)N = (25/33)h<sub>0</sub>+(8/33)h<sub>2</sub>−50/33.              (24)
+
+For original labels, substitute H(S,X<sub>A</sub>)=H(X<sub>A</sub>)+1 when A is private and H(X<sub>A</sub>) otherwise, and identify participant entropies only by path reflection. With W present, add {3,4}; with {0,2,3,4} present, add W. Authorized sets determine S. These substitutions cancel every other original and auxiliary coordinate in (24), proving (23). No linear-rank or stationarity premise is used.
+
+The standalone checker family_bounds/check_six_minor.py verifies the rational identity, all 1,800 elemental rows of an exact relaxation witness, and three rejected corruptions. The witness is not claimed entropic. The conditioning/access checks are in family_bounds/check_embedding.py. These checks are separately implemented and AI-assisted, not independent human review.
+
+
+## 12 Discussion and conclusion
+
+The fourteen-atom construction closes the linear problem at 8/5; the direct CI certificate extends this optimum to finite homomorphic schemes. The uniform lower bound 50/33 includes every nonlinear perfect scheme and excludes approaching the former 3/2 endpoint. The unrestricted optimum is still undetermined. The six-participant obstruction extends the uniform lower bound to all c(k,k+2) with k≥5 and proves a strict line-versus-circle separation throughout that family.
 
 The remaining question is whether the interval [50/33,8/5] can be closed. A nonlinear construction below 8/5 would disprove universal optimality of the linear scheme. A stronger closure-valid entropy argument might instead raise the lower bound. Relaxation witnesses, failed finite searches and linear rank inequalities alone cannot decide this question.
 

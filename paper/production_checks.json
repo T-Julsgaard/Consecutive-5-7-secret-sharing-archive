@@ -1,5 +1,5 @@
 {
-  "pages": 17,
+  "pages": 19,
   "page_size": "US Letter",
   "body_font": "Times New Roman 10 pt",
   "math_symbol_fallback": "Cambria Math, four glyphs absent from Times New Roman",
@@ -12,8 +12,18 @@
   "external_reference_links": 10,
   "missing_glyph_or_replacement_characters": false,
   "characters_outside_body_column": 0,
-  "visual_review": "All seventeen rendered pages reviewed; three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.",
+  "visual_review": "All nineteen rendered pages reviewed; the new family theorem, complete six-participant certificate, three vector figures and title/reference/AI disclosure layouts inspected. No clipping or overlaps observed.",
   "proof_checks": [
+    {
+      "command": "python family_bounds/check_six_minor.py",
+      "exit_code": 0,
+      "output": "{\n  \"certificate_terms\": 31,\n  \"elemental_rows\": 1800,\n  \"identity\": \"25(H0+H5)+8(H2+H3) >= 100 H(S)\",\n  \"relaxation_value\": \"50/33\",\n  \"scope\": \"arbitrary perfect six-participant laws; AE extension premise\",\n  \"rejected_mutations\": 3\n}\n"
+    },
+    {
+      "command": "python family_bounds/check_embedding.py",
+      "exit_code": 0,
+      "output": "{\n  \"parameter_pairs_checked\": 152,\n  \"coalitions_checked\": 9728,\n  \"excluded_boundary_controls\": 19,\n  \"all_parameter_proof\": \"internal gaps 1,j-1,1,j-1,1; outer gap k-j-1 >= j\",\n  \"linear_positive_control\": {\n    \"field\": 17,\n    \"conditioned_coalitions\": 64,\n    \"conditional_share_entropies_in_field_units\": [\n      8,\n      8,\n      8,\n      8,\n      8,\n      8\n    ],\n    \"weighted_lhs\": 528,\n    \"weighted_rhs\": 500\n  }\n}\n"
+    },
     {
       "command": "python entropy/check_extensions.py --ci robust_round4/nonlinear/original_ci_8_5.json",
       "exit_code": 0,
@@ -57,8 +67,8 @@
     {
       "command": "python -m unittest discover -s tests -v",
       "exit_code": 0,
-      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.008s\n\nOK\n"
+      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.007s\n\nOK\n"
     }
   ],
-  "research_base_commit": "9a9ab33"
+  "research_base_commit": "37baca3"
 }
