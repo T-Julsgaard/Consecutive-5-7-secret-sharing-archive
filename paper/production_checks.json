@@ -1,19 +1,29 @@
 {
-  "pages": 24,
+  "pages": 26,
   "page_size": "US Letter",
   "body_font": "Times New Roman 10 pt",
-  "math_symbol_fallback": "Cambria Math, four glyphs absent from Times New Roman",
+  "math_symbol_fallback": "Cambria Math, five glyphs absent from Times New Roman",
   "embedded_fonts": {
     "/AAAAAA+TimesNewRomanPSMT": true,
     "/AAAAAA+TimesNewRomanPS-BoldMT": true,
     "/AAAAAA+TimesNewRomanPS-ItalicMT": true,
     "/AAAAAA+CambriaMath-1": true
   },
-  "external_reference_links": 10,
+  "external_reference_links": 11,
   "missing_glyph_or_replacement_characters": false,
   "characters_outside_body_column": 0,
-  "visual_review": "All twenty-four rendered pages reviewed; the three unrestricted optima, construction proof, direct Shannon certificate appendix, comparison table, earlier family results, three vector figures and revised title/abstract/reference/disclosure layouts inspected. No clipping or overlaps observed.",
+  "visual_review": "All twenty-six rendered pages reviewed; the five unrestricted optima and common nine-inequality proof, construction proof, direct Shannon certificate appendix, comparison table, earlier family results, three vector figures and revised title/abstract/reference/disclosure layouts inspected. No clipping or overlaps observed.",
   "proof_checks": [
+    {
+      "command": "python family_bounds/check_ladder_identity.py",
+      "exit_code": 0,
+      "output": "{\n  \"short_certificates\": [\n    {\n      \"n\": 8,\n      \"j\": 3,\n      \"terms\": 9,\n      \"bound\": \"7/4\"\n    },\n    {\n      \"n\": 10,\n      \"j\": 4,\n      \"terms\": 9,\n      \"bound\": \"7/4\"\n    }\n  ],\n  \"template_parameters_checked\": 28,\n  \"full_certificates\": [\n    {\n      \"n\": 8,\n      \"j\": 3,\n      \"cycle\": true,\n      \"bound\": \"7/4\",\n      \"positive_dual_terms\": 25,\n      \"elemental_rows\": 4617,\n      \"share_weights\": {\n        \"0\": \"1/8\",\n        \"1\": \"1/8\",\n        \"2\": \"1/8\",\n        \"3\": \"1/8\",\n        \"4\": \"1/8\",\n        \"5\": \"1/8\",\n        \"6\": \"1/8\",\n        \"7\": \"1/8\"\n      }\n    },\n    {\n      \"n\": 10,\n      \"j\": 4,\n      \"cycle\": true,\n      \"bound\": \"7/4\",\n      \"positive_dual_terms\": 56,\n      \"elemental_rows\": 28171,\n      \"share_weights\": {\n        \"0\": \"1/10\",\n        \"1\": \"1/10\",\n        \"2\": \"1/10\",\n        \"3\": \"1/10\",\n        \"4\": \"1/10\",\n        \"5\": \"1/10\",\n        \"6\": \"1/10\",\n        \"7\": \"1/10\",\n        \"8\": \"1/10\",\n        \"9\": \"1/10\"\n      }\n    }\n  ],\n  \"rejected_mutations\": 4\n}\n"
+    },
+    {
+      "command": "python family_bounds/ladder_cover.py",
+      "exit_code": 0,
+      "output": "{\n  \"schemes\": [\n    {\n      \"k\": 5,\n      \"n\": 8,\n      \"ratio\": \"7/4\",\n      \"field\": 17,\n      \"secret_dim\": 4,\n      \"share_dimension\": 7,\n      \"original_random_dim\": 36,\n      \"graph_and_original_coalitions\": 512\n    },\n    {\n      \"k\": 6,\n      \"n\": 10,\n      \"ratio\": \"7/4\",\n      \"field\": 23,\n      \"secret_dim\": 4,\n      \"share_dimension\": 7,\n      \"original_random_dim\": 46,\n      \"graph_and_original_coalitions\": 2048\n    }\n  ],\n  \"graph_cover_sizes\": 49,\n  \"rejected_cyclic_boundaries\": 2\n}\n"
+    },
     {
       "command": "python family_bounds/check_diagonal.py",
       "exit_code": 0,
@@ -95,5 +105,5 @@
       "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.004s\n\nOK\n"
     }
   ],
-  "research_base_commit": "11a4e7b"
+  "research_base_commit": "0da79f5"
 }

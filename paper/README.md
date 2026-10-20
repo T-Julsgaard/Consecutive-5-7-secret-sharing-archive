@@ -1,6 +1,13 @@
 # Manuscript production
 
-The latest 20 October revision has 24 pages. Section 13 proves the exact
+The latest revision has 26 pages and five attained unrestricted optima.
+Section 13.4 adds c(5,8)=c(6,10)=7/4 using a standard ladder cover,
+with prior graph methodology credited to Csirmaz (2007). Appendix F
+prints a common nine-inequality lower proof and its all-size scope.
+Section 12 now identifies both exact levels in the three-extra-participant
+family. Packaging runs all 18 principal verification commands.
+
+The preceding 20 October revision had 24 pages. Section 13 proves the exact
 unrestricted optima c(6,9)=7/4 and c(7,11)=c(8,13)=2, and Appendix E describes the direct
 Shannon certificates and matching C4-cover/code-dual constructions. The
 refined K23-and-triangle construction attains c(6,9)=7/4. The title and abstract now
@@ -42,7 +49,7 @@ Rebuild from the repository root:
     python paper/build_paper.py
 
 This requires ReportLab, Windows Times New Roman font files, and Cambria Math
-for four mathematical symbols absent from Times New Roman. The PDF and
+for five mathematical symbols absent from Times New Roman. The PDF and
 the individual PDF figures embed their fonts. Mathematical proof checks remain standard-library
 only and do not depend on the typesetting system. The seven principal literature
 references were checked against primary-source records during preparation.

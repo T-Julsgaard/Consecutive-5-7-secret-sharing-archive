@@ -38,7 +38,7 @@ def P(s,kind='body'):
     # ReportLab defaults to a half-em subscript drop, which collides with
     # the following line at our 12-point leading. Use compact math scripts.
     s=s.replace('<sub>','<sub rise="2" size="7">').replace('<sup>','<sup rise="3" size="7">')
-    for glyph in '↦∈∪⊥':s=s.replace(glyph,'<font name="Math">'+glyph+'</font>')
+    for glyph in '↦∈∪⊥⊆':s=s.replace(glyph,'<font name="Math">'+glyph+'</font>')
     return Paragraph(s,styles[kind])
 def text(d,x,y,s,size=9,font='TNR',fill=INK,anchor='start'):
     d.add(String(x,y,s,fontName=font,fontSize=size,fillColor=fill,textAnchor=anchor))
@@ -118,7 +118,7 @@ def build():
     source=json.loads((HERE/'manuscript.json').read_text(encoding='utf-8'))
     manuscript_date=source.get('date','19 October 2026')
     target=OUT/'cyclic_secret_sharing_paper.pdf'
-    doc=BaseDocTemplate(str(target),pagesize=(612,792),leftMargin=108,rightMargin=108,topMargin=72,bottomMargin=58,title=source['title'].replace(' | ',' '),author='Thomas Julsgaard',subject='Optimal linear cyclic secret sharing and a uniform unrestricted lower bound; manuscript for author review')
+    doc=BaseDocTemplate(str(target),pagesize=(612,792),leftMargin=108,rightMargin=108,topMargin=72,bottomMargin=58,title=source['title'].replace(' | ',' '),author='Thomas Julsgaard',subject='Cyclic secret sharing: linear optimality, family bounds and five unrestricted optima; manuscript for author review')
     def footer(c,doc):
         c.setFont('TNR',10);c.drawCentredString(306,39,str(doc.page))
     doc.addPageTemplates(PageTemplate(id='main',frames=[Frame(108,58,396,662,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)],onPage=footer))

@@ -35,7 +35,7 @@ python family_bounds/check_embedding.py
 
 **[Read the illustrated paper](output/pdf/cyclic_secret_sharing_paper.pdf)**
 or **[download the reproducibility package](output/pdf/cyclic_secret_sharing_source.zip)**.
-The 21-page manuscript includes three vector figures, complete arguments and
+The 26-page manuscript includes three vector figures, complete arguments and
 an AI assistance disclosure. [Editable text](paper/manuscript.md),
 [production instructions](paper/README.md), matrices and exact certificates
 are included in this repository.
