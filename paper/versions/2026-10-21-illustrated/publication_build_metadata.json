@@ -1,0 +1,33 @@
+{
+  "base_commit": "23a32c5e0454d0266aa2239e276c40c8057530b1",
+  "engine": "Tectonic 0.17.0+20260731",
+  "output": "output/pdf/cyclic_secret_sharing_paper_publication.pdf",
+  "sha256": "7a5d6420f1e6b2446199391be8be1d444fdf0d656ae50f35dcdc53ddba14ec46",
+  "pages": 16,
+  "sources": {
+    "paper/versions/2026-10-21-illustrated/build_publication.py": "3a7a5229a5b8ee88e4465feea84f899efc50cdac56130b90787bbb1002a5e4ad",
+    "paper/versions/2026-10-21-illustrated/figures/access.pdf": "b60d470762191950c7f438581212cf847eb60b49604888cf246a398ec5b5422f",
+    "paper/versions/2026-10-21-illustrated/figures/access.svg": "8cf956f6bbd42a9081ef493e52bc12f9ff2dc5c4874597c8ebefabb9e3d9fefe",
+    "paper/versions/2026-10-21-illustrated/figures/atoms.pdf": "1272b66f9d25fa2d1023f12a7b1731b64b950e8df2624a574c5d70505bc0d21e",
+    "paper/versions/2026-10-21-illustrated/figures/atoms.svg": "3cb0267e572e8c465b5d89c4149072d791d7cf06b1ece5b536c66d0ad5d51610",
+    "paper/versions/2026-10-21-illustrated/figures/cycle.pdf": "995297653ec2b2f7e90e4fdf9d38d627c15bce98a83548ea35998f90373b2fd7",
+    "paper/versions/2026-10-21-illustrated/figures/cycle.svg": "4da64f49739808e019f69f6a4be24d3aaf9e80a0e3cf729123fc684272e7e825",
+    "paper/versions/2026-10-21-illustrated/latex/main.tex": "4ae857eecf6b2a073a79681b648908e94d607114b346226f3e4bf950ba1fad6c",
+    "paper/versions/2026-10-21-illustrated/latex/main_final.tex": "8a9ffd734880bac99e600f41a770ce6ea36e2314ab13d1871b73feb9cd3018fc",
+    "paper/versions/2026-10-21-illustrated/latex/main_publication.tex": "b5c86d4e3178b0969ea5a10be09ef64fd10079d25ddd1a340f194e1958014730",
+    "paper/versions/2026-10-21-illustrated/latex/main_with_email.tex": "d5b9f8ee972609f4bfc200625b69c7c49280f4574514f6c83854ebad77cb4f1b",
+    "paper/versions/2026-10-21-illustrated/latex/preamble.tex": "48786da8289cd1243a118e9b58bec22e63a37fb9ec1010c654b12a13ce126353",
+    "paper/versions/2026-10-21-illustrated/latex/references.tex": "7da67c4ece45122850ac2a4d74c89bb593d77b27e33c3863e92cc3073b234394",
+    "paper/versions/2026-10-21-illustrated/latex/sections/endpoint_supplement.tex": "9a50f9706e608915b5b39fdc209083f6bf8ce6897b9c215df55be5926b763386",
+    "paper/versions/2026-10-21-illustrated/latex/sections/extension.tex": "5236887aa220fc04daa1e33ecfb7c70ab9e2fdab3ad96c8642ecf68d922c1454",
+    "paper/versions/2026-10-21-illustrated/latex/sections/related.tex": "718187c17d94a4c07f36ba385900f840c95cf12e5c50f4d241f4e5e26c7e1c72",
+    "paper/versions/2026-10-21-illustrated/latex/sections/six_certificate.tex": "a848386130afe87a8a9f66ad5c193dec47d4c9777e38f5c57571d2398788c7fd",
+    "paper/versions/2026-10-21-illustrated/latex/sections/six_certificate_final.tex": "a7e2ef141cc72768418804ffd48604a6b5226e5e2f1fd43a4f3fb73afb0b680b",
+    "paper/versions/2026-10-21-illustrated/latex/supplement.tex": "abe5d780ba6455f73ad1ba80528f3e34534332c4a66e05938d64445d77d3e3d4"
+  },
+  "compilation": {
+    "overfull_boxes": 0,
+    "undefined_references": 0,
+    "missing_characters": 0
+  }
+}

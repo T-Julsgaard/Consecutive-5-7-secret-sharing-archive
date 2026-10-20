@@ -1,0 +1,70 @@
+{
+  "base_commit": "23a32c5e0454d0266aa2239e276c40c8057530b1",
+  "output": "output/pdf/cyclic_secret_sharing_paper_publication.pdf",
+  "sha256": "7a5d6420f1e6b2446199391be8be1d444fdf0d656ae50f35dcdc53ddba14ec46",
+  "source_comparison": "Only the AI-assistance paragraph differs from main_final.tex; all mathematical content is unchanged.",
+  "preexisting_tracked_files_checked": 952,
+  "preexisting_file_states_and_hashes_preserved": true,
+  "preexisting_missing_files_preserved": [
+    "output/pdf/cyclic_secret_sharing_paper_final.pdf",
+    "output/pdf/cyclic_secret_sharing_paper_illustrated.pdf",
+    "output/pdf/cyclic_secret_sharing_paper_illustrated_email.pdf",
+    "output/pdf/cyclic_secret_sharing_paper_revised.pdf"
+  ],
+  "pdf_audit": {
+    "pages": 16,
+    "page_size": "US Letter",
+    "body_font": "Times New Roman 10 pt",
+    "math_fonts": "newtxmath, vector Type 1 mathematics",
+    "embedded_fonts": {
+      "/IHAIZV+TimesNewRomanPSMT": true,
+      "/BZIVMZ+TimesNewRomanPS-BoldMT": true,
+      "/AKHCZK+NewTXMI": true,
+      "/VDVGTR+txsys": true,
+      "/CAFSZL+CMR9": true,
+      "/DDIEWW+txmiaX": true,
+      "/FKPJSN+CMR10": true,
+      "/PVTTLK+txsyb": true,
+      "/NOMARO+CMR7": true,
+      "/KPXLOM+NewTXMI7": true,
+      "/UTACNV+txexs": true,
+      "/IXFAWU+TimesNewRomanPS-ItalicMT": true,
+      "/FZDNHS+CMR12": true,
+      "/JAGKKY+txsya": true,
+      "/DZGKAF+CMR5": true,
+      "/TQTHRL+LMSans9-Regular": true,
+      "/YEUUOC+LMSans10-Regular": true
+    },
+    "links": 85,
+    "characters_outside_body": 0,
+    "missing_glyph_or_replacement_characters": false
+  },
+  "research_checks": "Not rerun for this disclosure-only edit.",
+  "visual_review": {
+    "reviewer": "Codex, AI-assisted inspection",
+    "status": "passed",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "method": "All 16 pages rendered with Poppler at 1200 pixels and inspected in ordered contact sheets; the disclosure page additionally inspected at full-page resolution.",
+    "observations": [
+      "Concise disclosure fits cleanly above the appendix.",
+      "No clipped text, overlapping elements, missing glyphs or detached equation numbers observed."
+    ]
+  }
+}
