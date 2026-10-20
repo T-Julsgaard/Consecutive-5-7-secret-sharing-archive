@@ -810,3 +810,63 @@ Bounds unchanged at 50/33 to 8/5; no endpoint nonattainment or infimum improveme
 Full checkpoint: notes/unrestricted_sprint_piece10.md. Standard-library exact
 checks; one small SciPy LP capped at 20 seconds. Stable manuscript preserved. Local
 commits only; stop after this focused piece, no push/publication.
+
+## Focused fourth-share compatibility piece 11: 20 October 2026
+
+Investigated Q: HW+HU+HV+HS<=2HUV under all local perfectness, completion,
+UT/VT independence and Markov requirements. No universal proof or counterexample.
+For linear sources the lift/intersection proof gives Q in full generality;
+this is a restricted theorem, not an unrestricted lower bound.
+
+Found actual W completions of the old elementary nonlinear cores: for m=4,
+W=S+(i xor k)+2*(j xor k) modulo four; for m=2,
+W=(i xor k xor S,j xor k). Every local access and private completion check
+passes on 128 and 32 source outcomes. Their product realizes 30 of 32 endpoint
+coordinates; W=34 and SW=67 instead of 42 and 75. Palette arguments prove
+every single-block completion has exactly two W bits; independent binary
+fiber enumeration finds exactly 112 possible size-eight classes and none
+of smaller size. The local J<=D target is false (m=4: D=0,J=1,r=0), but Q
+is not refuted. This does not give a seven-participant counterexample.
+
+Root derived a universal auxiliary-statistic error budget for interaction
+information. An exact eight-Shannon-term identity, checked by two independent
+coefficient representations including common conditioning, proves it. The old
+product has A=f(U) of secret entropy, S decoded by AT, and U independent of V
+given A. Privacy of TW forces A private to W, giving Q for ANY jointly coupled
+W. Hence H(W)<=35t for all t-fold old products, excluding the target 42t.
+No factorization of W is assumed; the exact maximum between 34 and 35 remains unresolved.
+
+Constructed an alternative Z4 core with U=(S-c-i*k,i), V=(S-c-(2+j)*k,j).
+All three-share entropy coordinates and core requirements remain identical.
+Its decoder rows are all distinct; the product's minimum deterministic
+U- or V-statistic decoding S with T has entropy 49 rather than 33. The same
+two-bit elementary W formula works. Thus automatic short-statistic extraction
+fails even under the local qualitative premises.
+
+The alternative source is nevertheless excluded by a different coupled-W
+argument. Exact PSD for its eight-by-eight adjacency plus a self-contained
+Lp convexity proof gives an L^(3/2)-to-L^2 contraction. Mixed-norm Minkowski
+tensorization and Gibbs variational entropy give the fixed-source inequality
+I(W;UV)>=I(W;U)/2+2I(W;V)/3 for ANY auxiliary W. Endpoint values9,8,8 violate
+it by 1/3 bit. Completion implies H(W)<=40t, excluding 42t in every tensor
+power. A separate palette proof bounds the number of W values by 2^(40t).
+Independent rational LDL and all 255 principal minors in BOTH orientations
+pass; source enumeration and norm/tensor/Gibbs arguments independently reviewed.
+This is not inferred from the spectral bound alone.
+
+All 17^5 overlapping/conditioned four-group substitutions on the LOCAL endpoint
+pass the Ingleton inner-cone test, with exact minimum 0. Thus all homogeneous
+universal four-variable inequalities and the specified known MEM families
+survive here. A bounded S3/S4 coset control has zero full instances and is
+vacuous for Q; a known F2^5 example checks the predicates. No larger search.
+
+Primary-source review credits standard hypercontractivity-ribbon and
+tensorization methods to existing literature, including Beigi--Gohari and
+Wang--Gohari. No new general inequality, historical-priority or human-review
+claim. The practical next target is a universal structural reason for a
+low-budget statistic or suitable ribbon under FULL cyclic conditions, or
+a nonlinear source evading both. Such a dichotomy has not been established.
+
+No global bound change or manuscript integration. Full checkpoint:
+notes/unrestricted_sprint_piece11.md. Standard-library exact checks, bounded
+local CPU, local commits only; stop after this focused piece, no push.

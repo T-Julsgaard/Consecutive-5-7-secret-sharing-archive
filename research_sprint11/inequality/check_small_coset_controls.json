@@ -1,0 +1,57 @@
+{
+  "verified": true,
+  "results": [
+    {
+      "group": "S3",
+      "group_order": 6,
+      "subgroup_count": 6,
+      "core_count": 23,
+      "completed_ordered_subgroup_tuples": 0,
+      "Q_equality_tuples": 0,
+      "Q_strict_satisfaction_tuples": 0,
+      "Q_violations": [],
+      "scope": "All ordered subgroup tuples in this group only; uniform left-coset source."
+    },
+    {
+      "group": "S4",
+      "group_order": 24,
+      "subgroup_count": 30,
+      "core_count": 667,
+      "completed_ordered_subgroup_tuples": 0,
+      "Q_equality_tuples": 0,
+      "Q_strict_satisfaction_tuples": 0,
+      "Q_violations": [],
+      "scope": "All ordered subgroup tuples in this group only; uniform left-coset source."
+    }
+  ],
+  "positive_control": {
+    "group": "F2^5",
+    "forms": {
+      "S": [
+        1
+      ],
+      "U": [
+        3,
+        8
+      ],
+      "V": [
+        7,
+        16
+      ],
+      "T": [
+        2,
+        4
+      ],
+      "W": [
+        13,
+        20
+      ]
+    },
+    "all_premises": true,
+    "Q_ratio_numerator": 4096,
+    "Q_ratio_denominator": 8192,
+    "note": "One known source only; no search over subgroups of F2^5."
+  },
+  "elapsed_seconds": 0.078,
+  "scope": "A negative result excludes only these two finite-group controls, not arbitrary coset sources, nonlinear distributions, or almost-entropic profiles."
+}

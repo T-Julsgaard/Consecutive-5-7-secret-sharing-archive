@@ -708,3 +708,41 @@ target, without excluding approaching schemes.
 
 Full results, limitations, verification and decision:
 `notes/unrestricted_sprint_piece10.md`. No manuscript integration or push.
+
+## 19. Fourth-share compatibility and tensor obstructions, piece 11
+
+20 October 2026. **The unrestricted bounds remain 50/33 to 8/5.**
+The proposed universal local inequality Q remains open. Two concrete nonlinear
+endpoint cores are now excluded even with arbitrarily coupled fourth shares.
+
+The old core has explicit valid W completions matching 30 of 32 endpoint
+coordinates: only W=34 instead of 42 and SW=67 instead of 75 differ. An exact
+eight-term Shannon identity proves a sufficient-statistic bound. The old
+source supplies the needed statistic, so EVERY coupled W has H(W)<=35,
+and every t-fold source has H(W)<=35t. The target needs 42t. This is not
+an unjustified sum of single-block maxima.
+
+A different nonlinear core has the same three-share entropy profile but
+requires a 49-bit deterministic decoder statistic instead of 33 bits, so
+the first proof's hypothesis is not automatic. It also has valid elementary
+W completions. A separate exact matrix/norm argument and tensorization give,
+for every auxiliary W attached to its fixed UV law,
+
+    I(W;UV) >= (1/2)I(W;U)+(2/3)I(W;V).
+
+The endpoint violates this by exactly 1/3 bit. With the completion equations
+it yields H(W)<=40 and H(W)<=40t for all tensors. Independent LDL and all-
+principal-minor certificates, separate source enumeration and analytical
+reviews verify the proof. Hypercontractivity-ribbon methods are prior work;
+the exact application is recorded without a historical novelty claim.
+
+These fixed-source results do not prove Q for all nonlinear schemes or
+exclude arbitrary schemes approaching 50/33. A local all-four-group audit
+also establishes a precise barrier to substituting more four-variable
+entropy inequalities. The next question is whether the full cyclic
+conditions force a sufficient statistic or a useful information-ribbon
+bound, or permit a source evading both. No exhaustive dichotomy is proved.
+
+Full proofs, scope, failed tests and reproduction:
+`notes/unrestricted_sprint_piece11.md`. Manuscript and stable branch unchanged;
+all changes local, no push.

@@ -463,3 +463,32 @@ directly; no historical novelty claim is made for its elementary primitive.
 It realizes only the exact S,U,V,T marginal, not W or a cyclic scheme.
 See notes/unrestricted_sprint_piece10.md. This focused source audit does not
 assert an exhaustive priority review or any stronger published frontier.
+
+## Eleventh focused piece: fourth-share information obstructions
+
+20 October 2026. Hypercontractivity ribbons, their information-theoretic
+characterizations and their tensorization are established methods. Consulted
+Beigi and Gohari, *On the Duality of Additivity and Tensorization*,
+[primary paper](https://arxiv.org/pdf/1502.00827), and Wang and Gohari,
+*Ribbons from Independence Structure: Hypercontractivity, Phi-Mutual
+Information, and Matrix Phi-Entropy*, arXiv:2601.18516v1 (26 January 2026),
+[primary text](https://arxiv.org/html/2601.18516v1). The latter's introduction
+defines the ribbon through inequalities for every auxiliary; Section 3 treats
+independence structures and Section 4 connections to Zhang--Yeung inequalities.
+No theorem from those papers is asserted to resolve cyclic (5,7). The exact
+eight-symbol matrix certificate, elementary norm proof and fixed-source
+completion obstruction are derived self-containedly in this research piece.
+
+Rechecked the prior four-variable inner-cone fact in Dougherty--Freiling--Zeger,
+[primary paper](https://arxiv.org/pdf/1104.3602), Section XI, and the specified
+five-variable MEM barrier in Csirmaz--Csirmaz,
+[primary paper](https://arxiv.org/pdf/2512.23316v2), Lemma 9. The new exact
+17^5 scan applies those existing facts to the LOCAL five-label 50/33 profile;
+it establishes no full five-variable realization.
+
+The sufficient-statistic inequality is explicitly a sum of eight Shannon
+terms, with no claim of novelty for the underlying inequality. Source-specific
+W bounds 35t and 40t are independently checked applications; neither is a
+new unrestricted lower bound or a claimed historical first. No stronger
+published cyclic frontier or exhaustive priority result is asserted from this
+focused audit. Full scopes: notes/unrestricted_sprint_piece11.md.

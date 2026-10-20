@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "profile_scope": "five labels U,V,T,W,S conditioned on E22",
+  "integer_scale": 33,
+  "elemental_shannon_rows": 85,
+  "ordered_normalized_scope": 1419857,
+  "symmetry_reduced_checks": 385270,
+  "minimum_scaled_ingleton": 0,
+  "minimum_witness": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "negative_examples": [],
+  "all_grouped_four_variable_conclusions_satisfied": true,
+  "elapsed_seconds": 0.203,
+  "scope": "Tests Ingleton as an inner-cone criterion, never as a universal entropy inequality. If minimum is nonnegative, every grouped/conditioned four-label profile is almost entropic; this does not establish a five-label almost-entropic realization."
+}
