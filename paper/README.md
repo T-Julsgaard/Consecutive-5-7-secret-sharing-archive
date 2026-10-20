@@ -1,5 +1,25 @@
 # Manuscript production
 
+## Consolidated revision, 20 October 2026
+
+The current paper has **32 pages**. It retains the title, original Sections
+1–13, five exact unrestricted optima, Appendices A–F, fonts and three vector
+figures. Section 14 and Appendix G add the finite weighted local description,
+stochastic tension reduction, corrected component equivalence and explicit
+completion-error/closure limits. Section 15 ranks future directions.
+
+[The research index](../CONSOLIDATED_RESEARCH.md) contains the complete ranked
+findings and unanswered questions; [the integration audit](../notes/consolidation_audit.md)
+records what was included or deferred and why. Packaging runs **61 commands**:
+the 18 existing principal checks and 43 selected exact consolidation checks
+listed in `consolidation_checks.json`. The production record distinguishes
+these reruns from historical checks. No numerical bound for (5,7) changed.
+
+Use the build and package commands below. The live page-count check follows
+the JSON source plan; final Poppler renders must also be visually reviewed.
+
+## Earlier production revisions (historical)
+
 The latest revision has 26 pages and five attained unrestricted optima.
 Section 13.4 adds c(5,8)=c(6,10)=7/4 using a standard ladder cover,
 with prior graph methodology credited to Csirmaz (2007). Appendix F

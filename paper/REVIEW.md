@@ -1,5 +1,28 @@
 # Manuscript review and production record
 
+## Consolidation revision, 20 October 2026
+
+The current manuscript has 32 explicitly planned pages. Original Sections
+1–13 and Appendices A–F retain their proof text, with only an introduction
+navigation addition. New Section 14 and Appendix G contain selected verified
+structural deductions, and Section 15 prioritizes the remaining questions.
+The title, abstract, figure design, typography and AI-use declaration remain.
+
+The review checks the exact finite uniform-secret scope of the weighted local
+model, the retained D costs in component conditioning, the stochastic-channel
+definition of the prior C^1 functional, and the separate completion/closure
+gap. The formal endpoint numbers are conditional averages, not a claim about
+every E=e. Open inequalities remain explicitly conjectural.
+
+The package runs 61 commands (18 existing, 43 consolidation selections), checks
+PDF structure and source hashes, and records command output in
+`production_checks.json`. All 32 pages are reviewed through Poppler contact
+sheets, with new content and the reference page at full resolution. The full
+editorial/source/verification record is in `../notes/consolidation_audit.md`.
+All verification remains AI-assisted; independent human review is outstanding.
+
+## Earlier production records (historical)
+
 ## Stronger three-extra-participant revision, 20 October 2026
 
 The current manuscript has 21 pages. Section 12 gives the 7/4 and 37/20

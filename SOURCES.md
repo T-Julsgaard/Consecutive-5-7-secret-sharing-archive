@@ -1,5 +1,23 @@
 # Literature audit
 
+## Consolidation scope audit, 20 October 2026
+
+Both handoffs are now reconciled in [the ranked research index](CONSOLIDATED_RESEARCH.md).
+The focused primary-source checks and their limits are recorded in
+[the consolidation audit](notes/consolidation_audit.md). In particular the new
+manuscript credits Banerjee–Griffith's stochastic C^1 definition (2015,
+Section II-D, equation (11)), Stinson's prior residual access structure
+(1992, Table 1, #12), and Kaced–Romashchenko's distinction between conditional
+entropic and almost-entropic validity (2013, Section V-A, Theorem 5).
+The latter does not decide this project's specific density question.
+
+The 2025 comparison source and the audited 2026 Csirmaz extension text were
+reopened. Earlier ladder/prism attribution is preserved; the new session's
+primary PDF retrieval had garbled text and failed web screenshot rendering,
+so the prior explicit visual audit remains the evidence for its precise
+claim/theorem references. No exhaustive novelty search or human review is
+claimed. The following entries retain their historical cutoff and status.
+
 ## Stronger three-extra-participant family, 20 October 2026
 
 Rechecked the [2025 primary source](https://link.springer.com/article/10.1007/s10623-025-01651-7)

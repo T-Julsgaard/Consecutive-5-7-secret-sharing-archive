@@ -1,5 +1,25 @@
 # Verified bounds for cyclic-consecutive c(5,7)
 
+## Current consolidated status: 20 October 2026
+
+The authoritative ranked inventory and research queue are now in
+[CONSOLIDATED_RESEARCH.md](CONSOLIDATED_RESEARCH.md), with the full
+[integration audit](notes/consolidation_audit.md). Both research handoffs and
+all fifteen sprint checkpoints are reconciled. The 32-page paper preserves
+the existing theorems and adds selected local structural results in Section 14
+and Appendix G, with future priorities in Section 15.
+
+The original unrestricted interval is still **[50/33,8/5]**; linear and the
+precisely defined finite homomorphic optimum is **8/5**. The five attained
+unrestricted optima are **c(5,8)=c(6,9)=c(6,10)=7/4** and
+**c(7,11)=c(8,13)=2**. The family bounds and comparison thresholds remain
+valid. Neither Q nor L3 nor the approximate-completion bridge is proved.
+
+The remainder records historical results and checkpoints; older statements
+about an unchanged paper or then-open exact cases describe their own dates.
+
+## Earlier report and supporting history
+
 **Further family improvement, 20 October 2026:**
 c(k,k+3)>=7/4 for every k>=5, and c(k,k+3)>=37/20 for every k>=7.
 Additionally c(9,12)>=89/48. These use only Shannon inequalities and a

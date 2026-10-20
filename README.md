@@ -1,5 +1,10 @@
 # Cyclic-consecutive secret sharing: verified 8/5 upper bound
 
+**Current research index:** [Consolidated findings and ranked open questions](CONSOLIDATED_RESEARCH.md).
+Both research streams are reconciled in the updated paper; the
+[integration audit](notes/consolidation_audit.md) records inclusion decisions,
+scope, verification and remaining proof gaps. The original (5,7) interval is unchanged.
+
 **Five exact unrestricted cases:** c(5,8)=c(6,9)=c(6,10)=7/4 and
 c(7,11)=c(8,13)=2. The latest path-and-square construction resolves
 (5,8) and (6,10), with a common nine-inequality lower proof. The graph
@@ -35,7 +40,7 @@ python family_bounds/check_embedding.py
 
 **[Read the illustrated paper](output/pdf/cyclic_secret_sharing_paper.pdf)**
 or **[download the reproducibility package](output/pdf/cyclic_secret_sharing_source.zip)**.
-The 26-page manuscript includes three vector figures, complete arguments and
+The 32-page manuscript includes three vector figures, complete arguments and
 an AI assistance disclosure. [Editable text](paper/manuscript.md),
 [production instructions](paper/README.md), matrices and exact certificates
 are included in this repository.

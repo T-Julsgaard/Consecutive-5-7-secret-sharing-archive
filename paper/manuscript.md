@@ -25,7 +25,7 @@ Herranz and Sáez [1] report 3/2 ≤ c(5,7) ≤ 13/8. We improve both bounds: an
 
 <b>Theorem 2.</b> Every finite perfect scheme has maximum entropy ratio at least 50/33. Consequently 50/33 ≤ c(5,7) ≤ 8/5 and c(5,7)&gt;3/2. The lower bound is uniform over all finite alphabets and includes nonlinear schemes.
 
-Section 11 extends 50/33 to all c(k,k+2) with k≥5. Section 12 proves stronger three-extra-participant bounds and determines their line-versus-circle threshold. Section 13 establishes the unrestricted optima c(5,8)=c(6,9)=c(6,10)=7/4 and c(7,11)=c(8,13)=2 by matching direct entropy certificates with explicit linear constructions.
+Section 11 extends 50/33 to all c(k,k+2) with k≥5. Section 12 proves stronger three-extra-participant bounds and determines their line-versus-circle threshold. Section 13 establishes the unrestricted optima c(5,8)=c(6,9)=c(6,10)=7/4 and c(7,11)=c(8,13)=2 by matching direct entropy certificates with explicit linear constructions. Section 14 and Appendix G consolidate finite local structural reductions, including their independence and completion costs; Section 15 prioritizes the remaining questions.
 
 
 ## 2 Definitions, prior results and proof strategy
@@ -458,6 +458,50 @@ The original-rule upper bound stops at j=4. Its graph-duality hypothesis becomes
 The constructor family_bounds/ladder_cover.py regenerates constructions/cyclic_5_8_7_4.json and cyclic_6_10_7_4.json, compares them to saved matrices, and verifies all 2,560 coalitions of the two graph schemes and two original schemes. It also checks 49 graph cover sizes and rejects two invalid cyclic boundary extrapolations.
 
 
+## 14 Nonlinear local structure and the remaining gap
+
+The preceding theorems settle five unrestricted cases while leaving the original (5,7) interval unchanged. We now isolate the most reusable structural deductions for that open case. These are proved reductions and necessary conditions, not a stronger numerical lower bound. Narrow exclusions and unsuccessful searches remain in the supplementary research notes.
+
+
+### 14.1 A finite local model with explicit probability weights
+
+Write E=(X<sub>1</sub>,X<sub>2</sub>,X<sub>4</sub>), U=X<sub>0</sub>, V=X<sub>5</sub>, T=X<sub>3</sub> and W=X<sub>6</sub>. At the hypothetical 50/33 face, conditioning on E leaves the four-participant access structure with minimal authorized sets UT, VT, UVW and maximal private pairs UV, UW, VW, TW. The access structure itself is prior [10]; its additional endpoint restrictions are essential here.
+
+The exact equality constraints force a unique dihedrally averaged original profile. In units H(S)/33, its conditional data are
+
+H(S)=33; H(U|E)=H(V|E)=H(T|E)=50; H(W|E)=42;<br/>H(UT|E)=H(VT|E)=100;<br/>H(UV|E)=H(UW|E)=H(VW|E)=H(TW|E)=84.
+
+Every residual triple and the full residual tuple have conditional entropy 117. Each private pair with S completes the local source, and I(U;T|E)=I(V;T|E)=I(U;V|S,T,E)=0. For a balanced finite endpoint these zero defects hold at each positive E=e. The numerical conditional entropies are averages over E; in particular H(W|E=e) need not equal 42 units at every e.
+
+<b>Proposition 12 (weighted finite description).</b> For a uniform m-valued secret, perfect local access, exact private-pair completion and the three displayed independence conditions are equivalent to balanced decoder rectangles and compatible fourth-share labels with the weight balances of Appendix G.1. The positive share marginals may be nonuniform.
+
+Thus the finite problem is the simultaneous design of rectangles and W fibers, not just a degree sequence or a feasible entropy table. A local law satisfying these premises need not extend consistently to all seven participants. Nor is this support description automatically a characterization of almost-entropic limits or of schemes away from the endpoint.
+
+
+### 14.2 A robust correlation reduction
+
+For finite local variables, initially suppress E and put
+
+Δ=I(U;V)-I(U;V|W),<br/>L=I(U;W|V)+I(V;W|U),<br/>G=I(U;T)+I(U;V|S,T)+I(S;W|T).
+
+Let C<sup>1</sup>(U;V) be the prior quantity of Banerjee and Griffith [9, equation (11)]: the minimum of I(A;V|U)+I(A;U|V)+I(U;V|A) over stochastic channels from UV. Then
+
+Δ ≤ C<sup>1</sup>(U;V)+G.
+
+Generate A independently of STW given UV. A seven-term Shannon identity bounds I(A;W) by I(A;V|U)+I(A;U|V)+G; the interaction-information decomposition and minimization give the displayed inequality. Appendix G.3 supplies the identity. Conditioning on E is valid with a channel that may depend on E.
+
+Consequently balanced sequences whose normalized profiles approach the forced endpoint need liminf C<sup>1</sup>(U;V|E)/H(S)≥7/33. For unsymmetrized original schemes one averages the fourteen context inequalities, rather than assigning the averaged face to every named context. This conclusion uses no continuity assumption on C<sup>1</sup> as alphabets grow. No upper estimate contradicting it has been proved.
+
+The tempting intermediate estimate C<sup>1</sup>≤3L is false under all the local premises: an actual quaternary completion has L=Δ=0 but connected UV support with I(U;V)=1 bit and C<sup>1</sup>&gt;0. This refutes that intermediate estimate, not the open target Δ≤3L. Actual F17/F101 source controls also show that the generic leakage coefficient one cannot be decreased.
+
+
+### 14.3 A valid component reduction and a separate closure requirement
+
+<b>Proposition 13.</b> Consider finite uniform-secret perfect local laws with exact completion from S and each maximal private pair, retaining D=I(U;T)+I(V;T)+I(U;V|S,T) as a possible nonzero defect. For every a≥0, validity of Δ≤aL+(2a+1)D for all weighted laws in this class is equivalent to validity for its uniform connected laws. The equivalence is proved; validity of the proposed inequality for arbitrary nonlinear laws is open.
+
+Appendix G.2 gives the nonnegative component-transfer correction. Conditioning on a component can destroy all three independence premises, so their costs cannot be omitted. Appendix G.3 retains completion errors explicitly. Even a proof of the finite exact-completion inequality would require a further repair/density theorem or a bound controlling normalized completion errors before it improved the unrestricted infimum. A strict improvement above 50/33 would still not establish the value 8/5.
+
+
 ## Appendix A. Exact certificates and reproduction
 
 For clarity, the finite-dimensional certificate format is specified here. After applying (9), let x have one coordinate for each nonempty participant set. Every source constraint is written A<sub>k</sub>x≤b<sub>k</sub>. Sources are H(Y<sub>i</sub> | remaining variables)≥0, I(Y<sub>i</sub>;Y<sub>j</sub> | Y<sub>K</sub>)≥0 on the eight variables S,X<sub>0</sub>,...,X<sub>6</sub>, and the seven caps H(X<sub>i</sub>)≤3/2. Nonnegative entropy coordinates are included.
@@ -651,13 +695,73 @@ Authorization follows by consecutive runs. In rows 6,7, B contains [2,n−2], of
 Run python family_bounds/check_ladder_identity.py. It reconstructs the rational identity using literal authorization and dihedral orbits, checks 28 template parameters, rejects four coefficient mutations, and verifies 32,788 elemental rows of the supplementary full witnesses. The all-size proof is Table 7 and its set identities, not the finite parameter scan.
 
 
-## 14 Discussion and conclusion
+## Appendix G. Finite local laws and robust reductions
+
+
+### G.1 Decoder rectangles: proof of Proposition 12
+
+Assume the finite local premises of Section 14.1, suppress E, and discard zero-probability symbols. Let p<sub>U</sub>, p<sub>V</sub>, p<sub>T</sub> be positive marginal laws. UT and VT recovery give decoders f<sub>t</sub>(u) and g<sub>t</sub>(v). Their domains are full Cartesian products by UT and VT independence. Write A(s,t)={u:f<sub>t</sub>(u)=s} and B(s,t)={v:g<sub>t</sub>(v)=s}. Privacy of T requires, for each s,t,
+
+Σ<sub>u ∈ A(s,t)</sub> p<sub>U</sub>(u)=1/m,<br/>Σ<sub>v ∈ B(s,t)</sub> p<sub>V</sub>(v)=1/m.
+
+Conditional UV independence given ST now determines the core law:
+
+P(s,u,v,t)=m p<sub>U</sub>(u)p<sub>V</sub>(v)p<sub>T</sub>(t)<br/>when f<sub>t</sub>(u)=g<sub>t</sub>(v)=s, and zero otherwise.
+
+For each s the rectangles f<sub>t</sub><sup>-1</sup>(s) × g<sub>t</sub><sup>-1</sup>(s) are disjoint as t varies, because SUV determines the source. UV privacy says that every positive UV edge occurs for every secret, in one rectangle t<sub>s</sub>, and p<sub>T</sub>(t<sub>s</sub>) is independent of s. These conditions are both necessary and sufficient for the three-share core.
+
+W is a deterministic label on each positive core row. Above any fixed UV edge the labels for distinct secrets must differ, so UVW recovers S. For a positive pair (u,w), require exactly one compatible (v<sub>s</sub>,t<sub>s</sub>) for every secret and require p<sub>V</sub>(v<sub>s</sub>)p<sub>T</sub>(t<sub>s</sub>) to be independent of s. For (v,w), use unique (u<sub>s</sub>,t<sub>s</sub>) with constant p<sub>U</sub>(u<sub>s</sub>)p<sub>T</sub>(t<sub>s</sub>); for (t,w), use unique (u<sub>s</sub>,v<sub>s</sub>) with constant p<sub>U</sub>(u<sub>s</sub>)p<sub>V</sub>(v<sub>s</sub>).
+
+Necessity follows from privacy and unique completion on each pair fiber. Conversely the unique-row balances give UW, VW and TW privacy and completion; UV privacy/completion holds by the rectangle conditions, while UT, VT and UVW supply all authorized decoders. Hence every stated local premise follows. This proves Proposition 12 without assuming uniform share marginals or group structure.
+
+At finite alphabet-endpoint attainment the known support rigidity gives m=b<sup>33</sup>, q=b<sup>50</sup> U/V/T symbols and rectangles of side b<sup>17</sup>. The common UV graph has b<sup>84</sup> edges and degree b<sup>34</sup>. These consistent necessary counts do not construct its W labels. The exact characterization and separate uniform/nonuniform probability checks are in notes/sprint13_rectangle_normal_form.md and its review.
+
+
+### G.2 Component costs: proof of Proposition 13
+
+Use the class in Proposition 13, without assuming D=0. On positive full source rows join any two rows sharing one of UV,UW,VW,TW, and let Z be the connected-component label. A private-pair value has one completing row for each secret, with equal probability. Equal weights propagate along edges, giving a uniform conditional law on each component. Z is determined by every private pair and is independent of S. Conditioning preserves uniform S, access and exact completion.
+
+It need not preserve D=0. For example let S,c,k,i,j be independent uniform bits, U=(S xor c,i), V=(S xor c xor k,j), T=(c,k), and W=(i xor j,S xor k xor i). All original local premises hold, but Z=i xor j and I(U;V|S,T,Z)=1 bit. Two further choices of W in the accompanying tables separately create I(U;T|Z)=1 or I(V;T|Z)=1. The independent product creates all three defects.
+
+Write F<sub>a</sub>=aL+(2a+1)D-Δ. Privacy and exact completion give equal entropy p for the four private pairs and H(SUVTW)=p+H(S). Every residual triple determines the full source. Direct entropy expansion therefore gives
+
+F<sub>a</sub>=aH(U)+aH(V)+(2a+1)H(T)+H(T|W)<br/>-(6a+3)H(S).
+
+The same expansion holds in each component. Since S is independent of Z and Z is determined by TW, subtracting conditional from unconditional entropies yields the exact identity
+
+F<sub>a</sub>(P)-Σ<sub>z</sub>P(z)F<sub>a</sub>(P|Z=z)<br/>=aI(Z;U)+aI(Z;V)+(2a+1)I(Z;T)+H(Z|W) ≥ 0.
+
+If F<sub>a</sub>≥0 is proved on every uniform connected component, averaging proves it for arbitrary weights. The reverse implication is inclusion. This proves the reduction, without asserting the sign of F<sub>a</sub>. Uniformity is of full rows, not necessarily any single share alphabet.
+
+At a=0 the proposed inequality is Δ≤D, equivalent in this class to H(T)+H(T|W)≥3H(S). At a=3 it is Δ≤3L+7D, equivalent to 3H(U)+3H(V)+7H(T)+H(T|W)≥21H(S). At D=0 they imply the respective open targets Q: Δ≤0 and L3: Δ≤3L. The formal endpoint has Δ=7,L=2 in units H(S)=33, so their slacks are -7 and -1. These values motivate the questions but do not prove either inequality. Exact controls and independent identities are under research_sprint15/.
+
+
+### G.3 Completion errors, the stochastic identity and scope
+
+For an arbitrary finite perfect local law, set Y=(S,U,V,T,W), ε<sub>AB</sub>=H(Y|S,A,B) for private pairs, and ε<sub>ABC</sub>=H(Y|A,B,C) for authorized triples. Define J<sub>a</sub> as the weighted entropy expression for F<sub>a</sub> in G.2. Without assuming completion or independence, exact expansion gives
+
+F<sub>a</sub>-J<sub>a</sub>=-(2a+1)ε<sub>UV</sub>-(a+1)(ε<sub>UW</sub>+ε<sub>VW</sub>)<br/>+(2a+1)(ε<sub>UVW</sub>+ε<sub>UVT</sub>)+ε<sub>TW</sub>.
+
+For independent uniform bits S,R,A,B, take U=(R,A), V=(R,B), T=S xor R, W=S xor R xor A xor B. Access and the three independence premises hold; only ε<sub>TW</sub>=1 is nonzero. Then Δ=L=D=0 but J<sub>a</sub>=-1 for every a. Omitting completion from the weighted formulation would therefore be false. This control does not refute Q or L3.
+
+A proved linear inequality on exact-completion finite laws extends to their normalized entropy closure. It need not extend to every almost-entropic point satisfying the limiting zero constraints. Approaching cyclic schemes may have only vanishing normalized completion errors. No appropriate repair/density result is proved; [3, Section V-A, Theorem 5] illustrates why conditional validity and almost-entropic validity require separate arguments, without deciding this particular density question.
+
+For the stochastic reduction in Section 14.2 let e<sub>I</sub>=I(A;V|U)+I(A;U|V), with A generated independently of STW given UV. The exact Shannon identity is
+
+e<sub>I</sub>+G-I(A;W)=I(U;T|A)+I(A;S|U,T)<br/>+I(A;S,T|V)+I(U;V|A,S,T)+I(A;T|W)<br/>+I(S;W|A,T)+I(A;U,V|S,T,W).
+
+All terms are nonnegative. The interaction-information identity, with I(A;W|UV)=0, gives Δ≤e<sub>I</sub>+I(U;V|A)+G; minimize over channels. This proves the application of the prior C<sup>1</sup> functional [9], not a new definition. Exact coefficient checks and the actual counterexample to C<sup>1</sup>≤3L accompany the proof.
+
+A complementary full-cyclic stability bridge bounds I(X;Z)+(18/7)Σ<sub>i</sub>I(X<sub>i</sub>;Z)+21I(S;Z) by 57δ+(620/11)η, where X is all shares, δ is the average entropy excess above (50/33)H(S), and η=max<sub>B private maximal</sub>H(Z|X<sub>B</sub>). Its full proof is supplementary (notes/sprint7_entropy_bridge.md). It needs a macroscopic approximately common label to yield a new bound; no such extraction theorem is established.
+
+
+## 15 Discussion and future research
 
 The fourteen-atom construction closes the linear problem at 8/5; the direct CI certificate extends this optimum to finite homomorphic schemes. The uniform lower bound 50/33 includes every nonlinear perfect scheme and excludes approaching the former 3/2 endpoint. The unrestricted optimum is still undetermined. The six-participant obstruction extends the uniform lower bound to all c(k,k+2) with k≥5 and proves a strict line-versus-circle separation throughout that family. The stronger Shannon bounds determine the direction of the line-versus-circle comparison for every k≥3 in the three-extra-participant family, with the switch at k=5. Five additional cyclic optima are now determined: c(5,8)=c(6,9)=c(6,10)=7/4 and c(7,11)=c(8,13)=2. The two ladder-related cases share the nine-inequality proof of Appendix F. These use direct Shannon lower certificates and matching linear constructions; they do not close the original (5,7) gap.
 
-The remaining question is whether the interval [50/33,8/5] can be closed. A nonlinear construction below 8/5 would disprove universal optimality of the linear scheme. A stronger closure-valid entropy argument might instead raise the lower bound. Relaxation witnesses, failed finite searches and linear rank inequalities alone cannot decide this question.
+The central question remains whether unrestricted c(5,7)=8/5 or a genuinely nonlinear construction improves it. Section 14 and Appendix G turn possible proof routes into precise finite and robust questions. The weighted local characterization, tension reduction and component equivalence are valid supporting results, but neither Q nor L3 is proved. Finite exact-completion results alone leave the separate normalized-closure issue.
 
-The bound 50/33 is a certified consequence of a specific extension relaxation, not a construction at that ratio. Its exact attainment in the relaxation provides no evidence that a corresponding perfect scheme exists. Further historical scrutiny and independent human mathematical review remain appropriate before submission.
+The bound 50/33 is a consequence of a specific extension relaxation, not an actual scheme at that ratio. Sprints 1–15 produced no numerical improvement. Exact feasible points limit their declared entropy tests; rejecting one with a non-Shannon inequality does not reject the whole face. The ranked research index and integration audit accompanying this manuscript preserve the wider evidence, counterexamples and search boundaries. Historical priority and human specialist review remain open.
 
 
 ### Data and code availability
@@ -668,6 +772,19 @@ The accompanying private GitHub repository and source archive contain the manusc
 ### AI assistance and manuscript status
 
 This work involved substantial assistance from OpenAI Codex in mathematical exploration, literature searches, construction design, proof development, code, exact certificate extraction, manuscript drafting, figure design and document production. The assistance extended beyond language editing. Checks described as independent refer to separately implemented algorithms and separate derivations, including AI-assisted reviews; they do not constitute independent human peer review. Thomas Julsgaard is the named author. This is a manuscript for author review, not a peer-reviewed or submitted article. Author review of the mathematics, references, final wording and any journal-specific AI declaration remains necessary before submission.
+
+
+### 15.1 Priorities for further research
+
+<b>First: the original optimum.</b> Determine whether nonlinear perfect schemes can beat 8/5, or prove a universal matching lower bound. The five exact cases demonstrate equality of linear and unrestricted optima in other parameters, but imply no such equality for (5,7).
+
+<b>Second: a local inequality with an infimum bridge.</b> Prove or refute Q: Δ≤0 or the weaker L3: Δ≤3L under the full local premises. The robust target Δ≤3L+7D+KΣ<sub>AB</sub>ε<sub>AB</sub>, with a finite source-independent K, is one possible route; it is conjectural. Alternatively establish a direct almost-entropic inequality or the needed completion-repair/density property. A finite exact-completion theorem alone is insufficient, and excluding 50/33 would still not determine 8/5.
+
+<b>Third: joint nonlinear designs.</b> Design decoder rectangles and fourth-share fibers together, allowing nonuniform and nonhomomorphic laws, then prove compatibility across all seven participant positions. The two excluded tensor cores, 72-row fixed support, affine four-secret target and anchored permutation decoder do not exhaust general nonlinear schemes. A successful local law would still need a global extension.
+
+<b>Fourth: further cyclic families.</b> Determine c(7,10), c(8,11), c(9,12), and matching bounds or asymptotics for c(k,k+3). Explain structurally when linear constructions are universally optimal. Hypergraph constructions must handle the additional authorized dual triples that invalidate graph-only extrapolation at (7,12) and (9,15). Circle-versus-line comparisons for j≥4 remain a broader question.
+
+<b>Further tools and verification.</b> Seek privacy-sensitive estimates that combine the valid tension reduction with additional cyclic numerical information; the cap C<sup>1</sup>≤3L is unavailable. A new obstruction or extension must add relations absent from the exactly feasible tested systems. Simplifying the remaining long certificates, formal verification, and reducing field size, secret dimensions or randomness are useful secondary goals. Wider primary-source scrutiny is needed before asserting historical novelty.
 
 
 ## References
@@ -687,3 +804,7 @@ This work involved substantial assistance from OpenAI Codex in mathematical expl
 [7] Hammer D, Romashchenko A, Shen A, Vereshchagin N. Inequalities for Shannon Entropy and Kolmogorov Complexity. <i>Journal of Computer and System Sciences.</i> 2000;60:442-464. <link href="https://doi.org/10.1006/jcss.1999.1677" color="#275E79">doi:10.1006/jcss.1999.1677</link>. Theorems 2 and 5; <link href="https://www.lirmm.fr/~ashen/mathtext/inequal/final.pdf" color="#275E79">author-hosted text</link>.
 
 [8] Csirmaz L. Secret sharing on the infinite ladder. <i>Cryptology ePrint Archive.</i> Report 2007/355. <link href="https://www.renyi.hu/~csirmaz/tatra/ladder.pdf" color="#275E79">Author-hosted text</link>. Claim 2.1 gives the prior ladder construction; Theorem 2.3 gives the pentagonal-prism lower bound used for attribution in Section 13.4.
+
+[9] Banerjee PK, Griffith V. Synergy, Redundancy and Common Information. <link href="https://arxiv.org/abs/1509.03706" color="#275E79">arXiv:1509.03706v1</link>, 2015. Section II-D, equation (11) and Remark 2 define the prior stochastic C<sup>1</sup> functional and discuss saturable sources.
+
+[10] Stinson DR. An Explication of Secret Sharing Schemes. <i>Designs, Codes and Cryptography.</i> 1992;2:357-390. <link href="https://www.terpconnect.umd.edu/~abarg/626/Stinson%20Secret%20Sharing%2092.pdf" color="#275E79">Primary text</link>. Table 1, structure #12; its ordinary optimum does not determine the extra local endpoint restrictions here.

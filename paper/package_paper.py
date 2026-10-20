@@ -18,7 +18,7 @@ def main():
         outside += [(i+1,c['text']) for c in p.chars if c['x0']<107 or c['x1']>505 or c['top']<60 or c['bottom']>762]
     assert not outside,outside
     joined='\n'.join(texts)
-    for s in ('Figure 1.','Figure 2.','Figure 3.','Table 1.','Table 2.','Table 3.','Table 4.','Table 5.','Table 6.','Table 7.','Theorem 1.','Theorem 2.','Theorem 7.','Theorem 9.','Theorem 10.','Appendix C.','Appendix D.','Appendix E.','Appendix F.','Lemma 11.','AI assistance and manuscript status','References'):
+    for s in ('Figure 1.','Figure 2.','Figure 3.','Table 1.','Table 2.','Table 3.','Table 4.','Table 5.','Table 6.','Table 7.','Theorem 1.','Theorem 2.','Theorem 7.','Theorem 9.','Theorem 10.','Appendix C.','Appendix D.','Appendix E.','Appendix F.','Appendix G.','Lemma 11.','Proposition 12','Proposition 13','AI assistance and manuscript status','References'):
         assert s in joined,s
     assert 'do not constitute independent human peer review' in ' '.join(joined.split())
     reader=PdfReader(PDF);fonts={};links=0
@@ -49,19 +49,23 @@ def main():
         ['endpoint_round3/check_dm.py','higher_entropy_round3/dm_single_farkas.json'],
         ['verify_scheme.py','constructions/cyclic_5_7_8_5.json'],
         ['-m','unittest','discover','-s','tests','-v']]
+    proofchecks.extend(json.loads((HERE/'consolidation_checks.json').read_text(encoding='utf-8')))
     import sys
     logs=[]
     for args in proofchecks:
+        print('Checking: '+' '.join(args),flush=True)
         result=subprocess.run([sys.executable]+args,cwd=ROOT,text=True,encoding='utf-8',capture_output=True,check=True)
         logs.append({'command':'python '+' '.join(args),'exit_code':result.returncode,'output':result.stdout+result.stderr})
     audit={'pages':expected_pages,'page_size':'US Letter','body_font':'Times New Roman 10 pt','math_symbol_fallback':'Cambria Math, five glyphs absent from Times New Roman',
         'embedded_fonts':fonts,'external_reference_links':links,'missing_glyph_or_replacement_characters':False,'characters_outside_body_column':0,
-        'visual_review':'All twenty-six rendered pages reviewed; the five unrestricted optima and common nine-inequality proof, construction proof, direct Shannon certificate appendix, comparison table, earlier family results, three vector figures and revised title/abstract/reference/disclosure layouts inspected. No clipping or overlaps observed.',
-        'proof_checks':logs,'research_base_commit':'0da79f5'}
+        'visual_review':'All 32 Poppler-rendered pages reviewed in contact sheets. New local-structure pages, Appendix G, future priorities, discussion and the reference page also inspected at full resolution. Existing typography and three vector figures retained; no clipping or overlaps observed.',
+        'proof_checks':logs,'research_base_commit':'ddeada1',
+        'verification_scope':'18 existing principal checks plus 43 selected exact consolidation checks spanning all 15 sprints. Historical checkpoint notes retain additional checks not rerun here. No numerical discovery or new optimum is claimed.'}
     (HERE/'production_checks.json').write_text(json.dumps(audit,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
     tracked=subprocess.check_output(['git','ls-files'],cwd=ROOT,text=True).splitlines()
     files={ROOT/p for p in tracked if (ROOT/p).is_file() and not p.startswith('output/')}
     files.update(p for p in HERE.rglob('*') if p.is_file() and '__pycache__' not in p.parts)
+    files.update(ROOT/p for p in ('CONSOLIDATED_RESEARCH.md','notes/consolidation_audit.md'))
     files.add(PDF)
     files={p for p in files if p.name!='MANIFEST.json'}
     manifest={'research_base_commit':audit['research_base_commit'],'files':{p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(files)}}

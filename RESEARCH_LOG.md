@@ -1092,3 +1092,25 @@ valid repair theorem; another finite endpoint support exclusion alone
 would not resolve the infimum. All six exact checks pass. Bounds unchanged,
 paper/output match stable 8871149, local commits only. Full checkpoint:
 notes/unrestricted_sprint_piece15.md. Stop after this focused piece.
+
+## Consolidation of both research streams: 20 October 2026
+
+Reconciled the two handoffs with clean baseline ddeada1 and manuscript 68b0fd1;
+did not revert to stable 8871149. Created CONSOLIDATED_RESEARCH.md with ranked
+findings, ranked unanswered questions, full sprint coverage, evidence links,
+superseded statements and maintenance guidance. The integration table and
+source/verification audit are in notes/consolidation_audit.md.
+
+Preserved the existing title, abstract, Sections 1–13, Appendices A–F, figures
+and AI declaration. Added Section 14 and Appendix G for finite weighted local
+laws, the stochastic tension reduction, corrected component equivalence and
+completion-error identities; Section 15 sets future priorities. The PDF is
+32 pages. None of the numerical theorem statements changed: unrestricted
+c(5,7) remains [50/33,8/5], and the five exact other cases remain attained.
+
+The packaging workflow now includes 43 selected exact sprint checks in
+addition to the 18 principal commands. All 61 passed in the first run;
+concurrent documentation edits were caught by the archive hash check, so the
+final archive is assembled again after source edits settle. General proof
+premises and exact-completion closure gaps remain explicit. All verification
+is AI-assisted. No publication, submission, push or external contact.
