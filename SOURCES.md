@@ -553,3 +553,23 @@ exhaustive priority claim is made for these structural observations. The
 same source-coding/conditional-extension literature credited in earlier
 pieces underlies the stationary-source control; no extra unproved
 availability theorem is used. Full scope: notes/unrestricted_sprint_piece13.md.
+
+## Fourteenth focused piece: exact local labeling designs
+
+20 October 2026. The new core and impossibility certificates are given by
+explicit finite tables and independently implemented exact checks. Their
+proofs use conditional probability, perfect matching constraints and
+elementary Latin-square completion; no new external theorem is assumed.
+The two small conditional-fiber types are not presented as historically new
+combinatorial designs or as a new entropy inequality. No exhaustive priority
+claim is made. The cyclic-development test has only its stated finite scope.
+
+A focused search for a ready-made weighted four-participant entropy-region
+result did not supply a theorem applicable to the full extra local premises.
+The previously consulted Stinson, *An Explication of Secret Sharing Schemes*
+(1992), [primary paper](https://www.terpconnect.umd.edu/~abarg/626/Stinson%20Secret%20Sharing%2092.pdf),
+determines the ordinary maximum-share optimum of four-participant access
+structures. That statement does not classify the extra decoder rectangles,
+private completions and conditional independences used here. The broader
+normal-form and source-functional attributions remain those in pieces 12--13.
+No new published frontier or universal lower bound is claimed from this piece.

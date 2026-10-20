@@ -1,8 +1,8 @@
 # Verified bounds for cyclic-consecutive c(5,7)
 
-Latest research checkpoint: focused piece 13, 20 October 2026,
-notes/unrestricted_sprint_piece13.md. A robust necessary correlation condition
-and decoder privacy obstructions are verified; the main bounds are unchanged.
+Latest research checkpoint: focused piece 14, 20 October 2026,
+notes/unrestricted_sprint_piece14.md. A new actual three-share source has
+an exact fourth-share obstruction; the main bounds are unchanged.
 
 **The unrestricted bounds are now 50/33 <= c(5,7) <= 8/5.**
 The new universal lower bound is approximately 1.5151515 and improves 3/2
@@ -825,3 +825,37 @@ nonuniform controls. It is not a global or almost-entropic classification.
 The next decisive object is a new compatible labeling or a new inequality
 using that compatibility, beyond the excluded mechanisms. Full scope and
 reproduction: `notes/unrestricted_sprint_piece13.md`. Stable paper unchanged.
+
+## Focused piece 14: actual nonlinear labelings and joint compatibility
+
+20 October 2026. Constructed one new 72-row three-share source with three
+secrets, six U/V/T symbols and UV graph K6,6 minus a twelve-cycle. Every
+three-share probability, decoder and independence condition is verified.
+This core is outside the two earlier supports; it is not a full local or
+cyclic scheme. A successful six-label completion would have refuted Q.
+
+Instead, two independently implemented exhaustive fiber checks show no W
+completion exists. Across ALL palette sizes 1--6, just 297 compatible matching
+triples remain, and every one repeats a UV pair across secrets. The
+infeasibility already holds at the support level, so any strictly positive
+reweighting of the same 72 rows also fails. Dropping rows, different cores
+and coupled tensor copies are not excluded.
+
+Independent classifications also identify two types among 48 normalized
+three-secret/four-symbol conditional fibers: 12 extend to four secrets,
+36 do not. Both types were allowed in the completion test. This is a small
+finite design classification, not a global bound or a claimed historical first.
+
+A reverse construction test develops W fibers and decoder rectangles jointly
+under one C6 coordinate/C3 secret shift rule. All 720 pattern/palette choices
+and 3,888 filtered joins fail ST Cartesian compatibility, with a uniform-law
+Markov defect of at least 1/3 bit. Repeated SUV observations with different
+W labels also violate completion, a conflict that positive reweighting
+cannot fix. This excludes only that specific development mechanism.
+No larger core search was launched.
+
+No new bound, full scheme or resolution of Q/L3. The paper is unchanged.
+Full certificates, limitations and reproduction:
+`notes/unrestricted_sprint_piece14.md`. Future work needs a genuine joint
+compatibility mechanism; more variations of the same failed source are not
+a justified route to the unrestricted optimum.
