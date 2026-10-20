@@ -1,0 +1,12 @@
+{
+  "algorithm": "sha256",
+  "scope": "Unmodified user-supplied external AI review script bundle, received 20 October 2026",
+  "files": {
+    "README.txt": "5b956bc0b4216fca1e38c29b17f7f03a83a08df0d9086bd2cbf117b921e9a4cc",
+    "verify_85.py": "2abc063bf5a7e6946c5006d2b52e8dc1623f822567650df37b42ff50b2ad3dca",
+    "verify_covers.py": "320bb9870cfa71634fb5a78bc78ebc324c79853187f0377c904915521331f912",
+    "verify_entropy.py": "3baed541dad40766a8ca91dfb08fe6279f85870463567204627a3a3d909c0e9f",
+    "verify_lp.py": "b1731d18fd60650c4ac9c5194a13c878ffd6014028cc8036c347bec6b2f47f22",
+    "verify_lp2.py": "da60888d6301f4a8c018f2b723c57dda6aeeaf510093cd8df59c783dbb1e483c"
+  }
+}
