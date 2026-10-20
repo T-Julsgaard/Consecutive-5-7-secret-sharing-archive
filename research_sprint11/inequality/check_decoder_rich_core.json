@@ -1,0 +1,103 @@
+{
+  "verified": true,
+  "blocks": [
+    {
+      "m": 4,
+      "variant": true,
+      "outcomes": 128,
+      "profile_bits": {
+        "0": 0,
+        "1": 2,
+        "2": 3,
+        "3": 5,
+        "4": 3,
+        "5": 5,
+        "6": 5,
+        "7": 7,
+        "8": 3,
+        "9": 5,
+        "10": 6,
+        "11": 6,
+        "12": 6,
+        "13": 6,
+        "14": 7,
+        "15": 7
+      },
+      "decoder_statistics": {
+        "U": {
+          "class_count": 8,
+          "entropy_bits": 3
+        },
+        "V": {
+          "class_count": 8,
+          "entropy_bits": 3
+        }
+      },
+      "UV_support_connected": true,
+      "scope": "Actual three-share core only. No W is constructed."
+    },
+    {
+      "m": 2,
+      "variant": false,
+      "outcomes": 32,
+      "profile_bits": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 2,
+        "5": 3,
+        "6": 4,
+        "7": 5,
+        "8": 2,
+        "9": 3,
+        "10": 4,
+        "11": 4,
+        "12": 4,
+        "13": 4,
+        "14": 5,
+        "15": 5
+      },
+      "decoder_statistics": {
+        "U": {
+          "class_count": 2,
+          "entropy_bits": 1
+        },
+        "V": {
+          "class_count": 2,
+          "entropy_bits": 1
+        }
+      },
+      "UV_support_connected": true,
+      "scope": "Actual three-share core only. No W is constructed."
+    }
+  ],
+  "tensor_multiplicities": [
+    16,
+    1
+  ],
+  "tensor_profile_bits": {
+    "0": 0,
+    "1": 33,
+    "2": 50,
+    "3": 83,
+    "4": 50,
+    "5": 83,
+    "6": 84,
+    "7": 117,
+    "8": 50,
+    "9": 83,
+    "10": 100,
+    "11": 100,
+    "12": 100,
+    "13": 100,
+    "14": 117,
+    "15": 117
+  },
+  "tensor_minimal_decoder_statistic_bits": {
+    "U": 49,
+    "V": 49
+  },
+  "secret_bits": 33,
+  "scope": "Counterexample to extracting A=f(U) or f(V) with HA=HS and S recoverable from AT using this exact three-share marginal alone. No counterexample to Q; a separate checker supplies a valid fourth share."
+}

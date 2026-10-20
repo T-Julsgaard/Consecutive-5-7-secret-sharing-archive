@@ -1,0 +1,110 @@
+{
+  "verified": true,
+  "adjacency": [
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ]
+  ],
+  "exact_psd_checks": [
+    {
+      "transposed": false,
+      "principal_minors_checked": 255,
+      "positive": 188,
+      "zero": 67
+    },
+    {
+      "transposed": true,
+      "principal_minors_checked": 255,
+      "positive": 188,
+      "zero": 67
+    }
+  ],
+  "indicator_controls": 256,
+  "norm_exponents": {
+    "input": "3/2",
+    "output": "2"
+  },
+  "minimum_palette_bits": 44,
+  "maximum_W_bits": 40,
+  "auxiliary_information_inequality": "I(W;UV)>=1/2 I(W;U)+2/3 I(W;V)",
+  "endpoint_information_margin": "1/3",
+  "tensor_power_bound": "H(W)<=40t for every admissible joint W on t copies of this fixed source",
+  "scope": "Fixed alternative-core tensor only; no universal lower bound or proof of Q for all schemes."
+}
