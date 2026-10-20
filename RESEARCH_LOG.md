@@ -870,3 +870,39 @@ a nonlinear source evading both. Such a dichotomy has not been established.
 No global bound change or manuscript integration. Full checkpoint:
 notes/unrestricted_sprint_piece11.md. Standard-library exact checks, bounded
 local CPU, local commits only; stop after this focused piece, no push.
+
+## Focused global compatibility piece 12: 20 October 2026
+
+Reviewed the full cyclic conditions and performed the requested independent
+creative assessment after the bounded sprint. No improved bound, endpoint
+exclusion, almost-entropic realization or competitive construction.
+
+Global scalar collision/ANOVA candidate passes 768 polynomial nonnegativity
+rows for every integer b>=2. Independent inverse-transform audit verifies
+512 polynomial identities, 256 differences, all normalization and signs.
+Uniform exceptional-four projections are an explicit extra ansatz.
+This demonstrates only the stated scalar relaxation's feasibility.
+
+Completion residual availability follows from conditional source coding;
+an arbitrary-polymatroid truncated-direct-sum formula satisfies every
+residual equality without changing the original h. Its fifteen-label
+endpoint specialization passes 860,175 elemental Shannon rows exactly.
+No point is asserted almost entropic. F17/F101 checks in all fourteen
+contexts confirm short statistics and reject the proposed strong ribbon.
+All 256 literal auxiliary groups miss the endpoint statistic budget.
+For the alternative fixed local core, H(A)>=49t-2H(S|A,T) excludes a
+deterministic approximate-decoding compression to the secret rate.
+
+Creative assessment suggests conjectural Delta<=3L with all full local
+premises, and a separate four-color/nine-symbol cyclic decoder design.
+Root stress test plus independent audit obtains an eight-term Shannon
+identity and Delta<=(k-1)L/2+J/k from EXISTING extension machinery.
+At Delta7,L2,J16, integer k4 gives the exact minimum7: saturation, not
+exclusion. The proposed coefficient3 requires a new ingredient.
+The decoder scaffold needs monochromatic seven-step de Bruijn walks and
+exact equalization of fourteen private marginals; no seed found.
+
+All five bounded standard-library checks pass. Bounds remain 50/33 to 8/5.
+Full scopes, reproduction, failed derivation and next-piece stop criteria:
+notes/unrestricted_sprint_piece12.md. Paper/output match stable 8871149;
+local research commits only, no push. Stop after this focused piece.

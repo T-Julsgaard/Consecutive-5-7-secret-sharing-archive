@@ -492,3 +492,36 @@ W bounds 35t and 40t are independently checked applications; neither is a
 new unrestricted lower bound or a claimed historical first. No stronger
 published cyclic frontier or exhaustive priority result is asserted from this
 focused audit. Full scopes: notes/unrestricted_sprint_piece11.md.
+
+## Twelfth focused piece: global compatibility and creative assessment
+
+20 October 2026. Independent residual entropy availability uses classical
+conditional source coding, not a new coding theorem: D. Slepian and J.K.
+Wolf, *Noiseless Coding of Correlated Information Sources*, IEEE TIT
+19(4), 471--480 (1973),
+[DOI](https://doi.org/10.1109/TIT.1973.1055037),
+[primary scan](https://web.mit.edu/6.454/www/www_fall_2001/kusuma/slepwolf.pdf).
+The almost-entropic passage and the truncated-direct-sum Shannon barrier
+are proved explicitly in notes/sprint12_global_entropy.md. Exact finite
+independence is not asserted for general unblocked sources.
+
+V.M. Prabhakaran and M.M. Prabhakaran, *Assisted Common Information with
+an Application to Secure Two-Party Sampling*, IEEE TIT (2014),
+[primary preprint](https://arxiv.org/abs/1206.1282), motivates the
+leakage-sensitive region proposal. Their region of tension and secure
+sampling monotonicity are prior methods. No valid protocol reduction
+or applicable bound for this cyclic structure is claimed here.
+
+Rechecked Herranz--Saez, *Consecutive Access Structures* (2025),
+[primary article](https://link.springer.com/article/10.1007/s10623-025-01651-7),
+Introduction: earlier ideal cellular-automaton proposals authorize extra
+nonconsecutive coalitions. The de Bruijn decoder scaffold must therefore
+be checked on all fourteen private five-sets; locality alone proves no
+privacy. Its sufficient-certificate argument is elementary and not a
+novelty claim for de Bruijn representations or nonlinear coding.
+
+The tested leakage inequality reuses the previously credited almost-entropic
+extension from notes/universal_gap.md. It saturates at 50/33, gives no new
+bound, and is not presented as a new general information inequality.
+The weaker L3 target is conjectural. This focused source check is not an
+exhaustive priority audit or an assertion of a new published frontier.

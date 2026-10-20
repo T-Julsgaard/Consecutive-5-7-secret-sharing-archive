@@ -1,0 +1,17 @@
+{
+  "verified": true,
+  "Shannon_terms": 8,
+  "coefficient_identity": "H(K|U)+H(K|V)+I(U;T)+I(U;V|ST)+I(S;W|T)-I(K;W) = sum of eight nonnegative Shannon terms",
+  "chain_rule_identity_verified": true,
+  "finite_k_consequence": "Delta <= (k-1)*L/2 + J/k under the stated premises",
+  "endpoint_integer_units": {
+    "delta": 7,
+    "L": 2,
+    "J": 16
+  },
+  "optimal_positive_integer_k": 4,
+  "endpoint_bound": "7",
+  "all_positive_integer_k_verified_by_successive_difference": true,
+  "conjectured_L3_RHS": "6",
+  "scope": "Exact identity and limitation of the existing extension argument; L3 is NOT proved."
+}

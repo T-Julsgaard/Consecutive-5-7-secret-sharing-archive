@@ -1,5 +1,9 @@
 # Verified bounds for cyclic-consecutive c(5,7)
 
+Latest research checkpoint: focused piece 12, 20 October 2026,
+notes/unrestricted_sprint_piece12.md. Global scalar and residual-only
+relaxation barriers are exactly certified; the main bounds below are unchanged.
+
 **The unrestricted bounds are now 50/33 <= c(5,7) <= 8/5.**
 The new universal lower bound is approximately 1.5151515 and improves 3/2
 by 1/66. It applies to arbitrary perfect schemes, including nonlinear ones,
@@ -746,3 +750,44 @@ bound, or permit a source evading both. No exhaustive dichotomy is proved.
 Full proofs, scope, failed tests and reproduction:
 `notes/unrestricted_sprint_piece11.md`. Manuscript and stable branch unchanged;
 all changes local, no push.
+
+## Focused piece 12: global compatibility and research assessment
+
+20 October 2026. No main bound or construction improvement. An exact
+polynomial certificate satisfies all 768 specified scalar two-row
+agreement/ANOVA nonnegativity constraints for every endpoint alphabet
+parameter b>=2. A separate implementation verifies the inverse transforms,
+normalizations and signs. This uses an additional uniform exceptional-four
+ansatz and supplies no actual joint law, code or almost-entropic realization.
+
+Simultaneous independent completion residuals of the seven authorized bases
+are available on the almost-entropic closure by conditional source coding.
+However a general truncated-direct-sum polymatroid preserves ANY original
+profile and satisfies these residual equalities. The endpoint specialization
+passes all 860,175 fifteen-label Shannon rows exactly. Residual availability
+alone therefore cannot strengthen that relaxation.
+
+Both actual F17/F101 schemes have the short statistics in every context,
+while their conditional common parts refute the proposed strong ordinary
+ribbon in every context. The full qualitative conditions alone do not force
+that ribbon. Literal original-variable auxiliaries also miss the desired
+endpoint statistic budget. A local Shearer bound excludes approximate
+deterministic compression of the already excluded alternative core.
+
+The deep review proposes the weaker conjectural local tradeoff
+Delta<=3L, with Delta=I(U;V)-I(U;V|W) and
+L=I(U;W|V)+I(V;W|U), under all local privacy/completion premises.
+It would exclude the endpoint, where Delta=7/33 and L=2/33.
+A rigorous stress test of the EXISTING extension method instead yields
+Delta<=(k-1)L/2+I(U;V)/k. At the endpoint its optimal k=4 gives equality:
+no improvement. Exact coefficient checks and an independent review pass.
+
+The construction counterpart is a compatible four-color cyclic decoder
+over nine share symbols, with exact balancing of all fourteen private
+projections. A de Bruijn closed-walk description specifies a candidate
+family; no decoder seed or balancing weights were found. These are
+research targets, not theorems or evidence that 8/5 is universally optimal.
+Any future exclusion must cover approaching schemes before improving the
+infimum. Full checkpoint and creative assessment:
+`notes/unrestricted_sprint_piece12.md` and
+`notes/sprint12_creative_independent.md`. The stable paper is unchanged.
