@@ -1,0 +1,26 @@
+{
+  "verified": true,
+  "controls": [
+    {
+      "field": 17,
+      "a": 0,
+      "b": 0,
+      "c": 1,
+      "Delta": 1,
+      "D": 1,
+      "robust_weighted_inequality_slack": 0,
+      "all_privacy_recovery_completion_verified": true
+    },
+    {
+      "field": 101,
+      "a": 0,
+      "b": 0,
+      "c": 1,
+      "Delta": 1,
+      "D": 1,
+      "robust_weighted_inequality_slack": 0,
+      "all_privacy_recovery_completion_verified": true
+    }
+  ],
+  "scope": "Sharpness of coefficient one for all-law robust target; not a connected-component sharpness claim or universal nonlinear proof."
+}

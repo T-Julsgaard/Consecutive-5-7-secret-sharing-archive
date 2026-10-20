@@ -573,3 +573,29 @@ structures. That statement does not classify the extra decoder rectangles,
 private completions and conditional independences used here. The broader
 normal-form and source-functional attributions remain those in pieces 12--13.
 No new published frontier or universal lower bound is claimed from this piece.
+
+## Fifteenth focused piece: component costs and the closure issue
+
+20 October 2026. Rechecked T. Kaced and A. Romashchenko, *Conditional
+Information Inequalities for Entropic and Almost Entropic Points*,
+IEEE Transactions on Information Theory 59(11), 7149--7167 (2013),
+DOI 10.1109/TIT.2013.2274614,
+[primary preprint](https://arxiv.org/pdf/1207.5742), Section V-A, Theorem 5.
+Their examples show that validity on finite distributions satisfying exact
+constraints need not imply validity on almost-entropic points satisfying
+the limiting constraints. This supports the need to audit the closure
+step; it does not show that the present completion-class density statement
+is false or decide Q/L3. The finite reduction in piece 15 is an elementary
+entropy identity, with self-contained proof and independently implemented
+exact checks; no historical novelty is claimed for its algebra.
+
+A focused primary-source check also revisited ordinary four-participant
+optimal complexity and the distinction between maximum-share optima and
+the weighted, constrained region required here. The consulted
+Marti-Farre--Padro--Vazquez, *Optimal Complexity of Secret Sharing Schemes
+with Four Minimal Qualified Subsets* (2010),
+[primary paper](https://web.mat.upc.edu/carles.padro/papers/sss4mqs.pdf),
+Introduction and Section 2, supplies no theorem used to close that gap.
+Its title concerns four minimal qualified sets, not four participants;
+no theorem is inferred from the title or from a maximum-share optimum.
+No exhaustive priority review or changed published frontier is claimed.

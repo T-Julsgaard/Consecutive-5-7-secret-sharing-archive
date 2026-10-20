@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "access_equalities_generated": 16,
+  "independent_access_equality_rank": 15,
+  "formal_parameter_checks": [
+    "0",
+    "1",
+    "3",
+    "1/2"
+  ],
+  "method": "Exact rational reduction modulo the full perfect-access equality span; independent bitmask entropy representation.",
+  "independent_control": "Uniform four-bit linear source with S=[1],U=[2,4],V=[2,8],T=[3],W=[15].",
+  "completion_errors_bits": {
+    "UV": 0,
+    "UW": 0,
+    "VW": 0,
+    "TW": 1
+  },
+  "Delta": 0,
+  "L": 0,
+  "D": 0,
+  "conclusion": "Weighted entropy form equals original target only after the displayed completion corrections. The weighted form alone fails on this perfect-law control.",
+  "limitation": "The original Q/L3 targets are not refuted and no robust theorem is proved."
+}

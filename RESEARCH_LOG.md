@@ -984,3 +984,42 @@ reduce arbitrary weighted sources to uniform ones.
 Bounds remain 50/33 to 8/5; Q/L3 remain open. All exact checks pass. Stable
 paper/output unchanged, local commits only, no push. Checkpoint and scope:
 notes/unrestricted_sprint_piece14.md. Stop after this bounded piece.
+
+## Focused joint-compatibility piece 15: 20 October 2026
+
+Replaced the unproved uniform-component shortcut with a rigorously scoped
+robust reduction. Three actual binary linear sources independently show
+that conditioning on FULL private-pair components can separately break
+UT independence, VT independence, and UV conditional independence given ST.
+Their laws retain all perfect access and completion properties. Exact row,
+probability, component-graph and secret-change-span checks pass. No global
+scheme or Q/L3 counterexample is claimed.
+
+For D=I(U;T)+I(V;T)+I(U;V|ST), proved that the OPEN inequality
+Delta<=aL+(2a+1)D is equivalent on arbitrary weighted finite exact-completion
+sources and uniform connected sources, for every a>=0. The exact difference
+of its gap functional before and after conditioning is
+a*I(Z;U)+a*I(Z;V)+(2a+1)*I(Z;T)+H(Z|W), all nonnegative. This accounts for
+the lost CIs rather than retaining them falsely. Exact biased rational laws
+and an independent entropy-coefficient audit verify the identities.
+Neither robust Q (a=0) nor robust L3 (a=3) is established for nonlinear laws.
+
+The robust Q target does hold for linear sources, even with nonzero D;
+the sharper bound uses I(U;V|ST)+min(I(U;T),I(V;T)). Existing F17/F101
+controls with shared independent noise prove coefficient-one sharpness
+for all-law Delta<=D, but not connected-component sharpness. This remains
+a restricted linear statement, not an unrestricted theorem.
+
+Independently audited the additional completion/closure gap: exact finite
+completion laws do not automatically approximate every AE zero-defect point.
+Derived the full completion-error formula relating the Delta/L/D target
+to its weighted entropy form. A four-bit actual perfect local law with
+only TW completion defective by one bit makes the uncorrected weighted
+form false, while Delta=L=D=0. Two different symbolic implementations
+verify the error identity. This control does not refute Q/L3.
+
+Recommend a source-uniform completion-error bound, direct AE proof, or
+valid repair theorem; another finite endpoint support exclusion alone
+would not resolve the infimum. All six exact checks pass. Bounds unchanged,
+paper/output match stable 8871149, local commits only. Full checkpoint:
+notes/unrestricted_sprint_piece15.md. Stop after this focused piece.

@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "actual_rows": 32,
+  "private_component_sizes": [
+    16,
+    16
+  ],
+  "label": "Z=i xor j",
+  "all_original_local_premises": true,
+  "original_defects_bits": {
+    "UT": 0,
+    "VT": 0,
+    "UV_given_ST": 0
+  },
+  "component_conditioned_defects_bits": {
+    "UT": 0,
+    "VT": 0,
+    "UV_given_ST": 1
+  },
+  "L": 2,
+  "L_conditioned": 0,
+  "Delta": -1,
+  "Delta_conditioned": 0,
+  "e": 2,
+  "leakage": 1,
+  "identities_checked": 8,
+  "conclusion": "Private-component conditioning can destroy UV conditional independence given ST.",
+  "corrected_reduction": "A component inequality Delta<=3L+cG with 0<=c<=3 would still transfer globally under the exact premises, using leakage<=e and G_conditioned<=e.",
+  "stronger_symmetric_reduction": "A component inequality Delta<=3L+7*[I(U;T)+I(V;T)+I(U;V|ST)] would suffice under original exact premises; coefficient4 also suffices.",
+  "weighted_robust_equivalence": "For any a>=0, Delta<=aL+(2a+1)D holds for every weighted exact-completion local law iff it holds for every uniform connected such law.",
+  "closure_caveat": "Closure of the exact-completion class is covered; arbitrary approaching schemes with merely vanishing normalized completion defects are not automatically covered.",
+  "limitation": "The proposed component inequality is NOT proved; no improvement of unrestricted bounds."
+}

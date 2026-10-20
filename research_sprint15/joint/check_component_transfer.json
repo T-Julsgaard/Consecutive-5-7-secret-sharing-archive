@@ -1,0 +1,119 @@
+{
+  "entropy_representation": "exact rational coefficients of log2(prime)",
+  "controls": [
+    {
+      "biased": false,
+      "rows": 32,
+      "components": 2,
+      "component_entropy": {
+        "2": "1"
+      },
+      "defect_C": {
+        "2": "1"
+      },
+      "Delta": {
+        "2": "-1"
+      },
+      "L": {
+        "2": "2"
+      },
+      "global_Delta_minus_3L": {
+        "2": "-7"
+      },
+      "conditional_Delta_minus_3L": {},
+      "weighted_face_transfer": {
+        "0": {
+          "face": {
+            "2": "1"
+          },
+          "conditional_face": {
+            "2": "1"
+          },
+          "exact_nonnegative_correction": {}
+        },
+        "1": {
+          "face": {
+            "2": "3"
+          },
+          "conditional_face": {
+            "2": "3"
+          },
+          "exact_nonnegative_correction": {}
+        },
+        "3": {
+          "face": {
+            "2": "7"
+          },
+          "conditional_face": {
+            "2": "7"
+          },
+          "exact_nonnegative_correction": {}
+        }
+      },
+      "all_identities_exact": true
+    },
+    {
+      "biased": true,
+      "rows": 64,
+      "components": 4,
+      "component_entropy": {
+        "2": "1/3",
+        "3": "1"
+      },
+      "defect_C": {
+        "2": "1"
+      },
+      "Delta": {
+        "2": "-1"
+      },
+      "L": {
+        "2": "4/3",
+        "3": "1"
+      },
+      "global_Delta_minus_3L": {
+        "2": "-5",
+        "3": "-3"
+      },
+      "conditional_Delta_minus_3L": {},
+      "weighted_face_transfer": {
+        "0": {
+          "face": {
+            "2": "1"
+          },
+          "conditional_face": {
+            "2": "1"
+          },
+          "exact_nonnegative_correction": {}
+        },
+        "1": {
+          "face": {
+            "2": "7/3",
+            "3": "1"
+          },
+          "conditional_face": {
+            "2": "3"
+          },
+          "exact_nonnegative_correction": {
+            "2": "-2/3",
+            "3": "1"
+          }
+        },
+        "3": {
+          "face": {
+            "2": "5",
+            "3": "3"
+          },
+          "conditional_face": {
+            "2": "7"
+          },
+          "exact_nonnegative_correction": {
+            "2": "-2",
+            "3": "3"
+          }
+        }
+      },
+      "all_identities_exact": true
+    }
+  ],
+  "scope": "checks identities on actual controls; transfer theorem proved algebraically in note"
+}

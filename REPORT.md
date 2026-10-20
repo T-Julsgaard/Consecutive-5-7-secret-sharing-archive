@@ -1,8 +1,10 @@
 # Verified bounds for cyclic-consecutive c(5,7)
 
-Latest research checkpoint: focused piece 14, 20 October 2026,
-notes/unrestricted_sprint_piece14.md. A new actual three-share source has
-an exact fourth-share obstruction; the main bounds are unchanged.
+Latest research checkpoint: focused piece 15, 20 October 2026,
+notes/unrestricted_sprint_piece15.md. A valid robust reduction replaces a
+false uniform-component shortcut. Exact counterexamples and completion-error
+identities are independently checked; the main bounds are unchanged. The
+robust inequality itself and its extension to approaching schemes remain open.
 
 **The unrestricted bounds are now 50/33 <= c(5,7) <= 8/5.**
 The new universal lower bound is approximately 1.5151515 and improves 3/2
