@@ -1,5 +1,5 @@
 {
-  "pages": 21,
+  "pages": 24,
   "page_size": "US Letter",
   "body_font": "Times New Roman 10 pt",
   "math_symbol_fallback": "Cambria Math, four glyphs absent from Times New Roman",
@@ -12,8 +12,23 @@
   "external_reference_links": 10,
   "missing_glyph_or_replacement_characters": false,
   "characters_outside_body_column": 0,
-  "visual_review": "All twenty-one rendered pages reviewed; the stronger three-extra-participant theorem, comparison table, certificate appendix, earlier family proof, three vector figures and title/reference/disclosure layouts inspected. No clipping or overlaps observed.",
+  "visual_review": "All twenty-four rendered pages reviewed; the three unrestricted optima, construction proof, direct Shannon certificate appendix, comparison table, earlier family results, three vector figures and revised title/abstract/reference/disclosure layouts inspected. No clipping or overlaps observed.",
   "proof_checks": [
+    {
+      "command": "python family_bounds/check_diagonal.py",
+      "exit_code": 0,
+      "output": "{\n  \"certificates\": [\n    {\n      \"n\": 11,\n      \"j\": 4,\n      \"cycle\": true,\n      \"bound\": \"2\",\n      \"positive_dual_terms\": 90,\n      \"elemental_rows\": 67596,\n      \"share_weights\": {\n        \"0\": \"1/11\",\n        \"1\": \"1/11\",\n        \"2\": \"1/11\",\n        \"3\": \"1/11\",\n        \"4\": \"1/11\",\n        \"5\": \"1/11\",\n        \"6\": \"1/11\",\n        \"7\": \"1/11\",\n        \"8\": \"1/11\",\n        \"9\": \"1/11\",\n        \"10\": \"1/11\"\n      }\n    },\n    {\n      \"n\": 13,\n      \"j\": 5,\n      \"cycle\": true,\n      \"bound\": \"2\",\n      \"positive_dual_terms\": 243,\n      \"elemental_rows\": 372750,\n      \"share_weights\": {\n        \"0\": \"1/13\",\n        \"1\": \"1/13\",\n        \"2\": \"1/13\",\n        \"3\": \"1/13\",\n        \"4\": \"1/13\",\n        \"5\": \"1/13\",\n        \"6\": \"1/13\",\n        \"7\": \"1/13\",\n        \"8\": \"1/13\",\n        \"9\": \"1/13\",\n        \"10\": \"1/13\",\n        \"11\": \"1/13\",\n        \"12\": \"1/13\"\n      }\n    }\n  ],\n  \"rejected_mutations\": 2\n}\n"
+    },
+    {
+      "command": "python family_bounds/nine_vertex_cover.py",
+      "exit_code": 0,
+      "output": "{\n  \"k\": 6,\n  \"n\": 9,\n  \"ratio\": \"7/4\",\n  \"field\": 17,\n  \"secret_dim\": 4,\n  \"share_dimensions\": [\n    7,\n    7,\n    7,\n    7,\n    7,\n    7,\n    7,\n    7,\n    7\n  ],\n  \"original_random_dim\": 44,\n  \"graph_and_original_coalitions\": 1024\n}\n"
+    },
+    {
+      "command": "python family_bounds/circulant_c4.py",
+      "exit_code": 0,
+      "output": "{\"k\": 6, \"n\": 9, \"ratio\": \"2\", \"field\": 17, \"graph_and_original_coalitions\": 1024}\n{\"k\": 7, \"n\": 11, \"ratio\": \"2\", \"field\": 17, \"graph_and_original_coalitions\": 4096}\n{\"k\": 8, \"n\": 13, \"ratio\": \"2\", \"field\": 17, \"graph_and_original_coalitions\": 16384}\n{\n  \"graph_cover_parameters_checked\": 49,\n  \"excluded_cyclic_boundaries\": 2,\n  \"results\": [\n    {\n      \"k\": 6,\n      \"n\": 9,\n      \"ratio\": \"2\",\n      \"field\": 17,\n      \"graph_and_original_coalitions\": 1024\n    },\n    {\n      \"k\": 7,\n      \"n\": 11,\n      \"ratio\": \"2\",\n      \"field\": 17,\n      \"graph_and_original_coalitions\": 4096\n    },\n    {\n      \"k\": 8,\n      \"n\": 13,\n      \"ratio\": \"2\",\n      \"field\": 17,\n      \"graph_and_original_coalitions\": 16384\n    }\n  ]\n}\n"
+    },
     {
       "command": "python family_bounds/check_shannon_family.py",
       "exit_code": 0,
@@ -77,8 +92,8 @@
     {
       "command": "python -m unittest discover -s tests -v",
       "exit_code": 0,
-      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.005s\n\nOK\n"
+      "output": "test_access_structure_independent_forms (test_core.CoreTests.test_access_structure_independent_forms) ... ok\ntest_duality_and_double_dual (test_core.CoreTests.test_duality_and_double_dual) ... ok\ntest_invalid_privacy (test_core.CoreTests.test_invalid_privacy) ... ok\ntest_invalid_reconstruction (test_core.CoreTests.test_invalid_reconstruction) ... ok\ntest_nullspace (test_core.CoreTests.test_nullspace) ... ok\ntest_rank_matches_exhaustive_rowspan (test_core.CoreTests.test_rank_matches_exhaustive_rowspan) ... ok\ntest_valid_and_exhaustive_distribution (test_core.CoreTests.test_valid_and_exhaustive_distribution) ... ok\ntest_vector_partial_leakage (test_core.CoreTests.test_vector_partial_leakage) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.004s\n\nOK\n"
     }
   ],
-  "research_base_commit": "10345de"
+  "research_base_commit": "11a4e7b"
 }

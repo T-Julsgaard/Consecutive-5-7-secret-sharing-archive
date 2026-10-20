@@ -1,14 +1,14 @@
-# Optimal linear sharing for five consecutive participants
+# Cyclic secret sharing: linear optimality, family bounds and exact cases
 
-An explicit 8/5 construction and uniform lower bounds for cyclic families
+An explicit 8/5 scheme and three unrestricted optima
 
 Thomas Julsgaard | IT University of Copenhagen | 20 October 2026
 
 ## Abstract
 
-Seven participants are arranged on a circle. A group may recover the secret precisely when it contains five consecutive participants; every other group must learn nothing. We give an explicit perfect linear scheme over the field of seventeen elements with a five-coordinate secret and eight coordinates per share. The construction improves the upper bound 13/8 reported by Herranz and Sáez to 8/5. Combined with a prior lower bound obtained from a six-participant graph access structure, it determines the optimal linear information ratio exactly. A direct common-information certificate extends the same optimum to every finite homomorphic scheme, including nonabelian normal-subgroup schemes.
-We prove a uniform lower bound for arbitrary perfect schemes: 50/33 ≤ c(5,7) ≤ 8/5. The lower bound extends to c(k,k+2) for every k≥5. For the neighboring family we prove c(k,k+3)≥7/4 for k≥5 and c(k,k+3)≥37/20 for k≥7. These families both require larger shares on a circle than on a line. In the three-extra-participant family, the direction of comparison switches exactly at k=5.
-The 50/33 argument refines a recent almost-entropic extension construction while retaining the secret and every share. The stronger three-extra-participant bounds use only Shannon inequalities. Weighted six- and ten-participant obstructions transfer to larger structures by conditioning. We provide explicit finite-field matrices, exact rational certificates and separately implemented checkers. The unrestricted value of c(5,7) remains open; its linear optimum is 8/5.
+Seven participants are arranged on a circle, and a coalition recovers a secret precisely when it contains five consecutive participants. We give an explicit perfect linear scheme over the field of seventeen elements with a five-coordinate secret and eight coordinates per share, improving the reported upper bound 13/8 to 8/5. A prior linear lower bound makes this optimum exact. A direct common-information certificate extends it to all finite homomorphic schemes, including nonabelian normal-subgroup schemes.
+For arbitrary perfect schemes we prove 50/33 ≤ c(5,7) ≤ 8/5. The lower bound extends to c(k,k+2) for every k≥5. In the neighboring family, c(k,k+3)≥7/4 for k≥5 and ≥37/20 for k≥7. These results determine infinite regimes in which a circle costs more than a line, with the direction switching at k=5 in the latter family. We also determine three unrestricted optima exactly: c(6,9)=7/4 and c(7,11)=c(8,13)=2, attained by explicit linear schemes.
+The 50/33 proof uses a conditional almost-entropic extension retaining the secret and every share. The stronger family and exact-case lower bounds use only Shannon inequalities. Standard complete-bipartite decompositions and linear code duality provide the matching constructions. Full finite-field matrices, exact rational certificates and separately implemented checkers accompany the proofs. The unrestricted optimum c(5,7) remains open.
 
 ## 1 Introduction and principal results
 
@@ -25,7 +25,7 @@ Herranz and Sáez [1] report 3/2 ≤ c(5,7) ≤ 13/8. We improve both bounds: an
 
 <b>Theorem 2.</b> Every finite perfect scheme has maximum entropy ratio at least 50/33. Consequently 50/33 ≤ c(5,7) ≤ 8/5 and c(5,7)&gt;3/2. The lower bound is uniform over all finite alphabets and includes nonlinear schemes.
 
-Section 11 extends 50/33 to all c(k,k+2) with k≥5. Section 12 proves c(k,k+3)≥7/4 for k≥5 and ≥37/20 for k≥7. Weighted small-participant obstructions and conditioning show that circles require strictly larger shares than lines throughout both families.
+Section 11 extends 50/33 to all c(k,k+2) with k≥5. Section 12 proves stronger three-extra-participant bounds and determines their line-versus-circle threshold. Section 13 establishes the unrestricted optima c(6,9)=7/4 and c(7,11)=c(8,13)=2 by matching direct entropy certificates with explicit linear constructions.
 
 
 ## 2 Definitions, prior results and proof strategy
@@ -372,6 +372,64 @@ This covers every k≥9. Separate exact cyclic certificates give 37/20 at k=7,8 
 Since 7/4&gt;5/3, Table 3 determines the comparison for every k≥3. The prior standard upper construction for c(5,8) was also regenerated and checked, giving 7/4≤c(5,8)≤2. These results leave the c(5,7) interval unchanged.
 
 
+## 13 Three exact unrestricted cyclic optima
+
+<b>Theorem 10.</b> For arbitrary finite perfect schemes, c(6,9)=7/4 and c(7,11)=c(8,13)=2. All three values are attained by explicit linear schemes over <i>F</i><sub>17</sub> and are also optimal for average share entropy. The (6,9) scheme has secret dimension four and share dimension seven; the other two have dimensions two and four.
+
+
+| Instance | Reported bounds [1] | This work |
+| --- | --- | --- |
+| c(6,9) | [3/2, 5/2] | 7/4 exactly |
+| c(7,11) | [5/3, 5/2] | 2 exactly |
+| c(8,13) | [7/4, 5/2] | 2 exactly |
+
+<b>Table 4. Closing three reported intervals.</b> The comparison bounds are obtained from [1, Theorems 9 and 10]. The lower endpoints here apply to every perfect scheme; the upper endpoints are attained linearly.
+
+
+### 13.1 Direct lower bounds
+
+Normalize H(S)=1 and average the original cyclic entropy profile under rotations and reflections. The common singleton value T is the original average share entropy. For (n,j)=(9,3), the 28-term certificate from Appendix D gives T−7/4≥0. For (n,j)=(11,4) and (13,5), the exact positive Shannon combinations in Appendix E give T−2≥0. For these two cases, both the average and maximum entropy ratios are at least 2, including for nonlinear schemes and limiting infima.
+
+
+### 13.2 A matching complete-bipartite cover
+
+Put n=2j+3 and k=j+3, with 2≤j≤5. By [1, Lemma 12], the dual access structure is the graph with edge differences j,j+1,j+2,j+3. For every t modulo n take the complete bipartite block with sides
+
+A<sub>t</sub>={t,t−2},       B<sub>t</sub>={t+j,t+j+1}.                              (27)
+
+Every vertex belongs to four blocks and every graph edge to two distinct blocks. Choose a prime p&gt;n, secret (S<sub>0</sub>,S<sub>1</sub>) and independent uniform masks R<sub>t</sub>. In block t give R<sub>t</sub> to each A<sub>t</sub> vertex and R<sub>t</sub>+S<sub>0</sub>+tS<sub>1</sub> to each B<sub>t</sub> vertex. An edge obtains two distinct evaluations and recovers the secret. An independent set meets only one side of each block, so its observations are masked independently of the secret. Each share has four coordinates and the secret has two.
+
+Orthogonal-code duality, as in Section 4.2, yields an original cyclic scheme of ratio 2. At j=4,5 these match the lower certificates. At j=3 a better cover, described next, attains 7/4. The method is a specialization of standard decomposition and linear-duality techniques. Its graph cover exists at larger j, but the original cyclic dual then has additional authorized sets: it gives no all-j cyclic theorem.
+
+
+## 13.3 Matching the six-of-nine lower bound
+
+The preceding cost-2 construction is valid for (6,9), but a richer cover attains its lower bound 7/4. The original cyclic dual has edge differences 3,4,5,6. Multiplication by 2 modulo nine relabels it as the graph C<sub>9</sub>(1,3), whose edge differences are ±1 and ±3.
+
+For each t modulo nine use a complete bipartite block K<sub>2,3</sub> with sides
+
+{t,t+2}    and    {t−1,t+1,t+3}.                                          (28)
+
+Also use two copies of each triangle {t,t+3,t+6}, t=0,1,2. These are ideal graph access structures. The coverage counts are
+
+
+| Block family | Blocks | Shares per vertex | 1-edge coverage | 3-edge coverage |
+| --- | --- | --- | --- | --- |
+| K<sub>2,3</sub> orbit | 9 | 5 | 4 | 2 |
+| Triangles, twice | 6 | 2 | 0 | 2 |
+| Total | 15 | 7 | 4 | 4 |
+
+<b>Table 5. A cover of ratio 7/4.</b> Every vertex receives seven block shares; every graph edge recovers evaluations from four distinct blocks.
+
+Index the fifteen blocks by b=0,...,14. For a secret with four field coordinates define y<sub>b</sub>=S<sub>0</sub>+bS<sub>1</sub>+b²S<sub>2</sub>+b³S<sub>3</sub> over <i>F</i><sub>17</sub>. Choose a fresh independent uniform mask R<sub>b</sub> for every block. In a bipartite block give R<sub>b</sub> to its first side and R<sub>b</sub>+y<sub>b</sub> to its second. In a triangle assign distinct labels u=1,2,3 to its vertices and give R<sub>b</sub>+uy<sub>b</sub> to vertex u.
+
+Every edge recovers four evaluations with different labels. The corresponding Vandermonde matrix is invertible, so it recovers all four secret coordinates. An independent graph coalition meets at most one side of every bipartite block and at most one vertex of every triangle. Independent masks make all of its observations secret-independent. Hence this is a perfect linear graph scheme of ratio 7/4.
+
+Orthogonal-code duality and the inverse relabeling give the original cyclic (6,9) scheme with secret dimension four, randomness dimension 44 and share dimension seven. The exact coalition verifier checks all 512 coalitions on each side, and regeneration matches constructions/cyclic_6_9_7_4.json. Combining this construction with the unrestricted Shannon lower certificate in Section 12 proves equality, including for nonlinear schemes.
+
+The improvement from the reported upper bound 5/2 to 7/4 is 30%. More decisively, it closes the optimization interval. This is a new application of standard ideal graph decompositions and linear duality, rather than a claim of a new general sharing method.
+
+
 ## Appendix A. Exact certificates and reproduction
 
 For clarity, the finite-dimensional certificate format is specified here. After applying (9), let x have one coordinate for each nonempty participant set. Every source constraint is written A<sub>k</sub>x≤b<sub>k</sub>. Sources are H(Y<sub>i</sub> | remaining variables)≥0, I(Y<sub>i</sub>;Y<sub>j</sub> | Y<sub>K</sub>)≥0 on the eight variables S,X<sub>0</sub>,...,X<sub>6</sub>, and the seven caps H(X<sub>i</sub>)≤3/2. Nonnegative entropy coordinates are included.
@@ -499,9 +557,41 @@ The standalone checker derives authorization by literal consecutive recovery win
 Commands: python family_bounds/check_shannon_family.py and python family_bounds/check_three_gap_transfer.py. The transfer checker evaluates 19,456 coalitions, rejects two invalid boundary controls and verifies actual F17 star-cover/code-dual schemes for the prior c(4,7)=3/2 and c(5,8)≤2 results. The all-size proof is the outer-gap argument in Section 12, not a conclusion from finite enumeration.
 
 
-## 13 Discussion and conclusion
+## Appendix E. Exact certificates and matching schemes
 
-The fourteen-atom construction closes the linear problem at 8/5; the direct CI certificate extends this optimum to finite homomorphic schemes. The uniform lower bound 50/33 includes every nonlinear perfect scheme and excludes approaching the former 3/2 endpoint. The unrestricted optimum is still undetermined. The six-participant obstruction extends the uniform lower bound to all c(k,k+2) with k≥5 and proves a strict line-versus-circle separation throughout that family. The stronger Shannon bounds determine the direction of the line-versus-circle comparison for every k≥3 in the three-extra-participant family, with the switch at k=5.
+The lower bounds for Section 13 are checked directly on the original cyclic access structures. The remaining two lower proofs use the two files in family_bounds/diagonal_certificates/ store the full positive rational combinations and exact primal witnesses. The label convention, symmetry averaging and perfectness substitutions are those of Appendix D. The (6,9) lower certificate is already included in Appendix D.
+
+
+| Original instance | Shannon terms | Witness rows |
+| --- | --- | --- |
+| Cyclic (6,9), j=3 | 28 | 11,530 |
+| Cyclic (7,11), j=4 | 89 | 67,596 |
+| Cyclic (8,13), j=5 | 242 | 372,750 |
+
+Let g be the original entropy profile normalized by H(S)=1, and let ḡ be its dihedral average. For each original participant set A substitute H(S,X<sub>A</sub>)=H(X<sub>A</sub>)+1 when A contains no authorized consecutive run, and H(X<sub>A</sub>) otherwise. For the two cost-2 cases, the listed combination gives the exact identity
+
+Σ weight(N)N(ḡ) = (1/n)Σ<sub>i</sub>H(X<sub>i</sub>)−2.                         (29)
+
+Each N is an elemental conditional entropy or conditional mutual information, and every weight is positive. Each stored file also contains one unit cap row T−H(X<sub>0</sub>) used in optimization; remove it to obtain (29). The checker verifies this full rational identity, orbit invariance and both primal witnesses, totaling 440,346 elemental rows for the two cost-2 cases. A coefficient corruption in each certificate is rejected. The witnesses are not needed as realizable entropy profiles: the actual matching schemes establish attainment.
+
+
+### Original-rule matrices and independent checks
+
+The constructor family_bounds/circulant_c4.py produces the graph block code from (27), takes its orthogonal complement, and systematicizes the two-coordinate dealer block. The original code dimension is 3n and its randomness dimension is 3n−2. Saved original matrices are constructions/cyclic_6_9_2.json, cyclic_7_11_2.json and cyclic_8_13_2.json. Their regeneration is checked against the stored matrices.
+
+The separate rank implementation verifies every coalition of each graph scheme and each original scheme: 1,024, 4,096 and 16,384 checks respectively, or 21,504 in total. Every singleton has rank four. Thus the alphabet and entropy ratios both equal 2. No unrestricted graph-duality inference enters the lower proofs.
+
+
+### Why the parameter range stops
+
+For k=j+3, the graph-duality hypothesis j&lt;(k+3)/2 becomes j&lt;6. At j=6,n=15, the missing triple {0,5,10} belongs to the original dual although none of its pairs is a graph edge: its complement contains no nine consecutive participants. The graph scheme keeps this independent triple private and therefore cannot realize the cyclic dual. Explicit boundary checks at j=6,7 reject extrapolation.
+
+Reproduce with python family_bounds/check_diagonal.py and python family_bounds/circulant_c4.py. Both use the standard library; solver dependencies are needed only for optional discovery. Proof, limitations and literature-comparison scope are recorded in notes/two_exact_optima.md. The additional command python family_bounds/nine_vertex_cover.py checks the optimal (6,9) construction and its stored matrices.
+
+
+## 14 Discussion and conclusion
+
+The fourteen-atom construction closes the linear problem at 8/5; the direct CI certificate extends this optimum to finite homomorphic schemes. The uniform lower bound 50/33 includes every nonlinear perfect scheme and excludes approaching the former 3/2 endpoint. The unrestricted optimum is still undetermined. The six-participant obstruction extends the uniform lower bound to all c(k,k+2) with k≥5 and proves a strict line-versus-circle separation throughout that family. The stronger Shannon bounds determine the direction of the line-versus-circle comparison for every k≥3 in the three-extra-participant family, with the switch at k=5. Three additional cyclic optima are now determined for all perfect schemes: c(6,9)=7/4 and c(7,11)=c(8,13)=2. These use direct Shannon lower certificates and matching linear constructions; they do not close the original (5,7) gap.
 
 The remaining question is whether the interval [50/33,8/5] can be closed. A nonlinear construction below 8/5 would disprove universal optimality of the linear scheme. A stronger closure-valid entropy argument might instead raise the lower bound. Relaxation witnesses, failed finite searches and linear rank inequalities alone cannot decide this question.
 

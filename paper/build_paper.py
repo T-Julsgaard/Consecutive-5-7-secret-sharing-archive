@@ -35,6 +35,9 @@ styles={
  'abshead':ParagraphStyle('abshead',fontName='TNR-Bold',fontSize=12,leading=15,alignment=TA_CENTER,spaceBefore=9,spaceAfter=12),
 }
 def P(s,kind='body'):
+    # ReportLab defaults to a half-em subscript drop, which collides with
+    # the following line at our 12-point leading. Use compact math scripts.
+    s=s.replace('<sub>','<sub rise="2" size="7">').replace('<sup>','<sup rise="3" size="7">')
     for glyph in '↦∈∪⊥':s=s.replace(glyph,'<font name="Math">'+glyph+'</font>')
     return Paragraph(s,styles[kind])
 def text(d,x,y,s,size=9,font='TNR',fill=INK,anchor='start'):
@@ -122,7 +125,7 @@ def build():
     story=[]
     story.extend([Spacer(1,2),HRFlowable(width='100%',thickness=.5,color=colors.black),Spacer(1,14),P(source['title'].replace(' | ','<br/>'),'title'),HRFlowable(width='100%',thickness=.5,color=colors.black),Spacer(1,16),P(source['subtitle'],'subtitle'),P('Thomas Julsgaard<br/>IT University of Copenhagen<br/>'+manuscript_date,'center'),P('Abstract','abshead')])
     abstract=[P(t) for t in source['abstract']]
-    abstract.extend([P('<b>Keywords</b> '+source['keywords'],'small'),P('<b>Research scope</b> Exact finite constructions and certificate-assisted entropy arguments. The unrestricted optimum remains open.','small')])
+    abstract.extend([P('<b>Keywords</b> '+source['keywords'],'small'),P('<b>Research scope</b> Exact finite constructions and certificate-assisted entropy arguments. The unrestricted (5,7) optimum remains open.','small')])
     story.append(Table([[abstract]],colWidths=[324],style=[('LEFTPADDING',(0,0),(-1,-1),0),('RIGHTPADDING',(0,0),(-1,-1),0),('TOPPADDING',(0,0),(-1,-1),0),('BOTTOMPADDING',(0,0),(-1,-1),0)],hAlign='CENTER'))
     for page in source['pages']:
         story.append(PageBreak())

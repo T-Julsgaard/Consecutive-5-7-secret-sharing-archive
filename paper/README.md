@@ -1,5 +1,13 @@
 # Manuscript production
 
+The latest 20 October revision has 24 pages. Section 13 proves the exact
+unrestricted optima c(6,9)=7/4 and c(7,11)=c(8,13)=2, and Appendix E describes the direct
+Shannon certificates and matching C4-cover/code-dual constructions. The
+refined K23-and-triangle construction attains c(6,9)=7/4. The title and abstract now
+reflect these exact cases alongside the original (5,7) results and family
+bounds. Packaging runs all 16 principal verification commands. The full
+comparison with the start of this chat is in ../notes/progress_comparison.md.
+
 The further 20 October revision has 21 pages. Section 12 proves the stronger
 three-extra-participant bounds 7/4 and 37/20, with the comparison threshold
 at k=5 and the individual c(9,12)>=89/48 refinement. Appendix D specifies
