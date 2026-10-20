@@ -1,7 +1,7 @@
 """Bounded Shannon certificate discovery for cyclic and path interval complements.
 
 Requires NumPy/SciPy. Each solve has a 60-second solver limit and supports
-at most twelve retained participants. Exact independent verification must
+at most fourteen retained participants. Exact independent verification must
 pass before a certificate is exported. Publication checks are standard-library
 only: python family_bounds/check_shannon_family.py.
 """
@@ -13,7 +13,7 @@ from scipy.sparse import coo_matrix
 from pathlib import Path
 
 def solve(n,j,cycle=False,output=None):
-    assert 4 <= n <= 12 and 2 <= j < n
+    assert 4 <= n <= 14 and 2 <= j < n
     full=(1<<n)-1;S=1<<n;allmask=(S<<1)-1
     reverse=lambda s:sum(1<<(n-1-i) for i in range(n) if s>>i&1)
     def orbit(s):
