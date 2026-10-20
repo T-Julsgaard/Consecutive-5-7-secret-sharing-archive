@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "symbolic_representation": "signed coefficients indexed by frozensets",
+  "nonempty_unconditional_coordinates": 63,
+  "nonempty_conditioned_coordinates": 127,
+  "root_saved_coefficients_match": true,
+  "common_conditioner_identity_verified": true,
+  "mutation_rejected": true,
+  "interpretation": "Universal Shannon identity; eight nonnegative conditional entropy/information terms.",
+  "application_scope": "Old masked-secret product core with a secret-length sufficient decoding statistic; W need not factor across blocks.",
+  "limitation": "No claim such a statistic exists for all nonlinear cores or all cyclic schemes."
+}

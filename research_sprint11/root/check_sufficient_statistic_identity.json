@@ -1,0 +1,42 @@
+{
+  "verified": true,
+  "variables": [
+    "U",
+    "V",
+    "T",
+    "W",
+    "S",
+    "A"
+  ],
+  "inequality": "I(U;V)-I(U;V|W) <= H(A)-H(S)+H(S|A,T)+I(S;T,W)+I(U;V|A)+H(A|U)",
+  "scope": "Universal Shannon inequality; valid on the closed almost-entropic cone, also with a common conditioner.",
+  "identity": "budget - [I(U;V)-I(U;V|W)] = sum of the eight nonnegative Shannon terms",
+  "slacks": [
+    "I(A;T|W)",
+    "H(A|S,T,W)",
+    "I(S;W|A,T)",
+    "I(A;W|V)",
+    "I(U;V|A,W)",
+    "I(A;V|U)",
+    "I(A;W|U)",
+    "H(A|U,V,W)"
+  ],
+  "coefficients": {
+    "1": "-2",
+    "2": "-1",
+    "3": "1",
+    "8": "-1",
+    "9": "1",
+    "10": "1",
+    "11": "-1",
+    "12": "1",
+    "28": "-1",
+    "33": "2",
+    "34": "1",
+    "35": "-1",
+    "36": "-1",
+    "52": "1"
+  },
+  "mutation_rejected": true,
+  "limitation": "Does not assert that a suitable A exists for arbitrary cyclic schemes."
+}
