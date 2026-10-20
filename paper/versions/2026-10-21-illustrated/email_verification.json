@@ -1,0 +1,73 @@
+{
+  "base_commit": "2c8952531a7169a6adff600825ee3e475dcbcd3c",
+  "output": "output/pdf/cyclic_secret_sharing_paper_illustrated_email.pdf",
+  "sha256": "5109586187630cb57996f9b9237b0fba7aebd3b44070be3165f5ea927958617c",
+  "content_change": "Clickable author email directly below the author name; title spacing adjusted to retain prior pagination.",
+  "source_and_pdf_text_comparison": "All other content is unchanged; page-by-page text matches after removal of the added email.",
+  "original_tracked_files_checked": 939,
+  "all_original_tracked_files_byte_identical": true,
+  "previous_pdf_hashes": {
+    "output/pdf/cyclic_secret_sharing_paper.pdf": "6ce33e1b3818cd1a0dcc22079c8b1ed734ddb378b602aefa8d02665c9ae1b654",
+    "output/pdf/cyclic_secret_sharing_paper_illustrated.pdf": "463013b5ada0f78f3ca56c489bf6af27afe40b722ea6e713af50a0d6fd6392da",
+    "output/pdf/cyclic_secret_sharing_paper_revised.pdf": "fd6bcda3b909be7f15f25090b9c86c20fc00b86747eba1e53f85aced82c13531",
+    "output/pdf/cyclic_secret_sharing_source.zip": "a0726e142127cfc528f451725fa4f9b7d6f4ca73c03d2f864ed9d9567ebf2c9d",
+    "output/pdf/cyclic_secret_sharing_supplement.pdf": "f7888510c6122ffa8ffe08fa8ed51f46c59608af1a56e5cbd7a41f71c736da23"
+  },
+  "pdf_audit": {
+    "pages": 15,
+    "page_size": "US Letter",
+    "body_font": "Times New Roman 10 pt",
+    "math_fonts": "newtxmath, vector Type 1 mathematics",
+    "embedded_fonts": {
+      "/IHAIZV+TimesNewRomanPSMT": true,
+      "/BZIVMZ+TimesNewRomanPS-BoldMT": true,
+      "/AKHCZK+NewTXMI": true,
+      "/VDVGTR+txsys": true,
+      "/CAFSZL+CMR9": true,
+      "/DDIEWW+txmiaX": true,
+      "/FKPJSN+CMR10": true,
+      "/PVTTLK+txsyb": true,
+      "/NOMARO+CMR7": true,
+      "/KPXLOM+NewTXMI7": true,
+      "/UTACNV+txexs": true,
+      "/IXFAWU+TimesNewRomanPS-ItalicMT": true,
+      "/FZDNHS+CMR12": true,
+      "/JAGKKY+txsya": true,
+      "/DZGKAF+CMR5": true,
+      "/TQTHRL+LMSans10-Regular": true,
+      "/YEUUOC+LMSans9-Regular": true
+    },
+    "links": 84,
+    "characters_outside_body": 0,
+    "missing_glyph_or_replacement_characters": false
+  },
+  "mailto_annotation": "mailto:T.Julsgaard@proton.me",
+  "visual_review": {
+    "status": "passed",
+    "reviewer": "Codex, AI-assisted inspection",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "method": "All 15 pages rendered with Poppler at 1400 pixels and inspected in ordered contact sheets; title page additionally inspected at full-page resolution.",
+    "observations": [
+      "Email is directly below the name and above the affiliation.",
+      "Introductory figure and complete explanation still fit on page 2.",
+      "No clipping, overlapping text or missing glyphs observed."
+    ]
+  },
+  "research_check_scope": "No mathematical text changed. The previous research checks were not rerun for this contact-information edit."
+}
