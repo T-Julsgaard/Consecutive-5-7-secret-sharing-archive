@@ -442,3 +442,24 @@ scope and independent reviews: notes/unrestricted_sprint_piece9.md,
 notes/sprint9_mixing_geometry.md and notes/sprint9_spectral_review.md.
 No stronger published cyclic (5,7) frontier is asserted from this literature
 check, and no manuscript result is promoted on this basis.
+
+## Tenth focused piece: conditional four-participant structure
+
+20 October 2026. The residual access structure with minimal authorized sets
+UT,VT,UVW is prior structure #12 in D.R. Stinson, *An Explication of Secret
+Sharing Schemes*, Designs, Codes and Cryptography 2 (1992), 357--390,
+Table 1. Theorem 6.1 gives the classical nonideal lower bound, and Theorem 8.1
+attains its ordinary maximum-share complexity 3/2. Map P1=U,P2=T,P3=V,P4=W.
+This is not the full king-and-pawns structure. Neither the familiar optimum
+nor its scalar construction decides our full conditional entropy profile.
+[Primary paper](https://www.terpconnect.umd.edu/~abarg/626/Stinson%20Secret%20Sharing%2092.pdf).
+
+The joint-copy operation is the ordinary conditional independent-copy lemma.
+The 3,360 checked atomic conditioned Zhang--Yeung rows use the same standard
+formula cited in piece 8, with continuity on the almost-entropic cone. These
+are prior information-theoretic tools, not new inequalities of this project.
+The finite nonlinear three-share control is derived and independently checked
+directly; no historical novelty claim is made for its elementary primitive.
+It realizes only the exact S,U,V,T marginal, not W or a cyclic scheme.
+See notes/unrestricted_sprint_piece10.md. This focused source audit does not
+assert an exhaustive priority review or any stronger published frontier.

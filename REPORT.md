@@ -671,3 +671,40 @@ quantities using all cyclic participants with a closed, rigorous proof.
 
 Full theorem, exact controls, reviews and research decision:
 `notes/unrestricted_sprint_piece9.md`. Stable manuscript preserved; no push.
+
+## 18. Quantitative local problem and nonlinear marginal, piece 10
+
+20 October 2026. **The unrestricted bounds remain 50/33 to 8/5.**
+No full endpoint realization, improved lower bound or better cyclic scheme
+was established. The paper and stable branch remain unchanged.
+
+Conditioning on E=(X1,X2,X4) gives the known four-participant access structure
+UT,VT,UVW on U=X0,V=X5,T=X3,W=X6. Its exact endpoint profile forces
+I(U;V|S,T,E)=0 and simultaneous private-pair completions. A local linear-lift
+obstruction isolates a common-subspace step that arbitrary variables need
+not satisfy. The familiar four-participant 3/2 bound still has slack 1/33.
+
+An actual nonlinear control now realizes ALL endpoint marginal coordinates
+on S,U,V,T at scale 33: secret 33 bits, shares 50 bits, UV 84 bits, total
+117 bits. It retains privacy, UT/VT decoding and the Markov relation, yet
+I(U;V)=16 bits with no nonconstant deterministic common function. Two separate
+enumerators verify its elementary blocks and tensor entropy calculation.
+This closes a common-part shortcut at the exact numerical marginal. There
+is no W, so it is not the full conditional endpoint or a seven-party scheme.
+
+The targeted joint-copy relaxation is exactly feasible even with all 679
+Shannon rows and 3,360 specified conditioned atomic Zhang--Yeung rows.
+Independent rational checks accept the point; this is only a relaxation
+certificate, not an almost-entropic or actual-scheme realization. Separately,
+all independent noise padding preserving the qualitative face is classified
+by H(Y_A)=min(|A|,5)q, including nonlinear/nonuniform noise.
+
+The next concrete question is whether the full local constraints force
+H(W|E)+H(U|E)+H(V|E)+H(S)<=2H(UV|E), equivalently r<=D. This remains
+UNPROVED; the endpoint violates it by 7/33 and the F17 comparison saturates
+it. A robust/almost-entropic proof or an actual nonlinear W completion would
+be useful. Finite compatible biclique/coloring conditions provide a structural
+target, without excluding approaching schemes.
+
+Full results, limitations, verification and decision:
+`notes/unrestricted_sprint_piece10.md`. No manuscript integration or push.

@@ -761,3 +761,52 @@ No main bound change or manuscript edit. All new checks use the Python standard 
 bounded local CPU, no new LP or paid/remote compute. Main checkpoint:
 notes/unrestricted_sprint_piece9.md. Local commits, stop focused piece,
 heartbeat paused between reports, no push.
+
+## Focused quantitative local piece 10: 20 October 2026
+
+Investigated the numerical r/D and J/D discrepancy from piece 9. Contracting
+E22 leaves U0,V5,T3,W6 and S, with minimal authorized sets UT,VT,UVW. This is
+Stinson's 1992 structure #12; its classical maximum complexity
+3/2 does not settle the particular full entropy profile. Exact 32-coordinate
+extraction gives I(U;V|S,T,E)=0 and private-pair completion. A graph-of-lifts
+proof excludes the profile for linear sources only; it adds no global result.
+
+A targeted necessary copy design, joint (U',V') copying (U,V) over (S,T), admits an
+exact rational seven-label point with 44 equalities, 679 Shannon rows and 3,360 distinct
+atomic ZY rows conditioned on arbitrary remaining labels. Separately rebuilt
+Fraction constraints and mutation control pass. Closure justification uses
+copies on each conditional E law and bounded extensions/subsequence limits,
+not an assumption that arbitrary closed-cone projections are closed. This
+relaxation is feasible; actual entropy/scheme existence remains unresolved.
+
+Proved arbitrary finite independent padding preserving all authorized-five
+independence and private-five reversibility necessarily has threshold-five
+entropy H(Y_A)=min(|A|,5)q. Its (D,J,r) increment (2q,0,q) cannot break either
+proposed inequality for a base satisfying it. Nonlinear/nonuniform/asymmetric
+noise is covered; coupled decoder/support changes are not classified.
+
+Constructed an ACTUAL nonlinear four-label control with exact endpoint
+marginal S,U,V,T. For m=4 or 2, sample S,c uniformly in Z_m and k,i,j as independent bits;
+T=(c,k), U=(S-c,i), V=(S-c-k*g(j),j), with g=1+j for m=4 and g=1 for m=2.
+Sixteen m=4 blocks plus one m=2 block give S=33, U/V/T=50, UV=84,
+UT/VT=100, full=117 bits. UV is private, UT/VT decode S, SUV determines T,
+and U independent T, V independent T, U independent V given ST all hold.
+UV support is connected in each block and product, so all common functions
+are constant despite I(U;V)=16 bits.
+Independent enumerators check all 16 marginal laws on 128+32 outcomes and tensor
+match. This defeats the common-part shortcut even at the exact numbers.
+No W or other cyclic shares supplied; no better cyclic construction claimed.
+
+Finite alphabet-endpoint assumptions also yield compatible biclique partitions
+and secret-dependent W coloring conditions on a b^50-by-b^50 graph of degree b^34,
+with b^17-by-b^17 rectangles. W palette counts yield an AVERAGED entropy requirement;
+individual E-fiber W entropy need not be 42 log(b). These are finite necessary conditions,
+not robust exclusion. The precise next candidate Q is HW+HU+HV+HS<=2HUV under full
+local premises, equivalent to r<=D/nonpositive triple interaction information. It is UNPROVED;
+the endpoint violates it by 7/33, and F17 saturates it. Pursue actual W compatibility or a closed
+inequality; avoid growing searches absent a mechanism.
+
+Bounds unchanged at 50/33 to 8/5; no endpoint nonattainment or infimum improvement.
+Full checkpoint: notes/unrestricted_sprint_piece10.md. Standard-library exact
+checks; one small SciPy LP capped at 20 seconds. Stable manuscript preserved. Local
+commits only; stop after this focused piece, no push/publication.
