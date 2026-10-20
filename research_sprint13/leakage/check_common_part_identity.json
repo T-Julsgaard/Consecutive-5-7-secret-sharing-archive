@@ -1,0 +1,10 @@
+{
+  "verified": true,
+  "entropy_labels": 6,
+  "formal_integer_identities": 4,
+  "general_functional_criterion": "Delta <= H(A|U)+H(A|V)+I(U;V|A)+I(U;T)+I(U;V|ST)+I(S;W|T) when H(A|UV)=0",
+  "common_function_consequence": "I(A;W)=0 and Delta=I(U;V|A)-I(U;V|AW) under the stated exact premises",
+  "product_block_consequence": "I(U;V|A)=0 implies Q for every admissible W",
+  "endpoint_common_function_entropy_bound": "H(A|E) <= 9/33 when H(S)=1",
+  "scope": "Sufficient source-law criterion and identity audit only; no unrestricted improvement or priority claim."
+}

@@ -1,0 +1,64 @@
+{
+  "verified": true,
+  "controls": {
+    "binary": {
+      "secrets": 2,
+      "U_symbols": 4,
+      "V_symbols": 4,
+      "T_symbols": 4,
+      "W_symbols": 4,
+      "positive_rows": 32,
+      "decoder_rectangles": 8,
+      "UV_edges": 16,
+      "probability_values": [
+        "1/32"
+      ]
+    },
+    "old_quaternary": {
+      "secrets": 4,
+      "U_symbols": 8,
+      "V_symbols": 8,
+      "T_symbols": 8,
+      "W_symbols": 4,
+      "positive_rows": 128,
+      "decoder_rectangles": 32,
+      "UV_edges": 32,
+      "probability_values": [
+        "1/128"
+      ]
+    },
+    "alternative_quaternary": {
+      "secrets": 4,
+      "U_symbols": 8,
+      "V_symbols": 8,
+      "T_symbols": 8,
+      "W_symbols": 4,
+      "positive_rows": 128,
+      "decoder_rectangles": 32,
+      "UV_edges": 32,
+      "probability_values": [
+        "1/128"
+      ]
+    },
+    "nonuniform_control": {
+      "secrets": 4,
+      "U_symbols": 16,
+      "V_symbols": 8,
+      "T_symbols": 8,
+      "W_symbols": 8,
+      "positive_rows": 256,
+      "decoder_rectangles": 32,
+      "UV_edges": 64,
+      "probability_values": [
+        "1/192",
+        "1/384"
+      ]
+    }
+  },
+  "independently_rejected_mutations": [
+    "constant_W",
+    "secret_in_W",
+    "perturbed_probability"
+  ],
+  "scope": "Exact finite local normal-form equivalence checked on actual controls; no new scheme, entropy bound, or almost-entropic normal form asserted."
+}

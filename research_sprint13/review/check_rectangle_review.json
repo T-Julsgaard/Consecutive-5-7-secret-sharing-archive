@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "positive_rows": 64,
+  "probabilities": [
+    "1/48",
+    "1/96"
+  ],
+  "entire_law_reconstructed": true,
+  "all_label_balance_fibers_verified": true,
+  "probability_mutation_rejected": true,
+  "scope": "Independent actual-law control of the finite uniform-secret rectangle model, with nonuniform share and full-row probabilities."
+}

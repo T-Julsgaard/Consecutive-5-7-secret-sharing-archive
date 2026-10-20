@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "unconditional_formal_identities": 3,
+  "common_conditioned_formal_identities": 3,
+  "mutation_rejected": true,
+  "forced_endpoint_delta": "7/33",
+  "forced_endpoint_defect_budget": "0",
+  "old_quaternary_control": {
+    "UV_connected": true,
+    "I_U_V_bits": 1,
+    "W_independent_of_UV": true,
+    "L_bits": 0,
+    "Delta_bits": 0,
+    "optimized_tension_strictly_positive": "By finite cardinality bound and zero-tension Markov-chain contradiction.",
+    "consequence": "The standalone cap C^1(U;V)<=3L is false even under all previously verified local premises."
+  },
+  "conclusion": "Delta<=C^1(U;V)+G for arbitrary finite variables; conditional version allows A generated from U,V,E.",
+  "robust_scope": "Every normalized profile-converging sequence has liminf C^1(U;V|E)/H(S)>=7/33, without assuming fixed alphabet sizes or continuity of the optimized quantity.",
+  "limitation": "No upper bound on this optimized tension for all cyclic schemes is proved."
+}

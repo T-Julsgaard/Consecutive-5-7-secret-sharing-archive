@@ -1,0 +1,47 @@
+{
+  "verified": true,
+  "contexts": [
+    {
+      "field": 17,
+      "H_K": 2,
+      "e_U": 1,
+      "e_V": 1,
+      "I_K_W": 2,
+      "common_W_UV_dimension": 2,
+      "fresh_copy_noise_dimension": 5,
+      "eight_leakage_defects": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "support_recurrence_verified": true
+    },
+    {
+      "field": 101,
+      "H_K": 2,
+      "e_U": 1,
+      "e_V": 1,
+      "I_K_W": 2,
+      "common_W_UV_dimension": 2,
+      "fresh_copy_noise_dimension": 5,
+      "eight_leakage_defects": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "support_recurrence_verified": true
+    }
+  ],
+  "scope": "Sharpness of coefficient one in I(K;W)<=e_U+e_V for a legitimate tightened conditional-copy source in actual schemes.",
+  "limitation": "Does not disprove L3, exclude joint leakage/cost improvements, or improve the main bounds."
+}

@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "formal_integer_identities": 2,
+  "auxiliary_markov": "A independent of S,T,W given U,V",
+  "leakage_terms": 7,
+  "tension_terms": 10,
+  "inequality": "Delta <= I(A;V|U)+I(A;U|V)+I(U;V|A)+G",
+  "G": "I(U;T)+I(U;V|S,T)+I(S;W|T)",
+  "optimized_consequence": "Delta <= C1(U;V)+G for finite source laws",
+  "scope": "Reduction to an established source functional, not a new lower bound; a universal C1<=3L cap is refuted by the separate old-core control."
+}
