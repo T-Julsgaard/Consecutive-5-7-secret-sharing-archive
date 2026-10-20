@@ -1,5 +1,17 @@
 # Cyclic-consecutive secret sharing: verified 8/5 upper bound
 
+**Five exact unrestricted cases:** c(5,8)=c(6,9)=c(6,10)=7/4 and
+c(7,11)=c(8,13)=2. The latest path-and-square construction resolves
+(5,8) and (6,10), with a common nine-inequality lower proof. The graph
+method is prior ladder/prism methodology; the original cyclic rules and
+parameter boundaries are checked explicitly.
+[Proof, attribution and scope](notes/ladder_exact_cases.md).
+
+```
+python family_bounds/ladder_cover.py
+python family_bounds/check_ladder_identity.py
+```
+
 **Stronger second family:** c(k,k+3)>=7/4 for all k>=5, and >=37/20 for
 all k>=7. Also c(9,12)>=89/48. This determines when the circle-versus-line
 comparison changes direction in that entire family. See
