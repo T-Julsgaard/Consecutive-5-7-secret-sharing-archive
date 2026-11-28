@@ -1,11 +1,15 @@
 # Cyclic-consecutive secret sharing: verified 8/5 upper bound
 
-**[Read the illustrated paper](output/pdf/cyclic_secret_sharing_paper.pdf)**
-or **[download the reproducibility package](output/pdf/cyclic_secret_sharing_source.zip)**.
-The manuscript has 12 pages, three vector figures, complete arguments and
-an AI assistance disclosure. [Editable text](paper/manuscript.md),
-[production instructions](paper/README.md), matrices and exact certificates
-are included in this repository.
+**[Read the revised paper](output/pdf/cyclic_secret_sharing_paper_revised.pdf).**
+The revision uses the Erdős LaTeX template and includes all three vector
+figures, the proofs and a verification appendix.
+[Editable LaTeX](paper/revised/cyclic_secret_sharing_paper_revised.tex) and
+[build instructions](paper/README.md) are included.
+
+The [original paper](output/pdf/cyclic_secret_sharing_paper.pdf),
+its [editable text](paper/manuscript.md), and its
+[reproducibility package](output/pdf/cyclic_secret_sharing_source.zip) are
+also available.
 
 There are seven participants 0,...,6 modulo 7. A coalition is authorized iff it
 contains five cyclically consecutive participants. Equivalently its minimal
