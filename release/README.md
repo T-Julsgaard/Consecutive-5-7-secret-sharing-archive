@@ -9,12 +9,13 @@ It addresses the open problem at the end of Herranz and Sáez,
 [(k,n)-Consecutive access structures](https://doi.org/10.1007/s10623-025-01651-7)
 (Designs, Codes and Cryptography, 2025), who left this case between 3/2 and
 13/8. Besides the matching linear bound, the paper proves that no finite
-scheme reaches 3/2. Whether the optimum is strictly above 3/2 for all
-schemes remains open.
+scheme reaches 3/2. Whether the infimum over all schemes is strictly above
+3/2 remains open.
 
 The repository contains two directories: `src/paper/` is the paper and its
 LaTeX source, while `src/verification/` holds the scheme and the exact checks
-the paper relies on.
+the paper relies on. The paper and this repository at v1.1 are archived on
+Figshare as [doi:10.6084/m9.figshare.35151964](https://doi.org/10.6084/m9.figshare.35151964).
 
 To run the checks with Python 3.12:
 

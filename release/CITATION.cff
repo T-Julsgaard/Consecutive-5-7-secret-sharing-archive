@@ -5,6 +5,7 @@ authors:
   - family-names: Julsgaard
     given-names: Thomas
     orcid: "https://orcid.org/0009-0002-2074-6320"
+doi: "10.6084/m9.figshare.35151964"
 repository-code: "https://github.com/T-Julsgaard/Consecutive-5-7-secret-sharing"
 license:
   - CC-BY-4.0
@@ -23,4 +24,7 @@ preferred-citation:
       given-names: Thomas
       orcid: "https://orcid.org/0009-0002-2074-6320"
   year: 2026
+  doi: "10.6084/m9.figshare.35151964"
+  publisher:
+    name: Figshare
   notes: "Preprint. Not yet peer reviewed."
