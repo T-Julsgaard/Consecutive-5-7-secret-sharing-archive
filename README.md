@@ -1,83 +1,30 @@
-# Cyclic-consecutive secret sharing: verified 8/5 upper bound
+# Optimal linear sharing for five consecutive participants
 
-Thomas Julsgaard · ORCID [0009-0002-2074-6320](https://orcid.org/0009-0002-2074-6320)
+Seven participants sit on a circle, and a coalition can recover the secret
+exactly when it contains five consecutive participants. The
+[paper](src/paper/cyclic_secret_sharing_paper.pdf) gives a perfect linear scheme
+with ratio 8/5, improving the previous upper bound 13/8. The ratio 8/5 is
+optimal for linear schemes, and no finite perfect scheme reaches 3/2. The
+unrestricted optimum remains open in [3/2, 8/5].
 
-**[Read the paper](output/pdf/cyclic_secret_sharing_paper_revised.pdf).**
-It includes three vector figures, the proofs and a verification appendix.
-[Editable LaTeX](paper/revised/cyclic_secret_sharing_paper_revised.tex) and
-[build instructions](paper/README.md) are included.
+The repository has three folders:
+`src/paper/` holds the paper, its LaTeX source and figures;
+`src/verification/` holds the scheme, the certificates and the checks the
+paper relies on; and `src/research/` is the full research workspace, including
+searches that did not succeed.
 
-There are seven participants 0,...,6 modulo 7. A coalition is authorized iff it
-contains five cyclically consecutive participants. Equivalently its minimal
-authorized coalitions are the complements of adjacent pairs. The objective
-c(5,7) is the infimum of max_i log|share_i|/log|secret| over finite perfect schemes.
-
-The verified current result is 3/2<=c(5,7)<=8/5, and linear complexity is exactly 8/5.
-No finite perfect scheme attains 3/2; the unrestricted infimum remains open.
-The main scheme over F_17 has secret dimension 5, randomness 38, and eight field
-elements per participant. REPORT.md leads with the result and its limitations;
-SOURCES.md and the track notes contain proofs, prior art and unsuccessful work.
-The manuscript has not yet undergone independent human peer review or
-journal submission. Earlier research notes record their status at the time
-they were written.
-
-## Reproduce the main result
-
-Python 3.12 is sufficient; these commands use only the standard library:
+To run the checks with Python 3.12 (standard library only):
 
 ```
-python -m unittest discover -s tests -v
-python graph_round2/component_lift.py --field 17
-python make_dual.py graph_round2/component_lift_F17.json --output constructions/cyclic_5_7_8_5.json
-python verify_scheme.py graph_round2/component_lift_F17.json constructions/cyclic_5_7_8_5.json --output certificates/eight_fifths_F17_verification.json
-python entropy/check_extensions.py --ci entropy/graph_ci_certificate.json
+cd src/verification
+python -m unittest discover -s tests
+python construction/component_lift.py --field 17
+python verify_scheme.py construction/component_lift_F17.json construction/cyclic_5_7_8_5.json
+python nonattainment/check_face.py
+python nonattainment/check_dm.py nonattainment/dm_single_farkas.json
+python lower_bound/check_extensions.py --ci lower_bound/graph_ci_certificate.json
 ```
 
-The last command verifies the matching LINEAR lower bound; it is not an
-unrestricted entropy lower bound. The main JSON matrices specify every share
-row, with secret columns first and randomness columns afterward. Independent
-uniform field coordinates are used. The verifier checks every coalition via
-rank(M_A)-rank(M_A,randomness), accepting only full recovery or zero leakage.
-It imports no construction-side elimination code. The code-dual exporter takes
-an explicit input/output; running it with no arguments preserves the old 13/8
-baseline reproduction command.
-
-The deterministic F_17 formula and determinant
-certificate are in graph_round2/component_lift.py and its adjacent JSON files.
-The original F_101 lift is independently regenerated with
-`python entropy_round2/quotient_lift.py --make-scheme`.
-
-## Additional exact checks and history
-
-```
-python entropy/check_certificate.py
-python entropy/check_extensions.py
-python endpoint_round3/check_face.py
-python endpoint_round3/check_dm.py higher_entropy_round3/dm_single_farkas.json
-python entropy/check_ak.py entropy/ak_disjoint_uniform.json
-python entropy_round2/check_graph_face.py
-python graph/verify_ideal_barrier.py
-python graph/optimal_cover_rigidity.py
-python baseline_round2/check_joint_compression.py
-python copy_extensions/check.py copy_extensions/fixed_point_results.json
-python graph/verify_piece_search.py
-```
-
-The previous 13/8 matrices and cover generators remain in graph/ and
-constructions/cyclic_5_7_13_8.json. NumPy/SciPy are needed only for exploratory
-searches and large scans, not the main construction or its exact verification.
-Search scopes and commands are documented in notes/entropy.md,
-notes/entropy_round2.md, notes/graph.md and notes/higher_entropy.md. The complete
-original objective is preserved in OBJECTIVE.md.
-
-The nonattainment check uses the prior Double Markov lemma, not a generic
-common-information assumption. Its six exact source terms imply an impossible
-sum over seven rotations. This rules out finite attainment and does not
-exclude a family approaching 3/2. See notes/endpoint_nonattainment.md.
-
-## Licence
-
-The code is released under the [MIT License](LICENSE). The paper, its figures
-and the data files (the JSON matrices, constructions and certificates) are
-released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-To cite this work, see [CITATION.cff](CITATION.cff).
+Code: [MIT License](LICENSE). Paper, figures and data:
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The paper has not
+yet been peer reviewed. To cite it, see [CITATION.cff](CITATION.cff).

@@ -1,7 +1,15 @@
-.deps/
+# Python
 __pycache__/
 *.pyc
 .pytest_cache/
-tmp/
+.deps/
 
-output/release/
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Local scratch and old release builds
+tmp/
+**/output/release/
