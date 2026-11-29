@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the paper as below."
-title: "Optimal linear sharing for five consecutive participants: paper, code and certificates"
+title: "Optimal linear secret sharing for five consecutive participants: paper, code and certificates"
 authors:
   - family-names: Julsgaard
     given-names: Thomas
@@ -17,7 +17,7 @@ keywords:
   - entropy inequalities
 preferred-citation:
   type: unpublished
-  title: "Optimal linear sharing for five consecutive participants"
+  title: "Optimal linear secret sharing for five consecutive participants"
   authors:
     - family-names: Julsgaard
       given-names: Thomas
