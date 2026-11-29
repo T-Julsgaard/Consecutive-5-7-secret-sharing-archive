@@ -24,5 +24,4 @@ python lower_bound/check_extensions.py --ci lower_bound/graph_ci_certificate.jso
 ```
 
 The code is under the [MIT License](LICENSE) and the paper and data under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The paper has not
-yet been peer reviewed.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
