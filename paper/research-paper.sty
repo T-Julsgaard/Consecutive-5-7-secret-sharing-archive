@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{erdos-paper}
+\ProvidesPackage{research-paper}
 
 \RequirePackage[T1]{fontenc}
 \RequirePackage{lmodern}
@@ -8,8 +8,8 @@
 \RequirePackage{fancyhdr}
 \RequirePackage{xcolor}
 \RequirePackage[colorlinks=true]{hyperref}
-\definecolor{erdoslink}{RGB}{25,31,115}
-\hypersetup{allcolors=erdoslink}
+\definecolor{paperlink}{RGB}{25,31,115}
+\hypersetup{allcolors=paperlink}
 
 \numberwithin{equation}{section}
 \newtheorem{theorem}{Theorem}[section]
@@ -24,7 +24,7 @@
 
 % Separate several authors with \and. It prints as "and" in the byline
 % and the running heads, which also drop any \thanks footnotes.
-\newcommand{\erdos@and}{\unskip\space and\space\ignorespaces}
+\newcommand{\rp@and}{\unskip\space and\space\ignorespaces}
 \pdfstringdefDisableCommands{\def\and{and }}
 
 % Pages carry only a centered page number by default. Both of these are
@@ -32,47 +32,47 @@
 % page, and \runningtitle{...} turns on running heads. With twoside, heads
 % alternate the authors' full names on even pages (\runningauthor{...}
 % shortens a long list) and the running title on odd pages.
-\newif\iferdos@heads
-\newcommand{\erdos@context}{}
-\newcommand{\erdos@runningtitle}{}
-\newcommand{\erdos@runningauthor}{{\let\thanks\@gobble\let\and\erdos@and\@author}}
-\newcommand{\papercontext}[1]{\gdef\erdos@context{#1}}
-\newcommand{\runningtitle}[1]{\gdef\erdos@runningtitle{#1}\global\erdos@headstrue}
-\newcommand{\runningauthor}[1]{\gdef\erdos@runningauthor{#1}\global\erdos@headstrue}
+\newif\ifrp@heads
+\newcommand{\rp@context}{}
+\newcommand{\rp@runningtitle}{}
+\newcommand{\rp@runningauthor}{{\let\thanks\@gobble\let\and\rp@and\@author}}
+\newcommand{\papercontext}[1]{\gdef\rp@context{#1}}
+\newcommand{\runningtitle}[1]{\gdef\rp@runningtitle{#1}\global\rp@headstrue}
+\newcommand{\runningauthor}[1]{\gdef\rp@runningauthor{#1}\global\rp@headstrue}
 
 % \paperlicense{...} prints an unmarked footnote on the first page, such as
 % a copyright and licence statement.
-\newcommand{\erdos@license}{}
-\newcommand{\paperlicense}[1]{\gdef\erdos@license{#1}}
+\newcommand{\rp@license}{}
+\newcommand{\paperlicense}[1]{\gdef\rp@license{#1}}
 
 % \authorinfo{Name}{ORCID iD} adds one author to the closing author block,
 % printed after the references. Leave the second argument empty for an
 % author without an ORCID iD. Repeat the command for each author.
-\newcommand{\erdos@authorinfo}{}
-\newcommand{\authorinfo}[2]{\g@addto@macro\erdos@authorinfo{\erdos@printauthor{#1}{#2}}}
-\newcommand{\erdos@printauthor}[2]{%
+\newcommand{\rp@authorinfo}{}
+\newcommand{\authorinfo}[2]{\g@addto@macro\rp@authorinfo{\rp@printauthor{#1}{#2}}}
+\newcommand{\rp@printauthor}[2]{%
   \par\medskip\noindent\textsc{#1}%
   \if\relax\detokenize{#2}\relax\else
     \\ORCID: \href{https://orcid.org/#2}{\nolinkurl{https://orcid.org/#2}}%
   \fi\par}
-\AtEndDocument{\ifx\erdos@authorinfo\@empty\else
-  \par\bigskip{\small\erdos@authorinfo}\fi}
+\AtEndDocument{\ifx\rp@authorinfo\@empty\else
+  \par\bigskip{\small\rp@authorinfo}\fi}
 
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyhead[CE]{\iferdos@heads\small\scshape\erdos@runningauthor\fi}
-\fancyhead[CO]{\iferdos@heads\small\scshape\erdos@runningtitle\fi}
+\fancyhead[CE]{\ifrp@heads\small\scshape\rp@runningauthor\fi}
+\fancyhead[CO]{\ifrp@heads\small\scshape\rp@runningtitle\fi}
 \fancyfoot[C]{\small\thepage}
 
-\fancypagestyle{erdosfirst}{%
+\fancypagestyle{paperfirst}{%
   \fancyhf{}%
-  \fancyhead[C]{\small\erdos@context}%
+  \fancyhead[C]{\small\rp@context}%
   \fancyfoot[C]{\small\thepage}%
 }
 
 \renewcommand{\maketitle}{%
-  \thispagestyle{erdosfirst}%
+  \thispagestyle{paperfirst}%
   \hypersetup{pdftitle={\@title},pdfauthor={\@author}}%
   \vspace*{32pt}%
   {\centering
@@ -80,12 +80,12 @@
       \centering
       {\LARGE\bfseries\@title\par}%
       \vspace{10pt}%
-      {\normalsize\let\and\erdos@and By \textsc{\@author}\par}%
+      {\normalsize\let\and\rp@and By \textsc{\@author}\par}%
     \end{minipage}\par
   }%
   \@thanks\global\let\@thanks\@empty
-  \ifx\erdos@license\@empty\else
-    {\renewcommand{\thefootnote}{}\footnotetext{\erdos@license}}%
+  \ifx\rp@license\@empty\else
+    {\renewcommand{\thefootnote}{}\footnotetext{\rp@license}}%
   \fi
   \vspace{42pt}%
 }

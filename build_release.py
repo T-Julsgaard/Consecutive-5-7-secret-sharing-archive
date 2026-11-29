@@ -21,7 +21,7 @@ FILES = [
     # Paper
     ('paper/cyclic_secret_sharing_paper.pdf', 'src/paper/cyclic_secret_sharing_paper.pdf'),
     ('paper/cyclic_secret_sharing_paper.tex', 'src/paper/cyclic_secret_sharing_paper.tex'),
-    ('paper/erdos-paper.sty', 'src/paper/erdos-paper.sty'),
+    ('paper/research-paper.sty', 'src/paper/research-paper.sty'),
     *[(f'paper/figures/{name}.{ext}', f'src/paper/figures/{name}.{ext}')
       for name in ('access', 'atoms', 'cycle') for ext in ('pdf', 'svg')],
     # Exact checker, duality code and their tests

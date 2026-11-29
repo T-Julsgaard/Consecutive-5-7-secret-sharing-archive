@@ -4,7 +4,7 @@
 
 The [PDF](cyclic_secret_sharing_paper.pdf) is built from the
 [editable manuscript](cyclic_secret_sharing_paper.tex), which uses the sibling
-style file `erdos-paper.sty` and the three vector PDFs in `figures/`. Editable
+style file `research-paper.sty` and the three vector PDFs in `figures/`. Editable
 SVG versions of the figures are in the same folder. Build it from this folder:
 
     tectonic -X compile cyclic_secret_sharing_paper.tex
