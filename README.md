@@ -1,10 +1,17 @@
-# Optimal linear sharing for five consecutive participants
+# Consecutive-5-7-secret-sharing
 
 This repository contains a [paper](src/paper/cyclic_secret_sharing_paper.pdf)
-on secret sharing among seven participants on a circle, where any five
-consecutive participants can recover the secret. It gives a linear scheme with
-ratio 8/5, improving the previous bound 13/8, shows that 8/5 is optimal for
-linear schemes, and proves that no finite scheme reaches 3/2.
+and exact verification for an optimal 8/5 linear secret-sharing scheme in
+which any five consecutive participants of seven on a circle recover the
+secret.
+
+It addresses the open problem at the end of Herranz and Sáez,
+[(k,n)-Consecutive access structures](https://doi.org/10.1007/s10623-025-01651-7)
+(Designs, Codes and Cryptography, 2025). For this case they reached an upper
+bound of 13/8 but could not prove a lower bound above 3/2. The paper lowers
+the upper bound to 8/5, shows that no linear scheme does better, and proves
+that no finite scheme reaches 3/2. Whether the optimum is strictly above 3/2
+for all schemes remains open.
 
 The repository contains three directories: `src/paper/` is the paper and its
 LaTeX source, `src/verification/` holds the scheme and the exact checks the
