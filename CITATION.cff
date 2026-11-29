@@ -5,6 +5,7 @@ authors:
   - family-names: Julsgaard
     given-names: Thomas
     orcid: "https://orcid.org/0009-0002-2074-6320"
+repository-code: "https://github.com/T-Julsgaard/Consecutive-5-7-secret-sharing"
 license:
   - CC-BY-4.0
   - MIT

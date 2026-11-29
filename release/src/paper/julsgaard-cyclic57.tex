@@ -11,6 +11,7 @@
 
 \DeclareMathOperator{\rank}{rank}
 \newcommand{\F}{\mathbb F_{17}}
+\newcommand{\repourl}{\url{https://github.com/T-Julsgaard/Consecutive-5-7-secret-sharing}}
 
 \begin{document}
 \raggedbottom
@@ -380,9 +381,10 @@ available at equality. Whether a sequence of finite schemes can approach
 
 \subsection*{Data and code availability}
 
-The accompanying repository contains the matrices, exact certificates,
-verification programs, manuscript source and editable figures. The code is
-released under the MIT License; the paper, figures and data are released
+The matrices, exact certificates, verification programs, manuscript source
+and editable figures are in the accompanying repository,
+\begin{center}\repourl.\end{center}
+The code is released under the MIT License; the paper, figures and data are released
 under CC BY 4.0.
 
 \subsection*{AI assistance}
@@ -427,8 +429,8 @@ all seven exceptional entropies left free.
 
 \subsection{Commands and expected outcomes}
 
-Run the following from the folder \path{src/verification} of the
-repository with Python 3.12.
+Run the following with Python 3.12 from the folder
+\path{src/verification} of the repository \repourl.
 \begin{enumerate}
   \item \verb|python construction/component_lift.py --field 17|\newline
     Writes the dual-graph scheme and its determinant certificate,
