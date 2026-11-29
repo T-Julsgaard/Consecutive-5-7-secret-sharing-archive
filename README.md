@@ -1,19 +1,17 @@
 # Optimal linear sharing for five consecutive participants
 
-Seven participants sit on a circle, and a coalition can recover the secret
-exactly when it contains five consecutive participants. The
-[paper](src/paper/cyclic_secret_sharing_paper.pdf) gives a perfect linear scheme
-with ratio 8/5, improving the previous upper bound 13/8. The ratio 8/5 is
-optimal for linear schemes, and no finite perfect scheme reaches 3/2. The
-unrestricted optimum remains open in [3/2, 8/5].
+This repository contains a [paper](src/paper/cyclic_secret_sharing_paper.pdf)
+on secret sharing among seven participants on a circle, where any five
+consecutive participants can recover the secret. It gives a linear scheme with
+ratio 8/5, improving the previous bound 13/8, shows that 8/5 is optimal for
+linear schemes, and proves that no finite scheme reaches 3/2.
 
-The repository has three folders:
-`src/paper/` holds the paper, its LaTeX source and figures;
-`src/verification/` holds the scheme, the certificates and the checks the
-paper relies on; and `src/research/` is the full research workspace, including
-searches that did not succeed.
+The repository contains three directories: `src/paper/` is the paper and its
+LaTeX source, `src/verification/` holds the scheme and the exact checks the
+paper relies on, and `src/research/` is the original research workspace,
+including the searches that did not succeed.
 
-To run the checks with Python 3.12 (standard library only):
+To run the checks with Python 3.12:
 
 ```
 cd src/verification
@@ -25,6 +23,6 @@ python nonattainment/check_dm.py nonattainment/dm_single_farkas.json
 python lower_bound/check_extensions.py --ci lower_bound/graph_ci_certificate.json
 ```
 
-Code: [MIT License](LICENSE). Paper, figures and data:
+The code is under the [MIT License](LICENSE) and the paper and data under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The paper has not
-yet been peer reviewed. To cite it, see [CITATION.cff](CITATION.cff).
+yet been peer reviewed.
