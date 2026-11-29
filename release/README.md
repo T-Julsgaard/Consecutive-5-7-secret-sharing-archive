@@ -1,6 +1,6 @@
 # Consecutive-5-7-secret-sharing
 
-This repository contains a [paper](src/paper/cyclic_secret_sharing_paper.pdf)
+This repository contains a [paper](src/paper/julsgaard-consecutive.pdf)
 and exact verification for an optimal 8/5 linear secret-sharing scheme in
 which any five consecutive participants of seven on a circle recover the
 secret.

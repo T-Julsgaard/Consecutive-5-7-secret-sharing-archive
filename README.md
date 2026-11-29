@@ -1,8 +1,8 @@
 # Cyclic-consecutive secret sharing: working repository
 
 This is the working repository: every search, certificate, note and draft.
-**[Read the paper](paper/cyclic_secret_sharing_paper.pdf).** Its
-[LaTeX source](paper/cyclic_secret_sharing_paper.tex) and figures are in `paper/`.
+**[Read the paper](paper/julsgaard-consecutive.pdf).** Its
+[LaTeX source](paper/julsgaard-consecutive.tex) and figures are in `paper/`.
 The files to publish are in [release/](release/README.md), which becomes the
 public repository; refresh it with `python build_release.py` (see
 [paper/README.md](paper/README.md)). The superseded first version of the paper
