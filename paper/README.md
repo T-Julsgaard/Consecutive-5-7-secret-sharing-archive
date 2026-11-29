@@ -22,13 +22,18 @@ implemented checks from independent human review.
 
 ## Release files
 
-Each public release consists of exactly two files, uploaded unchanged to
-every repository that hosts it:
+The folder `release/` at the repository root holds the files to publish: the
+paper, its LaTeX source and figures, the 8/5 scheme, the certificates and the
+checkers that the paper's appendix runs. Research notes, exploratory searches
+and superseded material are left out. After changing any of those files,
+refresh the folder from the repository root with
 
-1. the paper, `output/pdf/cyclic_secret_sharing_paper_revised.pdf`;
-2. a source archive of the repository at the release commit.
+    python build_release.py
 
-Build the source archive from a clean checkout of the release commit:
+and run the checks listed in `release/README.md` from inside `release/`.
+
+A source archive of the whole repository can still be built from a clean
+checkout of the release commit:
 
     git archive --format=zip --prefix=cyclic-secret-sharing/ -o output/release/cyclic_secret_sharing_source.zip HEAD
 
