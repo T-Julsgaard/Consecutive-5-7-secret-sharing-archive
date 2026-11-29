@@ -1,0 +1,13 @@
+# Files left out of the public source archive built with `git archive`
+# (see paper/README.md). They belong to the superseded first version of the
+# paper and remain in the repository history.
+.gitattributes export-ignore
+output/pdf/cyclic_secret_sharing_paper.pdf export-ignore
+output/pdf/cyclic_secret_sharing_source.zip export-ignore
+paper/manuscript.md export-ignore
+paper/manuscript.json export-ignore
+paper/build_paper.py export-ignore
+paper/package_paper.py export-ignore
+paper/MANIFEST.json export-ignore
+paper/production_checks.json export-ignore
+paper/REVIEW.md export-ignore

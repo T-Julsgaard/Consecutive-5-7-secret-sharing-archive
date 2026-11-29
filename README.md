@@ -1,15 +1,11 @@
 # Cyclic-consecutive secret sharing: verified 8/5 upper bound
 
-**[Read the revised paper](output/pdf/cyclic_secret_sharing_paper_revised.pdf).**
-The revision uses the Erdős LaTeX template and includes all three vector
-figures, the proofs and a verification appendix.
+Thomas Julsgaard · ORCID [0009-0002-2074-6320](https://orcid.org/0009-0002-2074-6320)
+
+**[Read the paper](output/pdf/cyclic_secret_sharing_paper_revised.pdf).**
+It includes three vector figures, the proofs and a verification appendix.
 [Editable LaTeX](paper/revised/cyclic_secret_sharing_paper_revised.tex) and
 [build instructions](paper/README.md) are included.
-
-The [original paper](output/pdf/cyclic_secret_sharing_paper.pdf),
-its [editable text](paper/manuscript.md), and its
-[reproducibility package](output/pdf/cyclic_secret_sharing_source.zip) are
-also available.
 
 There are seven participants 0,...,6 modulo 7. A coalition is authorized iff it
 contains five cyclically consecutive participants. Equivalently its minimal
@@ -21,10 +17,9 @@ No finite perfect scheme attains 3/2; the unrestricted infimum remains open.
 The main scheme over F_17 has secret dimension 5, randomness 38, and eight field
 elements per participant. REPORT.md leads with the result and its limitations;
 SOURCES.md and the track notes contain proofs, prior art and unsuccessful work.
-This repository is shared privately on GitHub at the author's request.
-The manuscript is for author review and has not undergone independent human
-peer review or journal submission. Earlier research notes record their status
-at the time they were written.
+The manuscript has not yet undergone independent human peer review or
+journal submission. Earlier research notes record their status at the time
+they were written.
 
 ## Reproduce the main result
 
@@ -47,9 +42,7 @@ It imports no construction-side elimination code. The code-dual exporter takes
 an explicit input/output; running it with no arguments preserves the old 13/8
 baseline reproduction command.
 
-On this Windows host, use the bundled interpreter at
-C:\Users\thoma\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe
-if `python` is unavailable. The deterministic F_17 formula and determinant
+The deterministic F_17 formula and determinant
 certificate are in graph_round2/component_lift.py and its adjacent JSON files.
 The original F_101 lift is independently regenerated with
 `python entropy_round2/quotient_lift.py --make-scheme`.
@@ -75,10 +68,16 @@ constructions/cyclic_5_7_13_8.json. NumPy/SciPy are needed only for exploratory
 searches and large scans, not the main construction or its exact verification.
 Search scopes and commands are documented in notes/entropy.md,
 notes/entropy_round2.md, notes/graph.md and notes/higher_entropy.md. The complete
-original objective is preserved in OBJECTIVE.md. The author authorized the
-initial GitHub upload of the paper and its supporting research package.
+original objective is preserved in OBJECTIVE.md.
 
 The nonattainment check uses the prior Double Markov lemma, not a generic
 common-information assumption. Its six exact source terms imply an impossible
 sum over seven rotations. This rules out finite attainment and does not
 exclude a family approaching 3/2. See notes/endpoint_nonattainment.md.
+
+## Licence
+
+The code is released under the [MIT License](LICENSE). The paper, its figures
+and the data files (the JSON matrices, constructions and certificates) are
+released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+To cite this work, see [CITATION.cff](CITATION.cff).

@@ -40,6 +40,24 @@
 \newcommand{\runningtitle}[1]{\gdef\erdos@runningtitle{#1}\global\erdos@headstrue}
 \newcommand{\runningauthor}[1]{\gdef\erdos@runningauthor{#1}\global\erdos@headstrue}
 
+% \paperlicense{...} prints an unmarked footnote on the first page, such as
+% a copyright and licence statement.
+\newcommand{\erdos@license}{}
+\newcommand{\paperlicense}[1]{\gdef\erdos@license{#1}}
+
+% \authorinfo{Name}{ORCID iD} adds one author to the closing author block,
+% printed after the references. Leave the second argument empty for an
+% author without an ORCID iD. Repeat the command for each author.
+\newcommand{\erdos@authorinfo}{}
+\newcommand{\authorinfo}[2]{\g@addto@macro\erdos@authorinfo{\erdos@printauthor{#1}{#2}}}
+\newcommand{\erdos@printauthor}[2]{%
+  \par\medskip\noindent\textsc{#1}%
+  \if\relax\detokenize{#2}\relax\else
+    \\ORCID: \href{https://orcid.org/#2}{\nolinkurl{https://orcid.org/#2}}%
+  \fi\par}
+\AtEndDocument{\ifx\erdos@authorinfo\@empty\else
+  \par\bigskip{\small\erdos@authorinfo}\fi}
+
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
@@ -66,5 +84,8 @@
     \end{minipage}\par
   }%
   \@thanks\global\let\@thanks\@empty
+  \ifx\erdos@license\@empty\else
+    {\renewcommand{\thefootnote}{}\footnotetext{\erdos@license}}%
+  \fi
   \vspace{42pt}%
 }
