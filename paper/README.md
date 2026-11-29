@@ -2,14 +2,14 @@
 
 ## The paper
 
-The [PDF](julsgaard-consecutive.pdf) is built from the
-[editable manuscript](julsgaard-consecutive.tex), which uses the sibling
+The [PDF](julsgaard-cyclic57.pdf) is built from the
+[editable manuscript](julsgaard-cyclic57.tex), which uses the sibling
 style file `research-paper.sty` and the three vector PDFs in `figures/`. Editable
 SVG versions of the figures are in the same folder. Build it from this folder:
 
-    tectonic -X compile julsgaard-consecutive.tex
+    tectonic -X compile julsgaard-cyclic57.tex
 
-Alternatively, run `latexmk -pdf -interaction=nonstopmode -halt-on-error julsgaard-consecutive.tex`.
+Alternatively, run `latexmk -pdf -interaction=nonstopmode -halt-on-error julsgaard-cyclic57.tex`.
 
 The verification appendix gives its commands as they run in the public
 repository, from `src/verification`. In this working repository the same

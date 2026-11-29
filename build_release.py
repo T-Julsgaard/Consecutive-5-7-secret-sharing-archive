@@ -19,8 +19,8 @@ FILES = [
     ('LICENSE', 'LICENSE'),
     ('CITATION.cff', 'CITATION.cff'),
     # Paper
-    ('paper/julsgaard-consecutive.pdf', 'src/paper/julsgaard-consecutive.pdf'),
-    ('paper/julsgaard-consecutive.tex', 'src/paper/julsgaard-consecutive.tex'),
+    ('paper/julsgaard-cyclic57.pdf', 'src/paper/julsgaard-cyclic57.pdf'),
+    ('paper/julsgaard-cyclic57.tex', 'src/paper/julsgaard-cyclic57.tex'),
     ('paper/research-paper.sty', 'src/paper/research-paper.sty'),
     *[(f'paper/figures/{name}.{ext}', f'src/paper/figures/{name}.{ext}')
       for name in ('access', 'atoms', 'cycle') for ext in ('pdf', 'svg')],
