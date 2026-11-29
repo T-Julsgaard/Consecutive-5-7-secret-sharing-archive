@@ -1,7 +1,8 @@
 """Refresh release/, the public repository, from the working files.
 
 release/ has a minimal root (README.md, .gitignore, LICENSE, CITATION.cff)
-and src/ with paper/ and verification/. Only what the paper needs to prove
+and src/ with paper/ and verification/, plus .github/ for the GitHub Pages
+site that opens the paper (sources in paper/site/). Only what the paper needs to prove
 its results is copied; research notes and exploratory searches stay in the
 working repository. release/README.md and release/.gitignore are written by
 hand and kept; every other file in release/ is replaced or removed.
@@ -24,6 +25,9 @@ FILES = [
     ('paper/research-paper.sty', 'src/paper/research-paper.sty'),
     *[(f'paper/figures/{name}.{ext}', f'src/paper/figures/{name}.{ext}')
       for name in ('access', 'atoms', 'cycle') for ext in ('pdf', 'svg')],
+    # GitHub Pages: a page that opens the PDF, and the workflow that publishes it
+    ('paper/site/index.html', '.github/pages/index.html'),
+    ('paper/site/pages.yml', '.github/workflows/pages.yml'),
     # Exact checker, duality code and their tests
     ('verify_scheme.py', 'src/verification/verify_scheme.py'),
     ('linalg.py', 'src/verification/linalg.py'),

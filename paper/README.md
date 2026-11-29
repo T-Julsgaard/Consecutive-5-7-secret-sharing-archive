@@ -26,8 +26,11 @@ implemented checks from independent human review.
 (`README.md`, `.gitignore`, `LICENSE`, `CITATION.cff`) and `src/` with two
 folders: `src/paper/` for the paper, its source and figures, and
 `src/verification/` for the scheme, certificates and checks the paper's
-appendix runs. Research notes, exploratory searches and superseded material
-stay here.
+appendix runs. Its `.github/` publishes the paper on GitHub Pages at
+<https://t-julsgaard.github.io/Consecutive-5-7-secret-sharing/>, a page
+that opens the PDF; the sources are `site/index.html` and `site/pages.yml`
+here. Research notes, exploratory searches and superseded material stay
+here.
 
 After changing the paper or any of those files, refresh the folder from the
 repository root and run the appendix checks inside it:
