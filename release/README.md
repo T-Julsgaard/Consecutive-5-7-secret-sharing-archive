@@ -1,17 +1,16 @@
 # Consecutive-5-7-secret-sharing
 
-This repository contains a [paper](src/paper/julsgaard-cyclic57.pdf)
-and exact verification for an optimal 8/5 linear secret-sharing scheme in
-which any five consecutive participants of seven on a circle recover the
-secret.
+Optimal linear secret sharing for five consecutive participants of seven on
+a circle: a scheme with information ratio 8/5, improving Herranz and Sáez's
+13/8, and [a proof](src/paper/julsgaard-cyclic57.pdf) that no linear scheme
+does better, with exact verification.
 
 It addresses the open problem at the end of Herranz and Sáez,
 [(k,n)-Consecutive access structures](https://doi.org/10.1007/s10623-025-01651-7)
-(Designs, Codes and Cryptography, 2025). For this case they reached an upper
-bound of 13/8 but could not prove a lower bound above 3/2. The paper lowers
-the upper bound to 8/5, shows that no linear scheme does better, and proves
-that no finite scheme reaches 3/2. Whether the optimum is strictly above 3/2
-for all schemes remains open.
+(Designs, Codes and Cryptography, 2025), who left this case between 3/2 and
+13/8. Besides the matching linear bound, the paper proves that no finite
+scheme reaches 3/2. Whether the optimum is strictly above 3/2 for all
+schemes remains open.
 
 The repository contains two directories: `src/paper/` is the paper and its
 LaTeX source, while `src/verification/` holds the scheme and the exact checks
