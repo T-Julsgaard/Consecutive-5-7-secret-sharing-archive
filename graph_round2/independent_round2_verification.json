@@ -71,7 +71,7 @@
       "ratio": "1",
       "coalitions_checked": 128,
       "failures": [],
-      "file": "graph_round2\\sat_test_candidate.json"
+      "file": "graph_round2/sat_test_candidate.json"
     },
     {
       "name": "Independent component/Vandermonde lift for complement(C7)",
@@ -100,7 +100,7 @@
       "ratio": "8/5",
       "coalitions_checked": 128,
       "failures": [],
-      "file": "graph_round2\\component_lift_F17.json"
+      "file": "graph_round2/component_lift_F17.json"
     },
     {
       "name": "Independent component/Vandermonde lift for complement(C7)",
@@ -129,7 +129,7 @@
       "ratio": "8/5",
       "coalitions_checked": 128,
       "failures": [],
-      "file": "graph_round2\\component_lift_F101.json"
+      "file": "graph_round2/component_lift_F101.json"
     },
     {
       "name": "Quotient-atom lift for complement(C7)",
@@ -158,7 +158,7 @@
       "ratio": "8/5",
       "coalitions_checked": 128,
       "failures": [],
-      "file": "entropy_round2\\graph_8_5_F101.json"
+      "file": "entropy_round2/graph_8_5_F101.json"
     },
     {
       "name": "Cyclic(5,7), explicit8/5 over F17 via component lift and code duality",
@@ -187,7 +187,7 @@
       "ratio": "8/5",
       "coalitions_checked": 128,
       "failures": [],
-      "file": "constructions\\cyclic_5_7_8_5.json"
+      "file": "constructions/cyclic_5_7_8_5.json"
     }
   ]
 }

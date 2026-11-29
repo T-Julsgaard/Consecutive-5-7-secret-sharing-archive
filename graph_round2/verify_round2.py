@@ -29,7 +29,7 @@ def run():
                  ROOT/'entropy_round2'/'graph_8_5_F101.json',ROOT/'constructions'/'cyclic_5_7_8_5.json']:
         if path.exists():
             result=validate(json.loads(path.read_text()));assert result['valid']
-            result.pop('leakage_profile');result['file']=str(path.relative_to(ROOT));complete.append(result)
+            result.pop('leakage_profile');result['file']=path.relative_to(ROOT).as_posix();complete.append(result)
     result={'weighted_piece_witnesses':pieces,'perfect_schemes':complete}
     (directory/'independent_round2_verification.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result,indent=2))

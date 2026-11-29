@@ -2549,7 +2549,7 @@
     124
   ],
   "construction_metadata": {
-    "source": "entropy_round2\\graph_8_5_F101.json",
+    "source": "entropy_round2/graph_8_5_F101.json",
     "method": "Orthogonal-code dual; secret projection systematic"
   }
 }
