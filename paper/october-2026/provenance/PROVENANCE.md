@@ -8,7 +8,9 @@ lower bound and the neighbouring exact values existed by 20 October 2026,
 
 `github-activity-2026-12-04.json` is the unedited response of
 `gh api repos/T-Julsgaard/cyclic-secret-sharing-paper/activity`, saved on
-4 December 2026. Its timestamps are set by GitHub when a push arrives, not by
+4 December 2026. The repository had that name until 4 December 2026, when it
+was renamed `Consecutive-5-7-secret-sharing-archive` and made public; the
+rename changed no commits or timestamps. Its timestamps are set by GitHub when a push arrives, not by
 the author's computer. The relevant entries:
 
 | GitHub time (UTC) | Event | Ref | Commit |
@@ -19,8 +21,10 @@ the author's computer. The relevant entries:
 | 2026-11-07 12:23:12 | push | research/unrestricted-optimum-sprint | e7d4f17 |
 
 GitHub keeps this log only for a limited time, which is why it is saved here.
-The repository owner can also view it at
-https://github.com/T-Julsgaard/cyclic-secret-sharing-paper/activity
+While GitHub keeps it, it can also be viewed at
+https://github.com/T-Julsgaard/Consecutive-5-7-secret-sharing-archive/activity
+and the October commit itself at
+https://github.com/T-Julsgaard/Consecutive-5-7-secret-sharing-archive/commit/23a32c5
 
 ## The files in commit 23a32c5
 

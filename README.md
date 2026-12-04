@@ -1,17 +1,38 @@
-# Cyclic-consecutive secret sharing: working repository
+# Cyclic secret sharing: research archive
 
-This is the working repository: every search, certificate, note and draft.
-**[Read the paper](paper/julsgaard-cyclic57.pdf).** Its
-[LaTeX source](paper/julsgaard-cyclic57.tex) and figures are in `paper/`.
-The files to publish are in [release/](release/README.md), which becomes the
-public repository; refresh it with `python build_release.py` (see
-[paper/README.md](paper/README.md)). The superseded first version of the paper
-is in `output/pdf/` and the `paper/manuscript.*` files. The October 2026
-manuscript and supplement, where the 50/33 bound first appeared, are kept
+This repository is the complete research record behind the paper
+*Cyclic secret sharing: entropy bounds and exact optima*
+([doi:10.6084/m9.figshare.35151964](https://doi.org/10.6084/m9.figshare.35151964)).
+It keeps every search, certificate, note and draft, with the full git history,
+as documentation of how and when the results were found. To read or check the
+paper, start instead at the public repository
+[Consecutive-5-7-secret-sharing](https://github.com/T-Julsgaard/Consecutive-5-7-secret-sharing),
+which holds the paper, its certificates and the checks that reproduce them.
+Until December 2026 this repository was private and named
+`cyclic-secret-sharing-paper`. It was then renamed and made public, and no
+history was rewritten.
+
+**Priority record.** The 50/33 lower bound and the neighbouring exact values
+first appeared in the manuscript of 21 October 2026 and the supplement of
+20 October 2026. Both are in commit `23a32c5` on the branch
+`research/unrestricted-optimum-sprint`, which reached GitHub on
+20 October 2026 at 22:38 UTC. The evidence is in
+[paper/october-2026/provenance/PROVENANCE.md](paper/october-2026/provenance/PROVENANCE.md),
+with a saved copy of GitHub's server-side push log and the SHA-256 of each file.
+
+**Layout.** The current paper is [paper/julsgaard-cyclic57.pdf](paper/julsgaard-cyclic57.pdf).
+Its [LaTeX source](paper/julsgaard-cyclic57.tex) and figures are in `paper/`.
+`python build_release.py` builds the files of the public repository into
+[release/](release/README.md) (see [paper/README.md](paper/README.md)). The
+superseded first version of the paper is in `output/pdf/` and the
+`paper/manuscript.*` files. The October 2026 manuscript and supplement are kept
 unchanged in [paper/october-2026/](paper/october-2026/). The full October
 research record (sprint notes and exploratory searches) is on the branch
-`research/unrestricted-optimum-sprint`; the files the paper needs were copied
-into `family_bounds/`, `constructions/`, `robust_round4/` and `notes/`.
+`research/unrestricted-optimum-sprint`. The files the paper needs were copied
+from it to `main`, into `family_bounds/`, `constructions/`, `robust_round4/`
+and `notes/`. The notes were written during the research, partly with AI
+assistance, and each records its status at the time it was written. Where a
+note disagrees with the paper, the paper is authoritative.
 
 Thomas Julsgaard · ORCID [0009-0002-2074-6320](https://orcid.org/0009-0002-2074-6320)
 

@@ -23,7 +23,9 @@ Version 2.0 adds the 50/33 lower bound and the neighbouring exact values,
 which first appeared in the author's manuscript of 21 October 2026; that
 manuscript and its supplement are archived unchanged in the same Figshare
 record. Version 1.1 contained the 8/5 scheme and the finite nonattainment
-argument at 3/2.
+argument at 3/2. The complete research history behind the paper, with the
+evidence for the October dates, is public in the archive repository
+[Consecutive-5-7-secret-sharing-archive](https://github.com/T-Julsgaard/Consecutive-5-7-secret-sharing-archive).
 
 To run the checks with Python 3.12, using only the standard library:
 
