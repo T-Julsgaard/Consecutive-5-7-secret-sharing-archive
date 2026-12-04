@@ -1,0 +1,206 @@
+\section{The Shannon endpoint and finite nonattainment}
+This section records the original endpoint argument for cyclic $(5,7)$.
+It explains the common-information mechanism, although the main paper's
+uniform $50/33$ bound gives the stronger numerical conclusion.
+Normalize $H(S)=1$ and suppose $H(X_i)\le3/2$ for all seven participants.
+For a participant set $A$, perfectness determines
+\[
+ H(S,X_A)=H(X_A)+\boldsymbol1_{\{A\text{ private}\}}.
+\]
+In this section a mask $m$ denotes the subset of $\{0,\ldots,6\}$
+whose present bits are those of $m$.
+
+\begin{proposition}[The exact Shannon endpoint face]
+Under the stated caps and perfectness equations, all participant entropy
+coordinates are fixed except the four-sets with masks
+\[
+ (b_0,\ldots,b_6)=(43,45,53,85,86,90,106).
+\]
+If $z_j=6-H(X_{b_j})$, the full face is
+\[
+ z_j\ge0,\qquad z_j+z_{j+1}\le\frac12\quad(j\bmod7).
+\]
+The fixed coordinates are given in \cref{tab:endpointface}.
+\end{proposition}
+\begin{proof}
+After eliminating secret-containing coordinates, the unsymmetrized system
+has 127 participant variables. Exact rational primal and dual certificates
+for minimum and maximum of a representative of each of the seventeen
+dihedral set orbits fix the nonexceptional coordinates in
+\cref{tab:endpointface} and bound each exceptional coordinate between
+$11/2$ and 6. The constraints are invariant under the dihedral action,
+so the same ranges hold on every member of an orbit without assuming a
+symmetric solution.
+
+Substitution into every source inequality leaves precisely the displayed
+facets. Their bounded polytope has thirty vertices: one half the indicator
+of each of the twenty-nine independent sets of a seven-cycle, including
+the empty set, and the all-$1/4$ vector. Exhaustive exact elimination of
+seven active constraints from the fourteen facets lists these vertices;
+each passes all original inequalities. Necessity and convexity prove the
+complete face characterization. The source archive contains the 34 exact
+optimization certificates and the separate face checker.
+\end{proof}
+
+\begin{table}[tb]
+\centering
+\begin{tabular}{lc}
+\toprule Participant set $A$ & $H(X_A)$\\\midrule
+$\varnothing$&0\\
+$|A|\le3$&$3|A|/2$\\
+Four-set other than the seven $b_j$&6\\
+Exceptional four-set $b_j$&$6-z_j$\\
+Five consecutive participants&$15/2$\\
+Other five participants&7\\
+Six or seven participants&8\\\bottomrule
+\end{tabular}
+\caption{The Shannon face at maximum singleton entropy $3/2$.}
+\label{tab:endpointface}
+\end{table}
+
+The face has feasible polymatroid points, but none can be the entropy
+profile of a finite perfect scheme at those caps. Put
+$E=\{1,2,4\}$, $B=E\cup\{0\}$, $C=E\cup\{5\}$,
+$A=E\cup\{6\}$. The fixed coordinates imply
+\[
+ I(X_A;X_B\mid X_C)=I(X_A;X_C\mid X_B)=0.
+\]
+The finite Double Markov lemma~\cite[Section~III-C, Lemma~1]{kaced2013}
+provides a common part $Q$, determined by both $X_B$ and $X_C$, such that
+$I(X_A;X_B,X_C\mid Q)=0$. One may take $Q$ to label the connected
+components of the positive-probability bipartite support of $(X_B,X_C)$.
+The two Markov conditions make the conditional law of $X_A$ constant on
+each component. Since both endpoints contain $E$, the component also
+determines $X_E$.
+
+Write
+\[
+ \begin{gathered}
+ r=H(Q),\quad a=H(Q,X_3),\quad b=H(Q,X_6),\\
+ c=H(Q,X_3,X_6),\quad e=H(Q,X_3,S),\quad
+ g=H(Q,X_3,X_6,S).
+ \end{gathered}
+\]
+The common-part independence gives $b=r+1$. Also $g=8$: the tuple
+$(Q,X_3,X_6,S)$ contains $S$ and a private five-set, of joint entropy
+8, and is a function of the full shares together with $S$, also of
+entropy 8. With $h(m)=H(X_m)$, the following five nonnegative terms
+have exact expansions:
+\begin{align*}
+ I(X_0;X_3\mid Q)&=a-r-\tfrac32,\\
+ I(X_0;X_5\mid Q,X_3,S)&=7-e,\\
+ I(X_3;Q\mid X_1,X_4,X_6)&=h(90)+b-\tfrac92-c,\\
+ I(X_3;Q\mid X_1,X_2,X_4,X_6)&=7+b-h(86)-c,\\
+ I(X_6;S\mid Q,X_3)&=c+e-a-g.
+\end{align*}
+Thus $a\ge r+3/2$, $e\le7$, and
+$c\le b+5/4+(h(90)-h(86))/2$. Substituting into $g\le c+e-a$
+gives
+\[
+ h(90)-h(86)\ge\frac12.
+\]
+The four-set with mask 90 is the rotation by two of the set with mask
+86. Summing the last inequality over all seven rotations cancels the
+entropy sums and yields $0\ge7/2$, a contradiction. Each rotated
+argument may use its own common part.
+
+This proves finite nonattainment of $3/2$, not the uniform $50/33$ theorem.
+The latter requires the quantitative extension used in the main paper.
+Matveev and Romashchenko~\cite{matveev2026} state the exact common-part
+result as Lemma~1, credited there to Studen\'y; their Corollary~G extends
+it to almost-entropic points. That source is not needed to infer an
+unproved infimum gap from the finite contradiction.
+
+\begin{figure}[tb]
+\centering\includegraphics[width=.92\linewidth]{../figures/cycle.pdf}
+\caption{The finite endpoint contradiction. The seven required increments
+return to the same four-set entropy.}
+\end{figure}
+
+\section{The direct seven-participant certificate at 50/33}
+The main proof uses the six-participant obstruction and its cyclic transfer.
+A separate certificate proves the same $(5,7)$ bound directly and supplies
+useful equality constraints. Normalize $H(S)=1$ and average the original
+seven-share profile dihedrally. Apply the main paper's conditional extension
+with
+\[
+ E=X_{\{1,2,4\}},\quad X=X_{\{0,1,2,4\}},\quad
+ Y=X_{\{1,2,4,5\}},\quad A=X_{\{1,2,4,6\}},
+\]
+and $m=4$, $\theta=1$. Write
+$L=(5/2)D+(1/4)J-r-e\ge0$, with the quantities defined by that lemma.
+Let $Y_i=X_i$ for $0\le i\le6$, $Y_7=S$ and $Y_8=W$.
+For a nine-label mask $K$, write
+$I_{i,j\mid K}=I(Y_i;Y_j\mid Y_K)$ and
+$h_3=H(Y_3\mid Y_{\{0,\ldots,8\}\setminus\{3\}})$.
+The table below is the full rational identity.
+
+\begin{table}[tb]
+\centering\small
+\begin{tabular}{lr@{\qquad}lr}
+\toprule Term&Weight&Term&Weight\\\midrule
+$h_3$&$4/33$&$I_{0,3\mid70}$&$13/33$\\
+$I_{0,1\mid176}$&$5/66$&$I_{0,5\mid414}$&$4/33$\\
+$I_{0,1\mid160}$&$1/33$&$I_{0,8\mid250}$&$4/33$\\
+$I_{0,1\mid128}$&$1$&$I_{1,8\mid245}$&$4/33$\\
+$I_{0,1\mid100}$&$5/22$&$I_{1,8\mid237}$&$25/33$\\
+$I_{0,2\mid248}$&$13/33$&$I_{3,5\mid278}$&$4/33$\\
+$I_{0,2\mid162}$&$5/33$&$I_{3,8\mid86}$&$2/33$\\
+$I_{0,2\mid130}$&$43/66$&$I_{3,8\mid82}$&$2/33$\\
+$I_{0,2\mid74}$&$1/6$&$I_{3,8\mid1}$&$4/33$\\
+$I_{0,3\mid224}$&$14/33$&$I_{5,8\mid222}$&$4/33$\\
+$I_{0,3\mid194}$&$5/22$&$I_{6,7\mid286}$&$4/33$\\
+$I_{0,3\mid132}$&$13/66$&$L$&$4/33$\\\bottomrule
+\end{tabular}
+\caption{The direct certificate, whose weighted sum is $t-50/33$,
+where $t$ is the symmetrized singleton entropy.}
+\end{table}
+The substitutions are perfectness on the original labels, dihedral
+identification of original-share entropies, $H(E\mid W)=0$ and
+$H(W\mid X,Y)=0$. Expanding the 24 weighted terms cancels every other
+coordinate. The exact checker and a separate raw-symbol expansion both
+verify this identity. The resulting lower bound is for the original
+average share entropy.
+
+At equality, \eqref{eq:s-fourstage} forces $G_0=0$ with $W_0=E$.
+The resulting vanishing nonnegative Shannon terms force a unique original
+dihedral entropy profile. In representative order
+\[
+ 1,3,5,7,9,11,15,19,21,23,27,31,43,47,55,63,127,
+\]
+its numerators over 33 are
+\[
+ 50,100,100,150,100,150,200,150,150,200,200,250,192,234,234,267,267.
+\]
+The certificate equations have exact rational rank 17, so this conclusion
+concerns the whole original equality face, not one chosen LP witness.
+It is a necessary entropy profile; no realizing scheme is asserted.
+
+\section{A fixed-relaxation barrier and further controls}
+The auxiliary-chain Shannon model used for the $50/33$ argument has
+optimum $50/33$ for every chain length at least three. The lower bound
+comes from an exact three-stage dual certificate. A full six-stage
+rational witness has a stationary final stage; duplicating that terminal
+label preserves all Shannon rows and the stated copy recurrences, while
+truncation covers shorter chains. This is a statement about that specified
+relaxation, not about every entropy extension.
+
+A related one-auxiliary witness is a convex combination
+$(28/33)h_0+(5/33)h_{\rm lin}$ of the old endpoint profile with an actual
+symmetrized linear profile. Its four-variable substitutions satisfy the
+complete four-variable linear-rank inequalities~\cite{hammer2000}; this
+limits the recorded tests, without implying almost-entropic realizability.
+Additional coupled, adaptive and shared-secret models in the source archive
+also have exact feasible points in their declared scopes. A saved shared-secret
+point violates a conditioned Zhang--Yeung inequality, rejecting that point
+but not its entire endpoint face.
+
+Actual nonlinear three-share cores can match substantial endpoint data
+without admitting the required fourth-share completion. Sufficient-statistic
+and tensorized contraction arguments exclude two particular cores, even
+when their fourth share couples independent blocks. They are source-specific
+exclusions. Separate controls disprove an unrestricted short-statistic
+shortcut and a proposed strong ordinary correlation-ribbon shortcut.
+Likewise finite affine-support and anchored permutation-decoder exclusions
+do not cover general nonuniform nonlinear schemes. The research index
+retains the full scopes, artifacts and unresolved alternatives.
