@@ -44,6 +44,24 @@ below provably existed on GitHub's servers at the time above.
 All four manuscript editions contain Theorem 3.1 (the 8/5 scheme), Theorem
 5.2 (the family bound 50/33) and Corollary 5.3. The supplement contains §S6.
 
-The "publication" edition (SHA-256
+## The archived copies
+
+The two PDFs in `paper/october-2026/` are byte-for-byte copies of files in
+commit 23a32c5:
+
+- `julsgaard-cyclic-manuscript-2026-10-21.pdf` is the final edition,
+  `output/pdf/cyclic_secret_sharing_paper_final.pdf` (SHA-256 27b81a10…
+  above, 16 pages).
+- `julsgaard-cyclic-supplement-2026-10-20.pdf` is
+  `output/pdf/cyclic_secret_sharing_supplement.pdf` (SHA-256 f7888510…).
+
+`latex/` and `figures/` are the final edition's sources, copied unchanged
+from `paper/versions/2026-10-21-illustrated/` in the same commit; the
+manuscript's entry point is `latex/main_final.tex` and the supplement's is
+`latex/supplement.tex`. `FINAL_EDITION.md` and `final_build_metadata.json`
+are that edition's own build notes from October.
+
+A later "publication" edition (SHA-256
 7a5d6420f1e6b2446199391be8be1d444fdf0d656ae50f35dcdc53ddba14ec46) was added
-later, in commit 6b2e31a, and is only provably on GitHub from 29 October 2026.
+in commit 6b2e31a and is only provably on GitHub from 29 October 2026, so it
+is not the copy archived here.

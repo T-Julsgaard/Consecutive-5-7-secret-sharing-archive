@@ -2,7 +2,7 @@
 \input{preamble}
 \title{Cyclic secret sharing:\\ entropy bounds and exact optima}
 \author{Thomas Julsgaard\\\small IT University of Copenhagen}
-\date{20 October 2026}
+\date{21 October 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -72,6 +72,32 @@ These restricted conclusions do not determine the unrestricted value in
 \eqref{eq:introgap}. In particular the Shannon-polymatroid optimum for
 $(5,7)$ is only $3/2$, so the improvement to $50/33$ requires more than
 Shannon inequalities on the original variables.
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=.94\linewidth]{../figures/access.pdf}
+\caption{The cyclic $(5,7)$ problem and its bounds. (A) Five consecutive
+participants recover the secret; the two omitted positions are adjacent.
+(B) In the dual graph $\overline{C_7}$, every nonadjacent pair recovers.
+Linear duality transfers the graph construction to the original access rule.
+(C) The unrestricted optimum lies in $[50/33,8/5]$; $8/5$ is attained and
+is optimal for linear schemes. The earlier interval was $[3/2,13/8]$.}
+\label{fig:access}
+\end{figure}
+
+\paragraph{Why the entropy lower bound requires an extension.}
+For cyclic $(5,7)$, the perfectness equations and Shannon inequalities on
+the original secret and shares admit a polymatroid with singleton ratio
+$3/2$. Such a profile need not come from any probability law. The proof
+therefore passes to a larger entropy profile. \Cref{sec:extension}
+constructs an almost-entropic extension by an auxiliary label that
+retains a prescribed common part and satisfies quantitative entropy
+bounds. Shannon inequalities on this extended profile give the weighted
+six-participant inequality in \cref{sec:family}. Conditioning on private
+shares and averaging over rotations transfers the obstruction to the
+cyclic family, forcing $50/33$. The auxiliary need not be realized by a
+finite random variable. The earlier argument in the supplement explains
+finite nonattainment at $3/2$; the quantitative bound also controls the
+infimum over all finite schemes.
 
 \paragraph{Exact values and stronger neighboring bounds.}
 Matching entropy bounds with explicit constructions gives
