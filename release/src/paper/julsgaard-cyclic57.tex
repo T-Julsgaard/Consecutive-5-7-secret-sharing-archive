@@ -3,7 +3,7 @@
 \usepackage{graphicx}
 \usepackage{booktabs}
 
-\title{Optimal linear secret sharing for five consecutive participants}
+\title{Cyclic secret sharing: entropy bounds and exact optima}
 \author{Thomas Julsgaard}
 \authorinfo{Thomas Julsgaard}{0009-0002-2074-6320}
 \paperlicense{\copyright\ 2026 Thomas Julsgaard. This work is licensed
@@ -11,6 +11,10 @@
 
 \DeclareMathOperator{\rank}{rank}
 \newcommand{\F}{\mathbb F_{17}}
+\newcommand{\Fp}[1]{\mathbb F_{#1}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Cyc}{\mathcal C}
+\newcommand{\Lin}{\mathcal L}
 \newcommand{\repourl}{\url{https://github.com/T-Julsgaard/Consecutive-5-7-secret-sharing}}
 
 \begin{document}
@@ -18,45 +22,103 @@
 \maketitle
 
 \begin{abstract}
-Seven participants are arranged on a circle. A coalition can recover the
-secret exactly when it contains five consecutive participants. We give a
-perfect linear scheme over \(\F\) with a five-symbol secret and eight symbols
-per share. It improves the reported upper bound \(13/8\) to \(8/5\), matching
-a prior linear lower bound. For arbitrary finite perfect schemes, the
-Shannon constraints at ratio \(3/2\) force two conditional independences.
-A common part then gives an entropy inequality whose seven rotations
-contradict one another. Every finite scheme has ratio greater than \(3/2\).
-The unrestricted infimum remains open in \([3/2,8/5]\).
+Participants are arranged on a circle, and a coalition can recover the
+secret exactly when it contains \(k\) consecutive participants. Herranz
+and S\'aez asked whether the circle can require larger shares than the
+corresponding line. We prove that it can: every finite perfect scheme for
+\(k\) consecutive participants out of \(k+2\), \(k\geq5\), has average share
+entropy at least \(50/33\) times the secret entropy, while the line value is
+\(3/2\). More generally the bound holds for \(k+j\) participants whenever
+\(j\geq2\) and \(k\geq2j+1\). The proof uses a conditional quantitative
+almost-entropic extension and a six-participant obstruction. For seven
+participants we give a perfect linear scheme over \(\F\) with a five-symbol
+secret and eight symbols per share. It improves the reported upper bound
+\(13/8\) to \(8/5\), which is optimal for linear schemes. Thus
+\(50/33\leq c(5,7)\leq 8/5\). For five neighbouring parameter pairs,
+Shannon lower bounds meet linear constructions and determine the
+unrestricted optimum. Exact matrices, rational certificates and
+verification programs accompany the proofs.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
 
-Let \(P=\mathbb Z/7\mathbb Z\), with all participant indices taken modulo
-seven. The minimal authorized coalitions of the cyclic \((5,7)\) access
-structure \(\Gamma\) are \(P\setminus\{i,i+1\}\) for \(i\in P\).
-A perfect scheme has a finite secret \(S\) with \(H(S)>0\) and finite shares
-\(X_0,\ldots,X_6\). Writing \(X_A=(X_i)_{i\in A}\), perfectness means
-\(H(S\mid X_A)=0\) for \(A\in\Gamma\) and \(I(S;X_A)=0\) otherwise.
-With \(\mathcal S\) and \(\mathcal X_i\) the supports of \(S\) and \(X_i\), define
+In consecutive secret sharing, participants occupy a line or a circle, and
+a coalition is authorized precisely when it contains a prescribed number of
+consecutive positions. Let \(P=\Z/n\Z\). The cyclic access structure
+\(\Cyc_{k,n}\) has minimal authorized coalitions
+\(\{i,i+1,\ldots,i+k-1\}\) for \(i\in P\); the line structure \(\Lin_{k,n}\)
+uses the ordinary intervals in \(\{0,\ldots,n-1\}\) without wraparound.
+For \(\Cyc_{5,7}\), which we also write \(\Gamma\), the minimal authorized
+coalitions are \(P\setminus\{i,i+1\}\), with indices modulo seven.
+
+A perfect scheme for an access structure on \(P\) has a finite secret \(S\)
+with \(H(S)>0\) and finite shares \((X_i)_{i\in P}\). Writing
+\(X_A=(X_i)_{i\in A}\), perfectness means \(H(S\mid X_A)=0\) for authorized
+\(A\) and \(I(S;X_A)=0\) otherwise. With \(\mathcal S\) and
+\(\mathcal X_i\) the supports of \(S\) and \(X_i\), define
 \begin{equation}\label{eq:ratios}
   \rho=\max_i\frac{\log|\mathcal X_i|}{\log|\mathcal S|},
-  \qquad c(5,7)=\inf \rho,
-  \qquad \rho_H=\max_i\frac{H(X_i)}{H(S)} .
+  \qquad
+  \rho_H=\max_i\frac{H(X_i)}{H(S)},
+  \qquad
+  \bar\rho_H=\frac1{|P|}\sum_i\frac{H(X_i)}{H(S)} .
 \end{equation}
-The infimum is over finite perfect schemes. Choosing \(S\) uniformly on
-\(\mathcal S\) preserves perfectness and the share supports, and then
-\(\rho_H\leq\rho\).
+We write \(c(k,n)\) and \(\ell(k,n)\) for the infimum of \(\rho\) over
+finite perfect schemes for \(\Cyc_{k,n}\) and \(\Lin_{k,n}\). Choosing
+\(S\) uniformly on \(\mathcal S\) preserves perfectness and the share
+supports, and then \(\bar\rho_H\leq\rho_H\leq\rho\). A lower bound on the
+average ratio \(\bar\rho_H\) therefore bounds \(\rho\) and its infimum.
+
+Herranz and S\'aez \cite{herranz-saez} introduced systematic bounds for both
+families. Their examples show that the circle can be cheaper than the line.
+In Sections~5.1 and~6 they ask whether the reverse inequality can occur and
+identify the cyclic parameters \((k,k+2)\), \(k\geq5\), as candidates.
+The following theorem answers that question throughout the suggested regime.
+
+\begin{theorem}[Circles cost more than lines]\label{thm:family-intro}
+Let \(j\geq2\) and \(k\geq2j+1\). Every finite perfect scheme for
+\(\Cyc_{k,k+j}\) has \(\bar\rho_H\geq50/33\). Consequently
+\(c(k,k+j)\geq50/33\), and for every \(k\geq5\)
+\[
+  \ell(k,k+2)=\frac32<\frac{50}{33}\leq c(k,k+2).
+\]
+\end{theorem}
+
+The bound is uniform over all finite alphabets and applies to nonlinear
+schemes. For \(j\geq4\) it is weaker than a bound already
+in~\cite{herranz-saez}; the improved regimes are \(j=2\) and part of
+\(j=3\). For the original seven-participant problem we also give an explicit
+optimal linear scheme.
 
 \begin{theorem}[Optimal linear ratio]\label{thm:linear}
-There is a perfect linear scheme for \(\Gamma\) over \(\F\) with secret
-dimension \(5\), independent randomness dimension \(38\), and share
+There is a perfect linear scheme for \(\Gamma=\Cyc_{5,7}\) over \(\F\) with
+secret dimension \(5\), independent randomness dimension \(38\), and share
 dimension \(8\) at every participant. The optimal linear ratio is \(8/5\).
+The same optimum holds for finite homomorphic schemes in the normal-subgroup
+class of Section~\ref{sec:homomorphic}.
 \end{theorem}
 
-\begin{theorem}[Finite nonattainment]\label{thm:nonattainment}
-Every finite perfect scheme for \(\Gamma\) has \(\rho_H>3/2\).
-Consequently every such scheme has alphabet-log ratio \(\rho>3/2\).
-\end{theorem}
+Together, Theorems~\ref{thm:family-intro} and~\ref{thm:linear} give
+\begin{equation}\label{eq:introgap}
+  \frac{50}{33}\leq c(5,7)\leq\frac85 .
+\end{equation}
+The Shannon-polymatroid optimum for \(\Gamma\) is only \(3/2\)
+(Appendix~\ref{app:face}), so the improvement to \(50/33\) requires more than
+Shannon inequalities on the original variables. For neighbouring parameters,
+Shannon inequalities and graph constructions give the exact values
+\begin{equation}\label{eq:introexact}
+  c(5,8)=c(6,9)=c(6,10)=\frac74,\qquad c(7,11)=c(8,13)=2,
+\end{equation}
+all attained by linear schemes (Theorem~\ref{thm:exact}). For three extra
+participants we prove
+\begin{equation}\label{eq:introthree}
+  c(k,k+3)\geq\frac74\ (k\geq5),\qquad
+  c(k,k+3)\geq\frac{37}{20}\ (k\geq7),\qquad
+  c(9,12)\geq\frac{89}{48}
+\end{equation}
+(Theorem~\ref{thm:three}). Since \(\ell(k,k+3)=5/3\) and
+\(c(3,6)=c(4,7)=3/2\) \cite{herranz-saez}, the comparison between circle
+and line changes direction exactly at \(k=5\) for \(n=k+3\).
 
 \subsection*{History and relation to earlier work}
 
@@ -64,26 +126,82 @@ Herranz and S\'aez \cite[Theorem~7 and Section~4.3]{herranz-saez}
 give \(3/2\leq c(5,7)\leq 13/8\). The linear lower bound \(8/5\) follows
 from the six-participant graph \(\Gamma_{93}\) of Farr\`as et al.\
 \cite[Table~3]{farras-et-al} by restriction and linear duality, as explained
-in Section~\ref{sec:transfer}. Figure~\ref{fig:access} shows the access
-structures and bounds.
+in Section~\ref{sec:transfer}; we credit that bound to prior work.
+The lower bound \(50/33\), the exact values \eqref{eq:introexact} and the
+bounds \eqref{eq:introthree} first appeared in the author's manuscript of
+21~October~2026 and its supplement of 20~October~2026
+\cite{julsgaard-october}, which were circulated privately and are archived
+unchanged with this record. Version~1 of this record (November 2026)
+contained only the construction and the finite nonattainment argument now
+in Appendix~\ref{app:face}. This version combines both.
+Figure~\ref{fig:access} shows the access structures and bounds for
+\(\Gamma\).
 
 \begin{figure}[!t]
   \centering
   \includegraphics[width=.86\linewidth]{figures/access.pdf}
   \caption{Access rules and bounds. A shows one authorized coalition in
     \(\Gamma\), omitting two adjacent participants. Each edge in B is a
-    minimal authorized coalition in the dual. C shows the interval for
-    \(c(5,7)\) and the former upper bound \(13/8\).}
+    minimal authorized coalition in the dual. C shows the interval
+    \eqref{eq:introgap} for \(c(5,7)\), the Shannon value \(3/2\) and the
+    former upper bound \(13/8\).}
   \label{fig:access}
 \end{figure}
 
 \subsection*{Proof strategy}
 
 Sections~\ref{sec:construction} and~\ref{sec:transfer} construct a scheme
-for the dual graph and transfer it to \(\Gamma\).
-For \(\Gamma\) itself, exact certificates determine the Shannon face at
-\(3/2\), and the Double Markov lemma yields a contradiction on that face
-in Sections~\ref{sec:face} and~\ref{sec:nonattainment}.
+for the dual graph of \(\Gamma\), transfer it to \(\Gamma\) and prove linear
+optimality. Section~\ref{sec:extension} proves a conditional quantitative
+extension lemma for almost-entropic profiles. Section~\ref{sec:family} uses
+it in a weighted six-participant inequality and transfers that inequality
+to every cyclic structure covered by Theorem~\ref{thm:family-intro}.
+Sections~\ref{sec:shannon} and~\ref{sec:exact} treat the neighbouring Shannon
+bounds and matching constructions, and Section~\ref{sec:discussion} returns
+to the remaining gap. The appendices contain the certificates, an elementary
+finite nonattainment argument at \(3/2\), and a direct seven-participant
+certificate for \(50/33\) with its equality profile.
+
+\section{Entropy profiles and duality}\label{sec:framework}
+
+A polymatroid on a finite label set \(N\) is a function
+\(h:2^N\to\mathbb R\) with \(h(\varnothing)=0\) that is monotone and
+submodular. Equivalently, its elemental conditional entropies and
+conditional mutual informations are nonnegative. Entropy functions are
+polymatroids. An \emph{almost-entropic} profile is a limit of finite entropy
+profiles; these profiles form a closed convex cone. We evaluate \(H\) and
+\(I\) on such profiles by their usual linear entropy formulas. A feasible
+polymatroid need not be almost entropic.
+
+Adjoin a dealer label for the secret and normalize \(H(S)=1\). Perfectness
+determines every secret-containing coordinate from the participant
+coordinates:
+\begin{equation}\label{eq:perfectness}
+  H(S,X_A)=
+  \begin{cases}
+    H(X_A), & A\text{ authorized},\\
+    H(X_A)+1, & A\text{ unauthorized}.
+  \end{cases}
+\end{equation}
+For a cyclic access structure, averaging an entropy profile over rotations
+and reflections preserves the Shannon inequalities and
+\eqref{eq:perfectness}. It also preserves almost-entropicity when present.
+The averaged singleton entropy equals the original average. Thus a lower
+bound proved for the common singleton value of a symmetric profile is a
+lower bound on \(\bar\rho_H\) for the original scheme; the distribution
+itself need not be symmetric.
+
+For an access structure \(\Gamma'\) on \(P\), its dual is
+\(\Gamma'^*=\{B\subseteq P:P\setminus B\notin\Gamma'\}\). Linear code duality
+gives a linear scheme for \(\Gamma'^*\) with the same ratio as one for
+\(\Gamma'\) \cite[Lemma~3]{herranz-saez}. Mart\'i-Farr\`e and Padr\'o
+\cite[Theorem~3.9]{marti-farre-padro} prove the corresponding statement for
+the Shannon-polymatroid optimum. Consequently Shannon lower bounds and
+linear constructions may both be transferred through a dual graph. These
+equalities do not establish that unrestricted complexity is preserved by
+duality. In particular, polymatroid duality alone does not transfer the
+almost-entropic extension constraint used in our \(50/33\) proof; we
+establish that bound directly for the relevant access structures.
 
 \section{An explicit construction for the dual graph}\label{sec:construction}
 
@@ -236,21 +354,749 @@ path vertices mapped in order to \(4,1,3,6,2,5\). Their linear lower
 bound \(8/5\) applies to the restriction of any linear scheme for
 \(\overline{C_7}\). Ratio-preserving linear duality
 \cite[Lemma~3]{herranz-saez} gives the same bound for \(\Gamma\).
-This proves Theorem~\ref{thm:linear}.
+This proves the linear part of Theorem~\ref{thm:linear}.
 
-\section{The Shannon face at ratio \texorpdfstring{\(3/2\)}{3/2}}\label{sec:face}
+\subsection{Finite normal-subgroup homomorphic schemes}\label{sec:homomorphic}
 
-Suppose \(H(S)=1\) and \(H(X_i)\leq 3/2\) for all \(i\), after
-normalizing by the secret entropy. Perfectness determines all
-secret-containing entropies from the participant coordinates via
-\begin{equation}\label{eq:perfectness}
-  H(S,X_A)=
-  \begin{cases}
-    H(X_A), & A\in\Gamma,\\
-    H(X_A)+1, & A\notin\Gamma.
-  \end{cases}
+In the class used here, choose a uniform element \(g\) of a finite group
+\(G\) and write \(S=gK\), \(X_i=gH_i\), with every \(K,H_i\) normal in \(G\).
+This is the normal-subgroup characterization of finite homomorphic
+schemes~\cite{kaboli-khazaei-parviz}; it does not include arbitrary
+group-labelled nonlinear functions. If two subcollections correspond to
+normal subgroups \(L,M\), the coset \(g(LM)\) is determined by both \(gL\)
+and \(gM\) and satisfies
+\begin{equation}\label{eq:cosetci}
+  H(g(LM))=I(gL;gM),
 \end{equation}
-Write \(h(m)=H(X_A)\) for the coalition \(A\) with bit mask
+by \(|LM|=|L||M|/|L\cap M|\). These variables therefore admit genuine
+common information.
+
+Concatenate the fourteen independent dihedral images of a scheme; direct
+products preserve the class. Its normalized entropy profile has constant
+singleton value \(t\), equal to the original average. For
+\(B=\{0,1,2,4\}\) and \(C=\{1,2,4,5\}\), adjoin their common information
+\(Q\). The constraints
+\[
+  H(Q\mid X_B)=H(Q\mid X_C)=0,\qquad H(Q)=I(X_B;X_C),
+\]
+together with perfectness and Shannon inequalities imply \(t\geq8/5\).
+The accompanying exact certificate contains \(163\) nonnegative rational
+multipliers and uses no linear-rank axiom. Uniform coset variables have
+entropy equal to the logarithm of their actual alphabet sizes, so the
+average bound also bounds the maximum alphabet ratio. The linear
+construction attains it, completing the proof of Theorem~\ref{thm:linear}.
+
+\section{A conditional almost-entropic extension}\label{sec:extension}
+
+The Shannon relaxation for \(\Gamma\) permits the value \(3/2\). To improve
+it, we use an auxiliary entropy profile that retains the dealer and every
+share. We use two standard operations on almost-entropic profiles. The
+first adds conditionally independent copies while retaining every original
+coordinate; the second removes the private entropy of a coordinate. We
+state the forms needed below; see \cite[Lemmas~1 and~5]{csirmaz2026}.
+
+\begin{lemma}[Copy lemma]\label{lem:copy}
+Let an almost-entropic profile be given on a finite collection
+\(\mathcal N\) containing a label \(A\), and let \(M\) be a subtuple of the
+remaining labels. There is an almost-entropic extension by \(R\) such that
+\[
+  H(R,Q)=H(A,Q)\quad\text{for every subtuple }Q\subseteq M,
+  \qquad I(R;\mathcal N\mid M)=0.
+\]
+The restriction to \(\mathcal N\) is unchanged.
+\end{lemma}
+
+For finite random variables, one samples \(R\) from the conditional law of
+\(A\) given \(M\), independently of the original tuple given \(M\). The
+almost-entropic statement follows by applying this construction to
+entropic approximants and taking a convergent subsequence: \(H(R)=H(A)\)
+bounds the added coordinates.
+
+\begin{lemma}[Coordinate tightening]\label{lem:tightening}
+Let \(f\) be an almost-entropic profile on a finite label set \(V\), let
+\(r\in V\), and put \(\alpha=f(V)-f(V\setminus\{r\})\). Then the function
+\[
+  f^{\downarrow r}(K)=f(K)-\alpha\,\mathbf 1_{\{r\in K\}},
+  \qquad K\subseteq V,
+\]
+is almost entropic.
+\end{lemma}
+
+The following refinement retains a prescribed common part \(E\). The
+quantity \(J\) therefore measures the correlation remaining after that
+part is known.
+
+\begin{lemma}[Conditional quantitative extension]\label{lem:extension}
+Suppose an almost-entropic profile contains labels \(A,X,Y,E\) and any
+additional original labels, with \(H(E\mid X)=H(E\mid Y)=0\). Set
+\[
+  D=I(A;X\mid Y)+I(A;Y\mid X),
+  \qquad J=I(X;Y\mid E).
+\]
+For every integer \(m\geq1\) and every \(\theta\geq0\), the entire original
+profile has an almost-entropic extension by \(W\) satisfying
+\[
+  H(W\mid X,Y)=H(E\mid W)=0.
+\]
+If \(r=I(A;X,Y\mid W)\) and \(e=H(W\mid X)+H(W\mid Y)\), then
+\begin{equation}\label{eq:conditional-extension}
+  r+\theta e
+  \leq \left(1+\frac{\theta(m-1)}2\right)D+\frac Jm.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Write \(\mathcal N\) for the full original tuple and put
+\(M=(X,Y,E)\) and \(c=H(A\mid M)=H(A\mid X,Y)\). Add
+\(R_1,\ldots,R_m\) as conditionally independent copies of \(A\) over \(M\),
+independent of \(\mathcal N\) given \(M\). Write
+\(\mathcal I=\{1,\ldots,m\}\) and denote the resulting profile by \(f\).
+For each \(j\),
+\[
+  H_f(R_j\mid\mathcal N,R_{\mathcal I\setminus\{j\}})=c.
+\]
+Tighten each \(R_j\) using Lemma~\ref{lem:tightening}. A subtraction for
+another label appears in both terms defining the next conditional
+entropy and cancels. Thus each tightening subtracts \(c\), and the final
+profile \(g\) satisfies
+\begin{equation}\label{eq:individual-tightening}
+  H_g(Q,R_B)=H_f(Q,R_B)-|B|c
+  \quad(Q\subseteq\mathcal N,\ B\subseteq\mathcal I).
+\end{equation}
+All original entropies are preserved, and every tightened \(R_j\) is
+determined by \(M\), hence by \((X,Y)\).
+
+For completeness, the copied profile can be obtained for an
+almost-entropic input by first using finite entropic approximants. Always
+include \(E\) in the copy base \(M\); its functional dependencies need not
+hold exactly on the approximants. The finitely many added coordinates
+are bounded by the original entropies and \(mH(A)\), so a subsequence
+converges. The copy identities and the finite sequence of tightening
+maps are continuous, giving the profile and identities above.
+
+In \(g\), define \(W_i=(E,R_1,\ldots,R_i)\) for \(0\leq i\leq m\), with
+\(W_0=E\). These tuples satisfy \(H(W_i\mid X,Y)=H(E\mid W_i)=0\).
+Before tightening, the marginal profile on \((M,A,R_1,\ldots,R_m)\)
+is invariant under permutations of \(A,R_1,\ldots,R_m\). This follows from
+conditional exchangeability on each finite approximant. Applying
+\eqref{eq:individual-tightening} gives
+\[
+  H_g(Q,W_{i+1})=H_g(Q,A,W_i)-c
+  \quad\text{for }Q=\varnothing,X,Y,(X,Y).
+\]
+Consequently
+\begin{equation}\label{eq:conditional-copy-recurrence}
+  I_g(X;Y\mid W_{i+1})=I_g(X;Y\mid A,W_i).
+\end{equation}
+Conditional subadditivity before tightening also gives
+\begin{align*}
+  H_g(W_i\mid X)
+  &\leq H(E\mid X)+i\bigl(H(A\mid X,E)-c\bigr)
+    =iI(A;Y\mid X),\\
+  H_g(W_i\mid Y)
+  &\leq H(E\mid Y)+i\bigl(H(A\mid Y,E)-c\bigr)
+    =iI(A;X\mid Y).
+\end{align*}
+
+All subsequent quantities are evaluated in \(g\). Set
+\begin{align*}
+  D_i&=I(A;X\mid Y,W_i)+I(A;Y\mid X,W_i),
+  &q_i&=I(X;Y\mid W_i)-I(X;Y\mid W_{i+1}),\\
+  r_i&=I(A;X,Y\mid W_i),
+  &e_i&=H(W_i\mid X)+H(W_i\mid Y).
+\end{align*}
+Since \(W_i\) is determined by \((X,Y)\), the chain rule and
+\eqref{eq:conditional-copy-recurrence} yield
+\[
+  D_i=D-I(A;W_i\mid X)-I(A;W_i\mid Y)\leq D,
+  \qquad r_i=D_i+q_i.
+\]
+Together with \(e_i\leq iD\), these identities imply
+\begin{align*}
+  \sum_{i=0}^{m-1}(r_i+\theta e_i)
+  &\leq\left(m+\frac{\theta m(m-1)}2\right)D
+       +I(X;Y\mid E)-I(X;Y\mid W_m)\\
+  &\leq\left(m+\frac{\theta m(m-1)}2\right)D+J.
+\end{align*}
+Choose a summand at most the average and retain its \(W_i\) as \(W\).
+This proves \eqref{eq:conditional-extension}. The individual \(q_i\) need
+not be nonnegative; only their telescoping sum is used.
+\end{proof}
+
+The conclusion concerns an almost-entropic extension. In particular, it
+does not assert that all the displayed properties can be realized by one
+finite auxiliary random variable. In the lower-bound argument this is
+sufficient: Shannon inequalities hold on the extended profile.
+
+\section{A six-participant obstruction and cyclic families}\label{sec:family}
+
+Let \(R=\{0,\ldots,5\}\) and let \(\Lambda\) have minimal authorized
+coalitions
+\begin{equation}\label{eq:lambda}
+  R\setminus\{i,i+1\},\qquad 0\leq i<5.
+\end{equation}
+An omitted set is permitted exactly when it is empty, a singleton, or an
+adjacent pair of the path on \(R\). This access structure is the dual of
+\(\overline{P_6}\), but the entropy argument below is applied directly to
+\(\Lambda\).
+
+\begin{lemma}[Weighted six-participant bound]\label{lem:six}
+Every finite perfect scheme for \(\Lambda\) satisfies
+\begin{equation}\label{eq:six}
+  25\bigl(H(X_0)+H(X_5)\bigr)+8\bigl(H(X_2)+H(X_3)\bigr)\geq100H(S).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Normalize \(H(S)=1\) and average the entropy profile with its path
+reflection. Let \(h_0\) be the average endpoint entropy and \(h_2\) the
+average entropy at positions \(2\) and \(3\). Apply
+Lemma~\ref{lem:extension} with
+\[
+  E=X_{\{3,4\}},\quad X=X_{\{2,3,4\}},\quad
+  Y=X_{\{0,3,4\}},\quad A=X_{\{1,3,4\}},
+\]
+and \(m=4\), \(\theta=1\). Adjoin these tuples as distinct deterministic
+aggregate labels while retaining \(S\) and all six original shares; their
+overlapping coordinates then cause no ambiguity in the copy construction.
+Its auxiliary \(W\) obeys \(H(E\mid W)=H(W\mid X,Y)=0\) and
+\begin{equation}\label{eq:extensionrow}
+  L=\frac52D+\frac14J-r-e\geq0.
+\end{equation}
+The identity in Appendix~\ref{app:six} expresses
+\[
+  \frac{25}{33}h_0+\frac8{33}h_2-\frac{50}{33}
+\]
+as a nonnegative rational combination of \(L\) and \(30\) elemental
+Shannon terms. Its only substitutions are perfectness, reflection symmetry
+and the two functional dependencies of \(W\). This proves the displayed
+bound; multiplying by \(66\) gives \eqref{eq:six} in the original variables.
+\end{proof}
+
+\begin{theorem}[Cyclic family bound]\label{thm:family}
+Let \(j\geq2\) and \(k\geq2j+1\) be integers, and put \(n=k+j\).
+Every finite perfect scheme for \(\Cyc_{k,n}\) satisfies
+\begin{equation}\label{eq:averagefamily}
+  \frac1n\sum_{i=0}^{n-1}H(X_i)\geq\frac{50}{33}H(S).
+\end{equation}
+Consequently \(c(k,k+j)\geq50/33\).
+\end{theorem}
+
+\begin{proof}
+Retain, in cyclic order, the six positions
+\[
+  (r_0,\ldots,r_5)=(0,1,j,j+1,2j,2j+1)
+\]
+and let \(B\) contain the remaining participants. The five internal gaps
+are \(1,j-1,1,j-1,1\); each pair of consecutive gaps sums to \(j\).
+The outer gap is \(k-j-1\geq j\).
+
+A cyclic coalition is authorized if and only if all missing positions fit
+in an interval of \(j\) positions, of span \(j-1\). Such an interval
+contains at most two retained positions. If it contains two, they are
+consecutive in the displayed path; conversely every consecutive pair fits.
+Thus \(B\cup A\) is authorized exactly when \(A\) satisfies the \(\Lambda\)
+rule. In particular \(B\) is private. The outer-gap hypothesis is
+essential; at \(k=2j\) an additional endpoint pair can fit.
+
+For each positive-probability value of \(X_B\), the conditional law of the
+retained shares is a perfect \(\Lambda\) scheme with the same secret
+distribution. Applying \eqref{eq:six} and averaging gives
+\[
+  25\bigl(H(X_{r_0}\mid X_B)+H(X_{r_5}\mid X_B)\bigr)
+  +8\bigl(H(X_{r_2}\mid X_B)+H(X_{r_3}\mid X_B)\bigr)\geq100H(S).
+\]
+Remove the conditioning, then sum over the \(n\) rotations of the retained
+positions. Each participant receives total coefficient \(66\), proving
+\eqref{eq:averagefamily}. For uniform \(S\),
+\(H(X_i)\leq\log|\mathcal X_i|\) transfers the bound to the alphabet
+objective; taking the infimum preserves it.
+\end{proof}
+
+\begin{corollary}\label{cor:comparison}
+For every \(k\geq5\),
+\[
+  c(k,k+2)\geq\frac{50}{33}>\frac32=\ell(k,k+2).
+\]
+In particular \eqref{eq:introgap} holds.
+\end{corollary}
+
+Theorem~\ref{thm:family} and Corollary~\ref{cor:comparison} prove
+Theorem~\ref{thm:family-intro}, with \(\ell(k,k+2)=3/2\) from
+\cite{herranz-saez}. This answers the question in
+\cite[Sections~5.1 and~6]{herranz-saez} for the entire suggested family.
+The constant is independent of the secret and share alphabets, so the
+conclusion concerns the infimum, not only finite attainment.
+Appendix~\ref{app:direct} gives a separate certificate proving the
+\((5,7)\) bound directly on seven participants, together with the unique
+symmetric entropy profile that equality would require.
+
+\section{Shannon bounds for neighbouring cyclic structures}\label{sec:shannon}
+
+The next bounds use only Shannon inequalities. Their different proof
+requirements explain why some neighbouring optima can be closed without
+settling \((5,7)\).
+
+\subsection{Three extra participants}
+
+\begin{theorem}\label{thm:three}
+For finite perfect cyclic schemes, the following lower bounds hold for
+average share entropy and hence for the maximum alphabet ratio:
+\begin{equation}\label{eq:threebounds}
+  c(k,k+3)\geq\frac74\ \ (k\geq5),\qquad
+  c(k,k+3)\geq\frac{37}{20}\ \ (k\geq7),\qquad
+  c(9,12)\geq\frac{89}{48}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+On \(R=\{0,\ldots,9\}\) let \(\Pi\) have minimal authorized sets
+\(R\setminus\{i,i+1,i+2\}\), \(0\leq i\leq7\). A positive rational sum of
+elemental Shannon inequalities, after reflection averaging, proves
+\begin{equation}\label{eq:ten}
+  \begin{split}
+  7(H(X_0)+H(X_9))+(H(X_1)+H(X_8))
+   &+6(H(X_2)+H(X_7))\\
+  {}+2(H(X_3)+H(X_6))+4(H(X_4)+H(X_5))
+   &\geq74H(S).
+  \end{split}
+\end{equation}
+The coefficients sum to \(40\). For \(n=k+3\geq12\), retain the ten
+consecutive positions \(0,\ldots,9\) and reveal the other shares. The
+outer gap \(n-9\geq3\) ensures that missing retained positions fit in
+three cyclic positions exactly when they fit in an internal triple of this
+path. The conditional access structure is \(\Pi\) and the revealed
+coalition is private. Condition, apply \eqref{eq:ten}, average, and remove
+conditioning. Rotation and summation yield the average-share bound
+\(37/20\) for \(k\geq9\).
+
+The remaining finite cases follow from the exact certificates in
+Table~\ref{tab:shannon}. For a symmetric normalized profile, their
+weighted Shannon sums equal \(t-b\), where \(t\) is the average singleton
+entropy and \(b\) is the stated bound. The ten-position identity has the
+weighted singleton objective in \eqref{eq:ten} instead. For \(k\geq9\) the
+bound \(37/20\) exceeds \(7/4\), and Table~\ref{tab:shannon} covers
+\(k=5,\ldots,8\). The dual identities, not the feasibility of numerical LP
+solutions, establish the lower bounds.
+\end{proof}
+
+\begin{table}[tbp]
+  \centering
+  \begin{tabular}{lrr}
+    \toprule
+    Access structure & Lower bound & Positive Shannon terms \\
+    \midrule
+    \(\Cyc_{5,8}\) & \(7/4\) & 24 \\
+    \(\Cyc_{6,9}\) & \(7/4\) & 28 \\
+    \(\Cyc_{7,10}\) & \(37/20\) & 54 \\
+    \(\Cyc_{8,11}\) & \(37/20\) & 81 \\
+    \(\Cyc_{9,12}\) & \(89/48\) & 130 \\
+    Ten-position path \(\Pi\) & \(37/20\) & 198 \\
+    \(\Cyc_{7,11}\) & \(2\) & 89 \\
+    \(\Cyc_{8,13}\) & \(2\) & 242 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Exact Shannon certificates used for the neighbouring bounds.
+    The counts exclude optimization-cap bookkeeping rows.}
+  \label{tab:shannon}
+\end{table}
+
+The prior values \(c(3,6)=c(4,7)=3/2\) and \(\ell(k,k+3)=5/3\) for
+\(k\geq3\) are given in~\cite{herranz-saez}. Thus the comparison favours
+the circle for \(k=3,4\) and the line for every \(k\geq5\).
+Section~\ref{sec:exact} shows equality at \(7/4\) precisely for \(k=5,6\),
+within \(k\geq3\). The exact larger values remain undetermined.
+
+\subsection{A common nine-inequality argument}
+
+The following short proof replaces longer certificates for two cases that
+admit matching constructions. Its all-size scope is useful for
+understanding the cancellation, though for \(j\geq5\) the numerical bound
+is already implied by~\cite[Theorem~10]{herranz-saez}.
+
+\begin{lemma}\label{lem:nine}
+For every \(j\geq3\), each perfect scheme for \(\Cyc_{j+2,2j+2}\) satisfies
+\(\bar\rho_H\geq7/4\).
+\end{lemma}
+
+\begin{proof}
+Put \(n=2j+2\), \(P=\Z/n\Z\), normalize \(H(S)=1\), and average the
+participant entropy function \(h\) over the dihedral group. Write
+\(h(\{i\})=t\). For ordinary inclusive intervals \([a,b]\), define
+\[
+  \mathsf S(A,B)=h(A)+h(B)-h(A\cup B)-h(A\cap B),\qquad
+  \mathsf M(A,B)=h(B)-h(A)\quad(A\subseteq B).
+\]
+Submodularity and monotonicity give nonnegativity. If \(A,B\) are
+authorized and \(A\cap B\) is private, \(\mathsf S(A,B)\geq1\). If \(A\) is
+private and \(B\) authorized, \(\mathsf M(A,B)\geq1\). Both strengthened
+statements follow by retaining \(S\) in a Shannon inequality and using
+\eqref{eq:perfectness}.
+
+Use the nine rows of Table~\ref{tab:nine}. If \(L_r\) is the indicated
+\(\mathsf S\) or \(\mathsf M\) minus its constant \(\delta_r\), each
+\(L_r\geq0\) and
+\begin{equation}\label{eq:ninesum}
+  \sum_{r=1}^9 w_rL_r=4t-7.
+\end{equation}
+For completeness, write \(U_r=A_r\cup B_r\) and \(I_r=A_r\cap B_r\).
+The nonsingleton terms cancel by the following identifications, where
+\(\sim\) means a rotation or reflection:
+\begin{gather*}
+  B_1=I_4,\quad U_1=A_4,\quad B_4\sim U_2,\quad B_2\sim I_5,\\
+  B_3\sim I_8,\quad U_3\sim B_6=B_7,\quad U_4=A_6,\\
+  A_5\sim I_6,\quad B_5\sim I_7,\quad U_5\sim A_7,\\
+  U_6=U_7=U_8=B_9,\quad A_8\sim B_8,\quad A_9=A_8.
+\end{gather*}
+The nonliteral identifications are given, in the displayed order, by
+\(x\mapsto x-2\), \(j+1-x\), \(x-1\), \(j+1-x\), \(j+2-x\), \(j+2-x\),
+\(x+1\), and \(n-2-x\). Rows 1--3 leave \((1+1+2)t=4t\).
+Rows 4, 6, 7 and 9 contribute constants \(1+1+1+4=7\).
+Their authorization conditions hold for every \(j\geq3\): in rows 6 and 7
+the interval \([2,n-2]\) has length \(2j-1\geq j+2\), and their
+intersections are private. Row 9 has private \(A_9\) and authorized
+\(B_9\). This proves \eqref{eq:ninesum} and the bound.
+\end{proof}
+
+\begin{table}[tbp]
+  \centering\small\setlength{\tabcolsep}{4pt}
+  \begin{tabular}{clllrr}
+    \toprule
+    \(r\) & Kind & \(A_r\) & \(B_r\) & \(w_r\) & \(\delta_r\) \\
+    \midrule
+    1 & \(\mathsf S\) & \(\{0\}\) & \([1,j+1]\) & 1 & 0 \\
+    2 & \(\mathsf S\) & \(\{0\}\) & \([1,j]\cup\{n-1\}\) & 1 & 0 \\
+    3 & \(\mathsf S\) & \(\{0\}\) & \(P\setminus\{0,j,j+2\}\) & 2 & 0 \\
+    4 & \(\mathsf S\) & \([0,j+1]\) & \([1,j+2]\) & 1 & 1 \\
+    5 & \(\mathsf S\) & \([0,j]\cup\{j+2\}\) & \([1,j]\cup\{j+2,n-1\}\) & 1 & 0 \\
+    6 & \(\mathsf S\) & \([0,j+2]\) & \(\{0\}\cup[2,n-2]\) & 1 & 1 \\
+    7 & \(\mathsf S\) & \([0,j+1]\cup\{j+3\}\) & \(\{0\}\cup[2,n-2]\) & 1 & 1 \\
+    8 & \(\mathsf S\) & \(P\setminus\{j+1,n-1\}\) & \(P\setminus\{j-1,n-1\}\) & 2 & 0 \\
+    9 & \(\mathsf M\) & \(P\setminus\{j+1,n-1\}\) & \(P\setminus\{n-1\}\) & 4 & 1 \\
+    \bottomrule
+  \end{tabular}
+  \caption{The nine aggregate inequalities in \eqref{eq:ninesum}.
+    They are not nine elemental Shannon rows.}
+  \label{tab:nine}
+\end{table}
+
+\section{Matching constructions and exact values}\label{sec:exact}
+
+We now pair the lower bounds with linear graph constructions. The graph
+descriptions below specialize~\cite[Lemma~12]{herranz-saez}: when
+\(2\leq j<(k+3)/2\), the minimal authorized sets in \(\Cyc_{k,k+j}^*\) are
+the edges \(\{i,i+s\}\), \(j\leq s\leq k\).
+
+\begin{theorem}\label{thm:exact}
+The five equalities in \eqref{eq:introexact} hold for unrestricted finite
+perfect schemes and are attained by linear schemes. The same values are
+optimal for average share entropy. The dimensions of the schemes for the
+original cyclic structures are listed in Table~\ref{tab:schemes}.
+\end{theorem}
+
+\begin{table}[tbp]
+  \centering
+  \begin{tabular}{lccrrr}
+    \toprule
+    \((k,n)\) & Ratio & Field & Secret & Share & Randomness \\
+    \midrule
+    \((5,8)\)  & \(7/4\) & \(\Fp{17}\) & 4 & 7 & 36 \\
+    \((6,9)\)  & \(7/4\) & \(\Fp{17}\) & 4 & 7 & 44 \\
+    \((6,10)\) & \(7/4\) & \(\Fp{23}\) & 4 & 7 & 46 \\
+    \((7,11)\) & \(2\)   & \(\Fp{17}\) & 2 & 4 & 31 \\
+    \((8,13)\) & \(2\)   & \(\Fp{17}\) & 2 & 4 & 37 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Dimensions of schemes for the original cyclic access structures,
+    not only for their graph duals. The \((6,10)\) optimum also follows from
+    prior prism results and duality.}
+  \label{tab:schemes}
+\end{table}
+
+\subsection{The graph-cover construction}
+
+We use the standard decomposition method~\cite{stinson}. Suppose each
+vertex belongs to \(d\) ideal blocks and each graph edge is covered by at
+least \(r\) distinct blocks. For an \(r\)-coordinate secret, evaluate its
+degree-\((r-1)\) polynomial at distinct field labels \(b\) for the blocks.
+Write the evaluation as \(y_b\) and use a fresh uniform mask \(R_b\) in
+each block. A complete bipartite block gives \(R_b\) to one side and
+\(R_b+y_b\) to the other. A triangle gives \(R_b+uy_b\) to its three
+vertices, with distinct nonzero labels \(u\).
+
+An edge recovers \(r\) distinct evaluations and hence the secret. An
+independent coalition meets at most one side of each bipartite block and
+one vertex of each triangle; independent masks make all of its
+observations secret-independent. The share ratio is at most \(d/r\).
+Linear code duality then supplies an original cyclic scheme whenever the
+graph is precisely the cyclic dual. This last hypothesis is checked below.
+
+\subsection{The two cost-two cases}
+
+Let \(n=2j+3\), \(k=j+3\), and \(2\leq j\leq5\). For each
+\(t\in\Z/n\Z\) take the complete bipartite block with sides
+\begin{equation}\label{eq:c4cover}
+  \{t,t-2\}\quad\text{and}\quad\{t+j,t+j+1\}.
+\end{equation}
+The cyclic dual has edge differences \(j,j+1,j+2,j+3\). Every vertex
+occurs in four blocks and every edge in two. A two-coordinate secret with
+evaluations \(y_t=S_0+tS_1\) over a prime field of size greater than \(n\)
+gives ratio two. The code dimension on the graph side is \(n+2\); the
+orthogonal dual has dimension \(3n\), leaving \(3n-2\) random coordinates
+after the two dealer coordinates are put in systematic form.
+
+At \(j=4,5\), the exact Shannon identities in Table~\ref{tab:shannon} give
+\(\bar\rho_H\geq2\), so the constructions prove \(c(7,11)=c(8,13)=2\).
+At \(j=3\) this construction is valid but a better cover gives \(7/4\).
+
+\subsection{The six-of-nine case}
+
+For \((k,n)=(6,9)\), multiplication of vertex labels by two relabels the
+dual as \(C_9(1,3)\), with edge differences \(\pm1,\pm3\). For every
+\(t\in\Z/9\Z\) use a \(K_{2,3}\) block with sides
+\begin{equation}\label{eq:k23}
+  \{t,t+2\}\quad\text{and}\quad\{t-1,t+1,t+3\}.
+\end{equation}
+Add two copies of each triangle \(\{t,t+3,t+6\}\), \(t=0,1,2\).
+Each vertex belongs to five bipartite blocks and two triangles.
+Each difference-one edge belongs to four bipartite blocks; each
+difference-three edge belongs to two bipartite blocks and two triangles.
+Thus every vertex has load seven and every edge has coverage four.
+
+There are fifteen blocks. A four-coordinate secret evaluated at
+\(b=0,\ldots,14\) over \(\Fp{17}\) and the masks described above give graph
+ratio \(7/4\). Its code dimension is \(4+15=19\). The dual code dimension
+is \((4+9\cdot7)-19=48\), giving \(44\) random coordinates. Undoing the
+relabelling gives exactly \(\Cyc_{6,9}\). The lower bound in
+Theorem~\ref{thm:three} matches, so \(c(6,9)=7/4\).
+
+\subsection{The path-and-square cases}
+
+Put \(m=j+1\) and \(n=2m\), and let \(G_j\) have edge differences
+\(j,m,n-j\). For every vertex \(t\) take one path block with sides
+\(\{t\}\) and \(\{t-j,t+j\}\). For each \(0\leq t<m\) take two copies of
+the square with sides
+\begin{equation}\label{eq:squares}
+  \{t,t+j+m\}\quad\text{and}\quad\{t+j,t+m\}.
+\end{equation}
+Every vertex belongs to three path blocks and four square blocks.
+A rim edge is covered by two paths and two square copies, while a
+matching edge is covered by four square copies. The load and coverage
+are again seven and four. There are \(2n\) blocks, so a prime field with
+\(p>2n\) permits the four-coordinate construction.
+
+For \(j=3,4\), this graph is exactly \(\Cyc_{j+2,2j+2}^*\), by the stated
+range of~\cite[Lemma~12]{herranz-saez}. The graph-side code has dimension
+\(4+2n\), its dual has dimension \(5n\), and the original cyclic randomness
+dimension is \(5n-4\). This gives the two constructions in
+Table~\ref{tab:schemes}. Lemma~\ref{lem:nine} gives their matching lower
+bounds.
+
+This is the established ladder decomposition
+of~\cite[Claim~2.1]{csirmaz2007}. Moreover \(G_4\) is the pentagonal prism,
+for which \cite[Theorem~2.3]{csirmaz2007} gives a Shannon-type \(7/4\)
+lower bound. By Shannon-polymatroid duality and linear duality, the cyclic
+\((6,10)\) value is already a consequence of those prior results. The
+common proof above and the explicit original-rule matrices provide another
+complete cyclic realization; we do not claim a new prism optimum or a new
+general decomposition method.
+
+\subsection{Where the graph construction stops}
+
+The block-count identities continue beyond the displayed ranges, but the
+graph is then no longer the whole cyclic dual. For the path-and-square
+cover at \(j\geq5\), the triple \(\{0,j-1,2j-2\}\) is independent in
+\(G_j\) yet authorized in \(\Cyc_{j+2,2j+2}^*\). Its cyclic gaps are
+\(j-1,j-1,4\), each too short for its complement to contain \(j+2\)
+consecutive positions. All pairs remain graph-private. The first missing
+triple is \(\{0,4,8\}\) for cyclic \((7,12)\).
+
+Likewise the cover \eqref{eq:c4cover} stops realizing the cyclic dual at
+\(j=6\): for \((9,15)\), the authorized dual triple \(\{0,5,10\}\) is
+independent in the covered graph. These examples explain why graph covers
+do not yield the corresponding all-parameter cyclic upper bounds.
+They do not rule out hypergraph or other constructions handling the
+additional authorized triples.
+
+\section{The remaining gap}\label{sec:discussion}
+
+For \((5,7)\) the explicit scheme is optimal within the linear and
+normal-subgroup homomorphic classes, while arbitrary perfect schemes
+remain in the interval \([50/33,8/5]\). For five neighbouring parameter
+pairs, Shannon lower bounds meet linear constructions and determine the
+unrestricted optimum. The three-extra-participant comparison is fully
+determined in direction, but the exact values for \(k\geq7\) remain open.
+
+The gap at \((5,7)\) raises a specific question about nonlinear
+compatibility. In the dihedrally averaged equality profile of
+Appendix~\ref{app:direct}, the conditional entropy coordinates for
+\(E=(X_1,X_2,X_4)\) and \(U=X_0\), \(V=X_5\), \(T=X_3\), \(W=X_6\) have the
+local access rule with minimal authorized sets \(UT,VT,UVW\). These
+coordinates satisfy
+\begin{gather*}
+  \Delta=I(U;V\mid E)-I(U;V\mid W,E)=\frac7{33}H(S),\\
+  L=I(U;W\mid V,E)+I(V;W\mid U,E)=\frac2{33}H(S).
+\end{gather*}
+An inequality \(\Delta\leq3L\) under all the required local premises would
+exclude that profile. No such nonlinear inequality has been proved here.
+
+There is also a separate limiting issue. A result for finite laws does not
+automatically cover sequences of schemes whose ratios approach a limit.
+A stronger unrestricted bound would need a direct almost-entropic argument,
+a suitable repair or density theorem, or a source-independent inequality
+controlling the errors. Whether \(c(5,7)\) equals \(50/33\), equals
+\(8/5\), or lies strictly between them, and whether any nonlinear scheme
+improves on \(8/5\), remain open.
+
+For further cyclic values, the immediate cases are \((7,10)\), \((8,11)\)
+and \((9,12)\), with lower bounds \(37/20\), \(37/20\) and \(89/48\).
+A structural explanation of when the graph constructions match
+unrestricted lower bounds would be more general than solving these
+instances separately. Beyond the graph-duality ranges, constructions must
+handle the extra authorized dual triples.
+
+\subsection*{Data and code availability}
+
+The matrices, exact certificates, verification programs, manuscript source
+and editable figures are in the accompanying repository,
+\begin{center}\repourl.\end{center}
+The record is archived on Figshare as
+\href{https://doi.org/10.6084/m9.figshare.35151964}{doi:10.6084/m9.figshare.35151964},
+together with the unchanged October manuscript and supplement
+\cite{julsgaard-october}. The code is released under the MIT License; the
+paper, figures and data are released under CC BY 4.0.
+
+\subsection*{AI assistance}
+
+OpenAI Codex provided substantial assistance in literature searches,
+mathematical exploration, construction and proof development, code and
+certificate extraction, drafting, and figure and manuscript production.
+Claude (Anthropic) assisted in consolidating this version and
+independently re-checked the six-participant and seven-participant
+certificates. The verification uses separately implemented checks and
+derivations. This manuscript has not yet undergone independent human peer
+review.
+
+\appendix
+
+\section{Exact certificates and reproduction}\label{app:verification}
+
+The lower-bound certificates specify a term type, two atomic labels when
+applicable, a conditioner mask and a rational weight. Expand
+\[
+  I_{i,j\mid K}=h(K\cup\{i\})+h(K\cup\{j\})-h(K)-h(K\cup\{i,j\}),
+\]
+eliminate dealer coordinates by \eqref{eq:perfectness}, and identify only
+the specified symmetry orbits. Removing a recorded objective cap row leaves
+the weighted singleton lower-bound identity. The checkers reconstruct the
+literal consecutive authorization rule and perform these operations with
+exact fractions. Matrix verification uses exact finite-field ranks.
+Floating-point LPs were used for discovery only, not as proof certificates.
+
+Run the following with Python 3.12 from the folder
+\path{src/verification} of the repository \repourl.
+\begin{enumerate}
+  \item \verb|python -m unittest discover -s tests| runs the unit tests of
+    the exact checker.
+  \item \verb|python constructions/component_lift.py --field 17|\newline
+    Writes the dual-graph scheme and its determinant certificate.
+    Expect the fourteen residues in Table~\ref{tab:determinants}.
+  \item \verb|python verify_scheme.py| followed by
+    \path{constructions/component_lift_F17.json} and
+    \path{constructions/cyclic_5_7_8_5.json} checks
+    \eqref{eq:rank-leakage} on all \(128\) coalitions of each scheme.
+  \item \verb|python lower_bound/check_extensions.py --ci|\newline
+    Pass \path{lower_bound/graph_ci_certificate.json} to verify the exact
+    common-information linear lower bound \(8/5\) on \(\overline{C_7}\),
+    and \path{lower_bound/original_ci_8_5.json} to verify the
+    homomorphic bound of Section~\ref{sec:homomorphic} (\(163\) terms).
+  \item \verb|python lower_bound_50_33/check_six_minor.py| verifies the
+    identity of Lemma~\ref{lem:six} (\(31\) terms) and rejects mutations.
+  \item \verb|python lower_bound_50_33/check_embedding.py| tests the
+    retained-position embedding of Theorem~\ref{thm:family} on \(152\)
+    parameter pairs.
+  \item \verb|python lower_bound_50_33/check_direct_seven.py|\newline
+    Pass \path{lower_bound_50_33/direct_seven_certificate.json} to verify
+    the \(24\)-term certificate of Appendix~\ref{app:direct}.
+  \item \verb|python exact_values/check_shannon_family.py|\newline
+    \verb|python exact_values/check_diagonal.py|\newline
+    These verify the certificates in Table~\ref{tab:shannon}.
+  \item \verb|python exact_values/check_ladder_identity.py| verifies
+    \eqref{eq:ninesum}, and\newline
+    \verb|python exact_values/check_three_gap_transfer.py| tests the
+    ten-position transfer in the proof of Theorem~\ref{thm:three}.
+  \item \verb|python exact_values/ladder_cover.py|\newline
+    \verb|python exact_values/nine_vertex_cover.py|\newline
+    \verb|python exact_values/circulant_c4.py|\newline
+    These rebuild the schemes of Table~\ref{tab:schemes} and compare
+    them with the stored scheme files, which are in the folder
+    \path{constructions/}. Passing each stored file to
+    \verb|verify_scheme.py| checks it on every coalition.
+  \item \verb|python nonattainment/check_face.py|\newline
+    \verb|python nonattainment/check_dm.py| with
+    \path{nonattainment/dm_single_farkas.json}\newline
+    These verify Appendix~\ref{app:face}.
+\end{enumerate}
+
+\section{The six-participant certificate}\label{app:six}
+
+Normalize \(H(S)=1\). Use labels \(0,\ldots,5\) for shares, \(6\) for \(S\)
+and \(7\) for \(W\). A bit mask denotes a label set: bit \(i\) is present
+exactly when label \(i\) belongs to the set. Define, with
+\(N=\{0,\ldots,7\}\) and \(X_6=S\), \(X_7=W\),
+\[
+  h_i=H(X_i\mid X_{N\setminus\{i\}}),\qquad
+  I_{i,j\mid K}=I(X_i;X_j\mid X_K).
+\]
+The symbol \(L\) denotes \eqref{eq:extensionrow} for the tuples in the
+proof of Lemma~\ref{lem:six}. Under \eqref{eq:perfectness}, path reflection
+and \(H(W\mid X_{\{0,2,3,4\}})=H(X_{\{3,4\}}\mid W)=0\), the terms in
+Table~\ref{tab:sixcertificate} sum to
+\begin{equation}\label{eq:certsum}
+  \sum_q w_q q=\frac{25}{33}h_0^{\mathrm{av}}
+              +\frac8{33}h_2^{\mathrm{av}}-\frac{50}{33},
+\end{equation}
+where \(h_0^{\mathrm{av}}=(H(X_0)+H(X_5))/2\) and
+\(h_2^{\mathrm{av}}=(H(X_2)+H(X_3))/2\). All coefficients are nonnegative.
+
+\begin{table}[tbp]
+  \centering\small
+  \begin{tabular}{lr@{\qquad}lr}
+    \toprule
+    Term & Weight & Term & Weight \\
+    \midrule
+    \(h_{0}\) & \(\frac{1}{3}\) & \(I_{0,5\mid 24}\) & \(\frac{5}{33}\) \\
+    \(h_{5}\) & \(\frac{14}{33}\) & \(I_{0,7\mid 110}\) & \(\frac{5}{11}\) \\
+    \(I_{0,1\mid 80}\) & \(\frac{2}{33}\) & \(I_{1,2\mid 64}\) & \(\frac{2}{33}\) \\
+    \(I_{0,1\mid 64}\) & \(\frac{5}{11}\) & \(I_{1,3\mid 113}\) & \(\frac{2}{33}\) \\
+    \(I_{0,1\mid 48}\) & \(\frac{2}{33}\) & \(I_{1,3\mid 64}\) & \(\frac{2}{11}\) \\
+    \(I_{0,2\mid 248}\) & \(\frac{4}{33}\) & \(I_{1,6\mid 184}\) & \(\frac{4}{33}\) \\
+    \(I_{0,2\mid 120}\) & \(\frac{1}{3}\) & \(I_{2,3\mid 82}\) & \(\frac{2}{33}\) \\
+    \(I_{0,2\mid 66}\) & \(\frac{2}{33}\) & \(I_{2,3\mid 80}\) & \(\frac{2}{11}\) \\
+    \(I_{0,2\mid 10}\) & \(\frac{1}{3}\) & \(I_{2,5\mid 152}\) & \(\frac{2}{33}\) \\
+    \(I_{0,3\mid 118}\) & \(\frac{2}{33}\) & \(I_{2,7\mid 122}\) & \(\frac{4}{33}\) \\
+    \(I_{0,3\mid 66}\) & \(\frac{13}{33}\) & \(I_{3,7\mid 118}\) & \(\frac{8}{33}\) \\
+    \(I_{0,3\mid 48}\) & \(\frac{8}{33}\) & \(I_{5,7\mid 26}\) & \(\frac{4}{33}\) \\
+    \(I_{0,4\mid 96}\) & \(\frac{10}{33}\) & \(I_{5,7\mid 20}\) & \(\frac{2}{33}\) \\
+    \(I_{0,5\mid 152}\) & \(\frac{2}{33}\) & \(I_{5,7\mid 17}\) & \(\frac{2}{33}\) \\
+    \(I_{0,5\mid 94}\) & \(\frac{8}{33}\) & \(L\) & \(\frac{4}{33}\) \\
+    \(I_{0,5\mid 64}\) & \(\frac{10}{33}\) & & \\
+    \bottomrule
+  \end{tabular}
+  \caption{All coefficients in the six-participant identity
+    \eqref{eq:certsum}.}
+  \label{tab:sixcertificate}
+\end{table}
+
+\section{The Shannon face at \texorpdfstring{\(3/2\)}{3/2} and finite nonattainment}\label{app:face}
+
+This appendix shows that Shannon inequalities alone stop at \(3/2\) for
+\(\Gamma\), and gives an elementary argument that no finite scheme attains
+\(3/2\). The latter is implied by Theorem~\ref{thm:family}, but its proof
+uses only the finite Double Markov lemma and no almost-entropic extension.
+
+Suppose \(H(S)=1\) and \(H(X_i)\leq 3/2\) for all \(i\). Write
+\(h(m)=H(X_A)\) for the coalition \(A\) with bit mask
 \(m=\sum_{i\in A}2^i\).
 
 \begin{lemma}[Exact endpoint face]\label{lem:face}
@@ -262,9 +1108,10 @@ With \(z_j=6-h(m_j)\), the full face is given by
   z_j\geq 0,\qquad z_j+z_{j+1}\leq \tfrac12
   \qquad (j\bmod 7).
 \end{equation}
+In particular the Shannon-polymatroid optimum for \(\Gamma\) is \(3/2\).
 \end{lemma}
 
-\begin{table}[!b]
+\begin{table}[tbp]
   \centering
   \begin{tabular}{lc}
     \toprule
@@ -285,24 +1132,29 @@ With \(z_j=6-h(m_j)\), the full face is given by
 \begin{proof}
 Eliminate the secret-containing coordinates using \eqref{eq:perfectness},
 leaving \(127\) variables. The \(34\) rational primal and dual
-certificates in Appendix~\ref{app:verification} give both coordinate
-bounds for a representative of each of the seventeen nonempty
-dihedral set orbits. They fix the coordinates in Table~\ref{tab:face}
-and bound each exceptional coordinate between \(11/2\) and \(6\).
-The bounds transfer to each orbit by invariance of the constraints.
+certificates give both coordinate bounds for a representative of each of
+the seventeen nonempty dihedral set orbits. They fix the coordinates in
+Table~\ref{tab:face} and bound each exceptional coordinate between
+\(11/2\) and \(6\). The bounds transfer to each orbit by invariance of the
+constraints.
 
 After substitution, each facet in \eqref{eq:face} occurs among the
 source inequalities. For sufficiency, all \(30\) vertices of
 \eqref{eq:face} pass every source inequality. These are one half times
 the indicator vectors of the \(29\) independent sets of a seven-cycle,
 including the empty set, and the all-\(1/4\) vector. Convexity then
-gives sufficiency. Appendix~\ref{app:verification} describes the exact
-enumeration.
+gives sufficiency.
+
+In the certificates, let \(x\geq0\) collect the \(127\) participant
+coordinates. The rows of \(Mx\leq d\) are the seven share caps and the
+elemental inequalities on the eight variables \(S,X_0,\ldots,X_6\). For a
+coordinate objective \(q\), a certificate gives rational vectors
+\(x\geq0\) and \(y\geq0\) with \(Mx\leq d\) and \(M^\top y\geq q\). Then
+\(q\cdot x\leq d\cdot y\), with equality certifying the optimum. Both signs
+of each orbit representative are checked. The face audit examines every
+seven-constraint subset of the fourteen facets of \eqref{eq:face} by exact
+rational elimination.
 \end{proof}
-
-\section{Finite nonattainment}\label{sec:nonattainment}
-
-\subsection{A common part from Double Markov}
 
 Let \(E=\{1,2,4\}\) and write \(D_k=E\cup\{k\}\) for \(k\in\{0,5,6\}\).
 Lemma~\ref{lem:face} gives
@@ -322,8 +1174,6 @@ joint probability is positive. The identities \eqref{eq:markov-premises}
 make the conditional law of \(X_{D_6}\) constant along edges and hence
 throughout each component. The component label \(U\) is a function of
 either endpoint and fixes \(X_E\), since both endpoints contain \(X_E\).
-
-\subsection{An entropy inequality around the cycle}
 
 Set
 \begin{equation}\label{eq:aux-entropies}
@@ -362,9 +1212,7 @@ The mask \(86\) represents \(Q=\{1,2,4,6\}\), and \(90\) represents
 \(Q+2\). Applying the argument after each cyclic rotation gives seven
 inequalities whose entropy terms cancel, yielding \(0\geq7/2\)
 (Figure~\ref{fig:cycle}). Each rotation constructs its own common part.
-The contradiction proves the entropy claim in
-Theorem~\ref{thm:nonattainment}. Taking the secret uniformly proves the
-alphabet-log claim by \eqref{eq:ratios}.
+Hence no finite perfect scheme for \(\Gamma\) has \(\rho_H=3/2\).
 
 \begin{figure}[tbp]
   \centering
@@ -375,85 +1223,74 @@ alphabet-log claim by \eqref{eq:ratios}.
   \label{fig:cycle}
 \end{figure}
 
-The exact conditional independences in \eqref{eq:markov-premises} are
-available at equality. Whether a sequence of finite schemes can approach
-\(3/2\), and whether any nonlinear scheme improves on \(8/5\), remain open.
-
-\subsection*{Data and code availability}
-
-The matrices, exact certificates, verification programs, manuscript source
-and editable figures are in the accompanying repository,
-\begin{center}\repourl.\end{center}
-The code is released under the MIT License; the paper, figures and data are released
-under CC BY 4.0.
-
-\subsection*{AI assistance}
-
-OpenAI Codex provided substantial assistance in literature searches,
-mathematical exploration, construction and proof development, code and
-certificate extraction, drafting, and figure and manuscript production.
-The verification uses separately implemented checks and derivations.
-This manuscript has not yet undergone independent human peer review.
-
-\appendix
-\section{Exact certificates and reproduction}\label{app:verification}
-
-After \eqref{eq:perfectness}, let \(x\geq0\) collect the \(127\)
-participant coordinates. The rows of \(Mx\leq d\) are the seven share
-caps and the elemental inequalities \(H(Y_i\mid Y_{[8]\setminus\{i\}})\geq0\)
-and \(I(Y_i;Y_j\mid Y_K)\geq0\) on the eight variables \(S,X_0,\ldots,X_6\),
-for distinct \(i,j\) and \(K\subseteq[8]\setminus\{i,j\}\). The verifier
-reconstructs the source rows from their labels and checks their
-coefficients over the rationals. For a coordinate objective \(q\),
-a certificate gives rational vectors
-\(x\geq0\) and \(y\geq0\) with \(Mx\leq d\) and \(M^\top y\geq q\).
-Then \(q\cdot x\leq d\cdot y\), with equality certifying the optimum.
-Both signs of each orbit representative are checked. The face audit
-examines every seven-constraint subset of the fourteen facets of
-\eqref{eq:face} by exact rational elimination. The resulting \(30\)
-feasible vertices exhaust the vertices of the bounded face and pass
-all source rows.
-
-\begin{samepage}
 The nonattainment certificate weights the first, second and fifth terms
 of \eqref{eq:five-cmis} by four and the third and fourth by two. After
 subtracting four times the zero conditional mutual information in
-\eqref{eq:common-part}, the sum is
-\begin{equation}\label{eq:six-term}
-  -1+2h(90)-2h(86).
-\end{equation}
-Its seven rotations sum to \(-7\). The checker verifies the supplied
-rational weights and derives the rotated identities separately with
-all seven exceptional entropies left free.
-\end{samepage}
+\eqref{eq:common-part}, the sum is \(-1+2h(90)-2h(86)\). Its seven
+rotations sum to \(-7\). The checker verifies the supplied rational
+weights and derives the rotated identities separately with all seven
+exceptional entropies left free.
 
-\subsection{Commands and expected outcomes}
+\section{A direct seven-participant certificate}\label{app:direct}
 
-Run the following with Python 3.12 from the folder
-\path{src/verification} of the repository \repourl.
-\begin{enumerate}
-  \item \verb|python construction/component_lift.py --field 17|\newline
-    Writes the dual-graph scheme and its determinant certificate,
-    \path{construction/component_lift_F17_certificate.json}.
-    Expect the fourteen residues in Table~\ref{tab:determinants}.
-  \item \verb|python verify_scheme.py| followed by the two paths
-    \path{construction/component_lift_F17.json} and
-    \path{construction/cyclic_5_7_8_5.json} checks
-    \eqref{eq:rank-leakage} on all \(128\) coalitions of each scheme.
-    Expect zero leakage for every unauthorized coalition and recovery of
-    five symbols for every authorized coalition.
-  \item \verb|python nonattainment/check_face.py| checks
-    \path{nonattainment/face.json}. Expect \(34\) exact coordinate
-    certificates, a seven-dimensional face, and \(30\) feasible vertices.
-  \item \verb|python nonattainment/check_dm.py|\newline
-    Pass \path{nonattainment/dm_single_farkas.json} to check the
-    six-term certificate. Expect the seven rotated identities to sum to \(-7\).
-  \item \verb|python lower_bound/check_extensions.py --ci|\newline
-    Pass \path{lower_bound/graph_ci_certificate.json} to verify the exact
-    common-information linear lower bound \(8/5\) on \(\overline{C_7}\).
-\end{enumerate}
+The proof of Theorem~\ref{thm:family} uses the six-participant obstruction
+and its cyclic transfer. A separate certificate proves the \((5,7)\) bound
+directly and supplies equality constraints. Normalize \(H(S)=1\) and
+average the seven-share profile dihedrally. Apply
+Lemma~\ref{lem:extension} with
+\[
+  E=X_{\{1,2,4\}},\quad X=X_{\{0,1,2,4\}},\quad
+  Y=X_{\{1,2,4,5\}},\quad A=X_{\{1,2,4,6\}},
+\]
+and \(m=4\), \(\theta=1\), and write \(L=(5/2)D+(1/4)J-r-e\geq0\).
+Let \(Y_i=X_i\) for \(0\leq i\leq6\), \(Y_7=S\) and \(Y_8=W\). For a
+nine-label mask \(K\), write \(I_{i,j\mid K}=I(Y_i;Y_j\mid Y_K)\) and
+\(h_3=H(Y_3\mid Y_{\{0,\ldots,8\}\setminus\{3\}})\).
 
-\begin{thebibliography}{9}
+\begin{table}[tbp]
+  \centering\small
+  \begin{tabular}{lr@{\qquad}lr}
+    \toprule
+    Term & Weight & Term & Weight \\
+    \midrule
+    \(h_3\) & \(4/33\) & \(I_{0,3\mid70}\) & \(13/33\) \\
+    \(I_{0,1\mid176}\) & \(5/66\) & \(I_{0,5\mid414}\) & \(4/33\) \\
+    \(I_{0,1\mid160}\) & \(1/33\) & \(I_{0,8\mid250}\) & \(4/33\) \\
+    \(I_{0,1\mid128}\) & \(1\) & \(I_{1,8\mid245}\) & \(4/33\) \\
+    \(I_{0,1\mid100}\) & \(5/22\) & \(I_{1,8\mid237}\) & \(25/33\) \\
+    \(I_{0,2\mid248}\) & \(13/33\) & \(I_{3,5\mid278}\) & \(4/33\) \\
+    \(I_{0,2\mid162}\) & \(5/33\) & \(I_{3,8\mid86}\) & \(2/33\) \\
+    \(I_{0,2\mid130}\) & \(43/66\) & \(I_{3,8\mid82}\) & \(2/33\) \\
+    \(I_{0,2\mid74}\) & \(1/6\) & \(I_{3,8\mid1}\) & \(4/33\) \\
+    \(I_{0,3\mid224}\) & \(14/33\) & \(I_{5,8\mid222}\) & \(4/33\) \\
+    \(I_{0,3\mid194}\) & \(5/22\) & \(I_{6,7\mid286}\) & \(4/33\) \\
+    \(I_{0,3\mid132}\) & \(13/66\) & \(L\) & \(4/33\) \\
+    \bottomrule
+  \end{tabular}
+  \caption{The direct certificate, whose weighted sum is \(t-50/33\),
+    where \(t\) is the symmetrized singleton entropy.}
+  \label{tab:direct}
+\end{table}
+
+The substitutions in Table~\ref{tab:direct} are perfectness on the original
+labels, dihedral identification of share entropies, \(H(E\mid W)=0\) and
+\(H(W\mid X,Y)=0\). Expanding the \(24\) weighted terms cancels every other
+coordinate. The resulting lower bound is for the average share entropy.
+
+At equality, the vanishing nonnegative terms force a unique dihedral
+entropy profile. In the representative order
+\[
+  1,3,5,7,9,11,15,19,21,23,27,31,43,47,55,63,127
+\]
+of seat masks, its values times \(33\) are
+\[
+  50,100,100,150,100,150,200,150,150,200,200,250,192,234,234,267,267.
+\]
+The certificate equations have exact rational rank \(17\), so this
+conclusion concerns the whole equality face, not one chosen witness.
+It is a necessary entropy profile; no realizing scheme is asserted.
+
+\begin{thebibliography}{99}
 
 \bibitem{herranz-saez}
 J. Herranz and G. S\'aez,
@@ -469,6 +1306,36 @@ IEEE Transactions on Information Theory \textbf{66} (2020), 7088--7100.
 \href{https://doi.org/10.1109/TIT.2020.3005706}{doi:10.1109/TIT.2020.3005706}.
 \href{https://eprint.iacr.org/2017/919}{ePrint 2017/919}.
 
+\bibitem{marti-farre-padro}
+J. Mart\'i-Farr\'e and C. Padr\'o,
+\emph{On secret sharing schemes, matroids and polymatroids}.
+Journal of Mathematical Cryptology \textbf{4} (2010), 95--120.
+\href{https://doi.org/10.1515/jmc.2010.004}{doi:10.1515/jmc.2010.004}.
+
+\bibitem{kaboli-khazaei-parviz}
+R. Kaboli, S. Khazaei and M. Parviz,
+\emph{On group-characterizability of homomorphic secret sharing schemes}.
+Theoretical Computer Science \textbf{891} (2021).
+\href{https://doi.org/10.1016/j.tcs.2021.08.032}{doi:10.1016/j.tcs.2021.08.032}.
+\href{https://eprint.iacr.org/2019/576}{ePrint 2019/576}.
+
+\bibitem{csirmaz2026}
+L. Csirmaz,
+\emph{Revisiting the Stability of the Ingleton Inequality: A
+Tropicalization-Free Approach}.
+\href{https://arxiv.org/abs/2607.16773v1}{arXiv:2607.16773v1}, 2026.
+
+\bibitem{stinson}
+D. R. Stinson,
+\emph{An explication of secret sharing schemes}.
+Designs, Codes and Cryptography \textbf{2} (1992), 357--390.
+
+\bibitem{csirmaz2007}
+L. Csirmaz,
+\emph{Secret sharing on the infinite ladder}.
+Cryptology ePrint Archive, Report 2007/355.
+\href{https://eprint.iacr.org/2007/355}{ePrint 2007/355}.
+
 \bibitem{kaced-romashchenko}
 T. Kaced and A. Romashchenko,
 \emph{Conditional Information Inequalities for Entropic and Almost
@@ -476,6 +1343,12 @@ Entropic Points}.
 IEEE Transactions on Information Theory \textbf{59} (2013), 7149--7167.
 \href{https://doi.org/10.1109/TIT.2013.2274614}{doi:10.1109/TIT.2013.2274614}.
 \href{https://arxiv.org/abs/1207.5742}{arXiv:1207.5742}.
+
+\bibitem{julsgaard-october}
+T. Julsgaard,
+\emph{Cyclic secret sharing: entropy bounds and exact optima}.
+Manuscript, 21 October 2026, with \emph{Supplementary structural results
+and certificates}, 20 October 2026. Archived unchanged with this record.
 
 \end{thebibliography}
 

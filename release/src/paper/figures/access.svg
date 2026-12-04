@@ -66,16 +66,18 @@
 			<path d="M 0,92 L 396,92 Z" style="stroke: rgb(79%,83%,85%); stroke-linecap: butt; stroke-width: 0.6;"/>
 			<text x="0" y="75" style="font-family: TNR-Bold; font-size: 10px;fill: rgb(9%,17%,22%); stroke:none;" transform="translate(0,150) scale(1,-1)">C  Share size relative to the secret</text>
 			<path d="M 48,44 L 352,44 Z" style="stroke: rgb(40%,46%,51%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 48,44 L 291.2,44 Z" style="stroke: rgb(15%,36%,47%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 84.848485,44 L 291.2,44 Z" style="stroke: rgb(15%,36%,47%); stroke-linecap: butt; stroke-width: 3;"/>
 			<circle cx="48.0" cy="44" r="3.5" style="stroke: rgb(40%,46%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,46%,51%); fill-rule: evenodd;"/>
-			<text x="42.249755859375" y="27" style="font-family: TNR-Bold; font-size: 9px;fill: rgb(40%,46%,51%); stroke:none;" transform="translate(0,54) scale(1,-1)">3/2</text>
+			<text x="42.249755859375" y="57" style="font-family: TNR-Bold; font-size: 9px;fill: rgb(40%,46%,51%); stroke:none;" transform="translate(0,114) scale(1,-1)">3/2</text>
+			<circle cx="84.84848484848482" cy="44" r="3.5" style="stroke: rgb(15%,36%,47%); stroke-linecap: butt; stroke-width: 1; fill: rgb(15%,36%,47%); fill-rule: evenodd;"/>
+			<text x="74.59824070785982" y="27" style="font-family: TNR-Bold; font-size: 9px;fill: rgb(15%,36%,47%); stroke:none;" transform="translate(0,54) scale(1,-1)">50/33</text>
 			<circle cx="291.2000000000002" cy="44" r="3.5" style="stroke: rgb(15%,49%,50%); stroke-linecap: butt; stroke-width: 1; fill: rgb(15%,49%,50%); fill-rule: evenodd;"/>
 			<text x="285.4497558593752" y="27" style="font-family: TNR-Bold; font-size: 9px;fill: rgb(15%,49%,50%); stroke:none;" transform="translate(0,54) scale(1,-1)">8/5</text>
 			<circle cx="352.0" cy="44" r="3.5" style="stroke: rgb(70%,33%,27%); stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,33%,27%); fill-rule: evenodd;"/>
 			<text x="343.999755859375" y="27" style="font-family: TNR-Bold; font-size: 9px;fill: rgb(70%,33%,27%); stroke:none;" transform="translate(0,54) scale(1,-1)">13/8</text>
 			<text x="249.42009277343772" y="56" style="font-family: TNR; font-size: 8.5px;fill: rgb(15%,49%,50%); stroke:none;" transform="translate(0,112) scale(1,-1)">attained; linear optimum</text>
 			<text x="282.234375" y="10" style="font-family: TNR; font-size: 8px;fill: rgb(70%,33%,27%); stroke:none;" transform="translate(0,20) scale(1,-1)">previous upper bound</text>
-			<text x="48" y="10" style="font-family: TNR; font-size: 8px;fill: rgb(40%,46%,51%); stroke:none;" transform="translate(0,20) scale(1,-1)">infimum lower bound; finite attainment excluded</text>
+			<text x="48" y="10" style="font-family: TNR; font-size: 8px;fill: rgb(15%,36%,47%); stroke:none;" transform="translate(0,20) scale(1,-1)">new uniform lower bound: 50/33 = 1.51515...</text>
 		</g>
 	</g>
 </svg>

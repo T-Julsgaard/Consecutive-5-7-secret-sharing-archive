@@ -6,7 +6,12 @@ This is the working repository: every search, certificate, note and draft.
 The files to publish are in [release/](release/README.md), which becomes the
 public repository; refresh it with `python build_release.py` (see
 [paper/README.md](paper/README.md)). The superseded first version of the paper
-is in `output/pdf/` and the `paper/manuscript.*` files.
+is in `output/pdf/` and the `paper/manuscript.*` files. The October 2026
+manuscript and supplement, where the 50/33 bound first appeared, are kept
+unchanged in [paper/october-2026/](paper/october-2026/). The full October
+research record (sprint notes and exploratory searches) is on the branch
+`research/unrestricted-optimum-sprint`; the files the paper needs were copied
+into `family_bounds/`, `constructions/`, `robust_round4/` and `notes/`.
 
 Thomas Julsgaard · ORCID [0009-0002-2074-6320](https://orcid.org/0009-0002-2074-6320)
 
@@ -15,8 +20,11 @@ contains five cyclically consecutive participants. Equivalently its minimal
 authorized coalitions are the complements of adjacent pairs. The objective
 c(5,7) is the infimum of max_i log|share_i|/log|secret| over finite perfect schemes.
 
-The verified current result is 3/2<=c(5,7)<=8/5, and linear complexity is exactly 8/5.
-No finite perfect scheme attains 3/2; the unrestricted infimum remains open.
+The verified current result is 50/33<=c(5,7)<=8/5, and linear complexity is exactly 8/5.
+The 50/33 bound holds for every cyclic (k,k+j) with j>=2, k>=2j+1, so
+c(k,k+2)>3/2=l(k,k+2) for k>=5 (notes/family_lower_bound.md). The paper also
+proves c(5,8)=c(6,9)=c(6,10)=7/4 and c(7,11)=c(8,13)=2. The unrestricted
+value of c(5,7) remains open.
 The main scheme over F_17 has secret dimension 5, randomness 38, and eight field
 elements per participant. REPORT.md leads with the result and its limitations;
 SOURCES.md and the track notes contain proofs, prior art and unsuccessful work.

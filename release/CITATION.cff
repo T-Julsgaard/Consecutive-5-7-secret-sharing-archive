@@ -1,10 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the paper as below."
-title: "Optimal linear secret sharing for five consecutive participants: paper, code and certificates"
+title: "Cyclic secret sharing: entropy bounds and exact optima: paper, code and certificates"
 authors:
   - family-names: Julsgaard
     given-names: Thomas
     orcid: "https://orcid.org/0009-0002-2074-6320"
+version: "2.0"
+date-released: "2026-12-04"
 doi: "10.6084/m9.figshare.35151964"
 repository-code: "https://github.com/T-Julsgaard/Consecutive-5-7-secret-sharing"
 license:
@@ -16,9 +18,10 @@ keywords:
   - information ratio
   - linear secret sharing
   - entropy inequalities
+  - almost-entropic extension
 preferred-citation:
   type: unpublished
-  title: "Optimal linear secret sharing for five consecutive participants"
+  title: "Cyclic secret sharing: entropy bounds and exact optima"
   authors:
     - family-names: Julsgaard
       given-names: Thomas

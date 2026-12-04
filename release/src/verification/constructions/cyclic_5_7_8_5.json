@@ -2549,7 +2549,7 @@
     124
   ],
   "construction_metadata": {
-    "source": "construction/component_lift_F17.json",
+    "source": "constructions/component_lift_F17.json",
     "method": "Orthogonal-code dual, systematic dealer block"
   }
 }
